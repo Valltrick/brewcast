@@ -1,0 +1,4888 @@
+date,store_location,product_category,qty
+2023-01-01,Astoria,Bakery,17
+2023-01-02,Astoria,Bakery,36
+2023-01-03,Astoria,Bakery,22
+2023-01-04,Astoria,Bakery,23
+2023-01-05,Astoria,Bakery,30
+2023-01-06,Astoria,Bakery,29
+2023-01-07,Astoria,Bakery,27
+2023-01-08,Astoria,Bakery,42
+2023-01-09,Astoria,Bakery,23
+2023-01-10,Astoria,Bakery,37
+2023-01-11,Astoria,Bakery,23
+2023-01-12,Astoria,Bakery,31
+2023-01-13,Astoria,Bakery,27
+2023-01-14,Astoria,Bakery,13
+2023-01-15,Astoria,Bakery,38
+2023-01-16,Astoria,Bakery,31
+2023-01-17,Astoria,Bakery,25
+2023-01-18,Astoria,Bakery,34
+2023-01-19,Astoria,Bakery,31
+2023-01-20,Astoria,Bakery,57
+2023-01-21,Astoria,Bakery,19
+2023-01-22,Astoria,Bakery,20
+2023-01-23,Astoria,Bakery,26
+2023-01-24,Astoria,Bakery,34
+2023-01-25,Astoria,Bakery,26
+2023-01-26,Astoria,Bakery,27
+2023-01-27,Astoria,Bakery,25
+2023-01-28,Astoria,Bakery,21
+2023-01-29,Astoria,Bakery,27
+2023-01-30,Astoria,Bakery,30
+2023-01-31,Astoria,Bakery,21
+2023-02-01,Astoria,Bakery,30
+2023-02-02,Astoria,Bakery,31
+2023-02-03,Astoria,Bakery,31
+2023-02-04,Astoria,Bakery,27
+2023-02-05,Astoria,Bakery,35
+2023-02-06,Astoria,Bakery,25
+2023-02-07,Astoria,Bakery,27
+2023-02-08,Astoria,Bakery,38
+2023-02-09,Astoria,Bakery,23
+2023-02-10,Astoria,Bakery,24
+2023-02-11,Astoria,Bakery,17
+2023-02-12,Astoria,Bakery,29
+2023-02-13,Astoria,Bakery,20
+2023-02-14,Astoria,Bakery,14
+2023-02-15,Astoria,Bakery,38
+2023-02-16,Astoria,Bakery,39
+2023-02-17,Astoria,Bakery,37
+2023-02-18,Astoria,Bakery,36
+2023-02-19,Astoria,Bakery,36
+2023-02-20,Astoria,Bakery,56
+2023-02-21,Astoria,Bakery,19
+2023-02-22,Astoria,Bakery,30
+2023-02-23,Astoria,Bakery,31
+2023-02-24,Astoria,Bakery,33
+2023-02-25,Astoria,Bakery,25
+2023-02-26,Astoria,Bakery,26
+2023-02-27,Astoria,Bakery,30
+2023-02-28,Astoria,Bakery,22
+2023-03-01,Astoria,Bakery,32
+2023-03-02,Astoria,Bakery,36
+2023-03-03,Astoria,Bakery,32
+2023-03-04,Astoria,Bakery,34
+2023-03-05,Astoria,Bakery,36
+2023-03-06,Astoria,Bakery,35
+2023-03-07,Astoria,Bakery,33
+2023-03-08,Astoria,Bakery,70
+2023-03-09,Astoria,Bakery,32
+2023-03-10,Astoria,Bakery,30
+2023-03-11,Astoria,Bakery,24
+2023-03-12,Astoria,Bakery,31
+2023-03-13,Astoria,Bakery,30
+2023-03-14,Astoria,Bakery,18
+2023-03-15,Astoria,Bakery,42
+2023-03-16,Astoria,Bakery,37
+2023-03-17,Astoria,Bakery,42
+2023-03-18,Astoria,Bakery,37
+2023-03-19,Astoria,Bakery,35
+2023-03-20,Astoria,Bakery,71
+2023-03-21,Astoria,Bakery,25
+2023-03-22,Astoria,Bakery,33
+2023-03-23,Astoria,Bakery,34
+2023-03-24,Astoria,Bakery,33
+2023-03-25,Astoria,Bakery,26
+2023-03-26,Astoria,Bakery,41
+2023-03-27,Astoria,Bakery,37
+2023-03-28,Astoria,Bakery,20
+2023-03-29,Astoria,Bakery,39
+2023-03-30,Astoria,Bakery,31
+2023-03-31,Astoria,Bakery,34
+2023-04-01,Astoria,Bakery,38
+2023-04-02,Astoria,Bakery,49
+2023-04-03,Astoria,Bakery,38
+2023-04-04,Astoria,Bakery,27
+2023-04-05,Astoria,Bakery,45
+2023-04-06,Astoria,Bakery,38
+2023-04-07,Astoria,Bakery,43
+2023-04-08,Astoria,Bakery,86
+2023-04-09,Astoria,Bakery,38
+2023-04-10,Astoria,Bakery,40
+2023-04-11,Astoria,Bakery,38
+2023-04-12,Astoria,Bakery,44
+2023-04-13,Astoria,Bakery,41
+2023-04-14,Astoria,Bakery,23
+2023-04-15,Astoria,Bakery,39
+2023-04-16,Astoria,Bakery,42
+2023-04-17,Astoria,Bakery,42
+2023-04-18,Astoria,Bakery,46
+2023-04-19,Astoria,Bakery,48
+2023-04-20,Astoria,Bakery,70
+2023-04-21,Astoria,Bakery,21
+2023-04-22,Astoria,Bakery,35
+2023-04-23,Astoria,Bakery,46
+2023-04-24,Astoria,Bakery,55
+2023-04-25,Astoria,Bakery,35
+2023-04-26,Astoria,Bakery,39
+2023-04-27,Astoria,Bakery,45
+2023-04-28,Astoria,Bakery,32
+2023-04-29,Astoria,Bakery,31
+2023-04-30,Astoria,Bakery,42
+2023-05-01,Astoria,Bakery,51
+2023-05-02,Astoria,Bakery,69
+2023-05-03,Astoria,Bakery,56
+2023-05-04,Astoria,Bakery,63
+2023-05-05,Astoria,Bakery,54
+2023-05-06,Astoria,Bakery,54
+2023-05-07,Astoria,Bakery,54
+2023-05-08,Astoria,Bakery,92
+2023-05-09,Astoria,Bakery,47
+2023-05-10,Astoria,Bakery,51
+2023-05-11,Astoria,Bakery,46
+2023-05-12,Astoria,Bakery,46
+2023-05-13,Astoria,Bakery,48
+2023-05-14,Astoria,Bakery,32
+2023-05-15,Astoria,Bakery,55
+2023-05-16,Astoria,Bakery,64
+2023-05-17,Astoria,Bakery,63
+2023-05-18,Astoria,Bakery,56
+2023-05-19,Astoria,Bakery,64
+2023-05-20,Astoria,Bakery,106
+2023-05-21,Astoria,Bakery,34
+2023-05-22,Astoria,Bakery,50
+2023-05-23,Astoria,Bakery,45
+2023-05-24,Astoria,Bakery,59
+2023-05-25,Astoria,Bakery,47
+2023-05-26,Astoria,Bakery,49
+2023-05-27,Astoria,Bakery,47
+2023-05-28,Astoria,Bakery,42
+2023-05-29,Astoria,Bakery,50
+2023-05-30,Astoria,Bakery,60
+2023-05-31,Astoria,Bakery,46
+2023-06-01,Astoria,Bakery,55
+2023-06-02,Astoria,Bakery,67
+2023-06-03,Astoria,Bakery,55
+2023-06-04,Astoria,Bakery,59
+2023-06-05,Astoria,Bakery,64
+2023-06-06,Astoria,Bakery,62
+2023-06-07,Astoria,Bakery,59
+2023-06-08,Astoria,Bakery,97
+2023-06-09,Astoria,Bakery,45
+2023-06-10,Astoria,Bakery,53
+2023-06-11,Astoria,Bakery,41
+2023-06-12,Astoria,Bakery,52
+2023-06-13,Astoria,Bakery,50
+2023-06-14,Astoria,Bakery,31
+2023-06-15,Astoria,Bakery,70
+2023-06-16,Astoria,Bakery,65
+2023-06-17,Astoria,Bakery,58
+2023-06-18,Astoria,Bakery,67
+2023-06-19,Astoria,Bakery,59
+2023-06-20,Astoria,Bakery,111
+2023-06-21,Astoria,Bakery,40
+2023-06-22,Astoria,Bakery,56
+2023-06-23,Astoria,Bakery,56
+2023-06-24,Astoria,Bakery,69
+2023-06-25,Astoria,Bakery,43
+2023-06-26,Astoria,Bakery,49
+2023-06-27,Astoria,Bakery,58
+2023-06-28,Astoria,Bakery,40
+2023-06-29,Astoria,Bakery,61
+2023-06-30,Astoria,Bakery,57
+2023-01-01,Astoria,Branded,0
+2023-01-02,Astoria,Branded,0
+2023-01-03,Astoria,Branded,0
+2023-01-04,Astoria,Branded,0
+2023-01-05,Astoria,Branded,0
+2023-01-06,Astoria,Branded,0
+2023-01-07,Astoria,Branded,0
+2023-01-08,Astoria,Branded,1
+2023-01-09,Astoria,Branded,0
+2023-01-10,Astoria,Branded,1
+2023-01-11,Astoria,Branded,5
+2023-01-12,Astoria,Branded,0
+2023-01-13,Astoria,Branded,0
+2023-01-14,Astoria,Branded,3
+2023-01-15,Astoria,Branded,5
+2023-01-16,Astoria,Branded,2
+2023-01-17,Astoria,Branded,8
+2023-01-18,Astoria,Branded,3
+2023-01-19,Astoria,Branded,3
+2023-01-20,Astoria,Branded,0
+2023-01-21,Astoria,Branded,7
+2023-01-22,Astoria,Branded,0
+2023-01-23,Astoria,Branded,0
+2023-01-24,Astoria,Branded,0
+2023-01-25,Astoria,Branded,0
+2023-01-26,Astoria,Branded,0
+2023-01-27,Astoria,Branded,0
+2023-01-28,Astoria,Branded,0
+2023-01-29,Astoria,Branded,0
+2023-01-30,Astoria,Branded,3
+2023-01-31,Astoria,Branded,1
+2023-02-01,Astoria,Branded,0
+2023-02-02,Astoria,Branded,0
+2023-02-03,Astoria,Branded,0
+2023-02-04,Astoria,Branded,0
+2023-02-05,Astoria,Branded,0
+2023-02-06,Astoria,Branded,0
+2023-02-07,Astoria,Branded,0
+2023-02-08,Astoria,Branded,1
+2023-02-09,Astoria,Branded,0
+2023-02-10,Astoria,Branded,2
+2023-02-11,Astoria,Branded,3
+2023-02-12,Astoria,Branded,0
+2023-02-13,Astoria,Branded,0
+2023-02-14,Astoria,Branded,4
+2023-02-15,Astoria,Branded,2
+2023-02-16,Astoria,Branded,2
+2023-02-17,Astoria,Branded,3
+2023-02-18,Astoria,Branded,4
+2023-02-19,Astoria,Branded,2
+2023-02-20,Astoria,Branded,0
+2023-02-21,Astoria,Branded,2
+2023-02-22,Astoria,Branded,0
+2023-02-23,Astoria,Branded,0
+2023-02-24,Astoria,Branded,0
+2023-02-25,Astoria,Branded,0
+2023-02-26,Astoria,Branded,0
+2023-02-27,Astoria,Branded,0
+2023-02-28,Astoria,Branded,0
+2023-03-01,Astoria,Branded,0
+2023-03-02,Astoria,Branded,0
+2023-03-03,Astoria,Branded,0
+2023-03-04,Astoria,Branded,0
+2023-03-05,Astoria,Branded,0
+2023-03-06,Astoria,Branded,0
+2023-03-07,Astoria,Branded,0
+2023-03-08,Astoria,Branded,2
+2023-03-09,Astoria,Branded,0
+2023-03-10,Astoria,Branded,2
+2023-03-11,Astoria,Branded,5
+2023-03-12,Astoria,Branded,0
+2023-03-13,Astoria,Branded,0
+2023-03-14,Astoria,Branded,7
+2023-03-15,Astoria,Branded,5
+2023-03-16,Astoria,Branded,1
+2023-03-17,Astoria,Branded,9
+2023-03-18,Astoria,Branded,3
+2023-03-19,Astoria,Branded,4
+2023-03-20,Astoria,Branded,0
+2023-03-21,Astoria,Branded,2
+2023-03-22,Astoria,Branded,0
+2023-03-23,Astoria,Branded,0
+2023-03-24,Astoria,Branded,0
+2023-03-25,Astoria,Branded,0
+2023-03-26,Astoria,Branded,0
+2023-03-27,Astoria,Branded,0
+2023-03-28,Astoria,Branded,0
+2023-03-29,Astoria,Branded,0
+2023-03-30,Astoria,Branded,1
+2023-03-31,Astoria,Branded,0
+2023-04-01,Astoria,Branded,0
+2023-04-02,Astoria,Branded,0
+2023-04-03,Astoria,Branded,0
+2023-04-04,Astoria,Branded,0
+2023-04-05,Astoria,Branded,0
+2023-04-06,Astoria,Branded,0
+2023-04-07,Astoria,Branded,0
+2023-04-08,Astoria,Branded,3
+2023-04-09,Astoria,Branded,0
+2023-04-10,Astoria,Branded,3
+2023-04-11,Astoria,Branded,4
+2023-04-12,Astoria,Branded,0
+2023-04-13,Astoria,Branded,0
+2023-04-14,Astoria,Branded,7
+2023-04-15,Astoria,Branded,6
+2023-04-16,Astoria,Branded,2
+2023-04-17,Astoria,Branded,9
+2023-04-18,Astoria,Branded,5
+2023-04-19,Astoria,Branded,6
+2023-04-20,Astoria,Branded,0
+2023-04-21,Astoria,Branded,6
+2023-04-22,Astoria,Branded,0
+2023-04-23,Astoria,Branded,0
+2023-04-24,Astoria,Branded,0
+2023-04-25,Astoria,Branded,0
+2023-04-26,Astoria,Branded,0
+2023-04-27,Astoria,Branded,0
+2023-04-28,Astoria,Branded,0
+2023-04-29,Astoria,Branded,0
+2023-04-30,Astoria,Branded,1
+2023-05-01,Astoria,Branded,0
+2023-05-02,Astoria,Branded,0
+2023-05-03,Astoria,Branded,0
+2023-05-04,Astoria,Branded,0
+2023-05-05,Astoria,Branded,0
+2023-05-06,Astoria,Branded,0
+2023-05-07,Astoria,Branded,0
+2023-05-08,Astoria,Branded,2
+2023-05-09,Astoria,Branded,0
+2023-05-10,Astoria,Branded,1
+2023-05-11,Astoria,Branded,4
+2023-05-12,Astoria,Branded,0
+2023-05-13,Astoria,Branded,0
+2023-05-14,Astoria,Branded,7
+2023-05-15,Astoria,Branded,5
+2023-05-16,Astoria,Branded,1
+2023-05-17,Astoria,Branded,8
+2023-05-18,Astoria,Branded,5
+2023-05-19,Astoria,Branded,3
+2023-05-20,Astoria,Branded,0
+2023-05-21,Astoria,Branded,9
+2023-05-22,Astoria,Branded,0
+2023-05-23,Astoria,Branded,0
+2023-05-24,Astoria,Branded,0
+2023-05-25,Astoria,Branded,0
+2023-05-26,Astoria,Branded,0
+2023-05-27,Astoria,Branded,0
+2023-05-28,Astoria,Branded,0
+2023-05-29,Astoria,Branded,0
+2023-05-30,Astoria,Branded,2
+2023-05-31,Astoria,Branded,3
+2023-06-01,Astoria,Branded,0
+2023-06-02,Astoria,Branded,0
+2023-06-03,Astoria,Branded,0
+2023-06-04,Astoria,Branded,0
+2023-06-05,Astoria,Branded,0
+2023-06-06,Astoria,Branded,0
+2023-06-07,Astoria,Branded,0
+2023-06-08,Astoria,Branded,3
+2023-06-09,Astoria,Branded,0
+2023-06-10,Astoria,Branded,3
+2023-06-11,Astoria,Branded,8
+2023-06-12,Astoria,Branded,0
+2023-06-13,Astoria,Branded,0
+2023-06-14,Astoria,Branded,8
+2023-06-15,Astoria,Branded,7
+2023-06-16,Astoria,Branded,5
+2023-06-17,Astoria,Branded,10
+2023-06-18,Astoria,Branded,6
+2023-06-19,Astoria,Branded,7
+2023-06-20,Astoria,Branded,0
+2023-06-21,Astoria,Branded,10
+2023-06-22,Astoria,Branded,0
+2023-06-23,Astoria,Branded,0
+2023-06-24,Astoria,Branded,0
+2023-06-25,Astoria,Branded,0
+2023-06-26,Astoria,Branded,0
+2023-06-27,Astoria,Branded,0
+2023-06-28,Astoria,Branded,0
+2023-06-29,Astoria,Branded,0
+2023-06-30,Astoria,Branded,2
+2023-01-01,Astoria,Coffee,125
+2023-01-02,Astoria,Coffee,141
+2023-01-03,Astoria,Coffee,140
+2023-01-04,Astoria,Coffee,112
+2023-01-05,Astoria,Coffee,117
+2023-01-06,Astoria,Coffee,93
+2023-01-07,Astoria,Coffee,103
+2023-01-08,Astoria,Coffee,77
+2023-01-09,Astoria,Coffee,79
+2023-01-10,Astoria,Coffee,110
+2023-01-11,Astoria,Coffee,94
+2023-01-12,Astoria,Coffee,86
+2023-01-13,Astoria,Coffee,95
+2023-01-14,Astoria,Coffee,84
+2023-01-15,Astoria,Coffee,140
+2023-01-16,Astoria,Coffee,126
+2023-01-17,Astoria,Coffee,109
+2023-01-18,Astoria,Coffee,110
+2023-01-19,Astoria,Coffee,138
+2023-01-20,Astoria,Coffee,62
+2023-01-21,Astoria,Coffee,90
+2023-01-22,Astoria,Coffee,100
+2023-01-23,Astoria,Coffee,133
+2023-01-24,Astoria,Coffee,124
+2023-01-25,Astoria,Coffee,152
+2023-01-26,Astoria,Coffee,164
+2023-01-27,Astoria,Coffee,112
+2023-01-28,Astoria,Coffee,125
+2023-01-29,Astoria,Coffee,99
+2023-01-30,Astoria,Coffee,96
+2023-01-31,Astoria,Coffee,99
+2023-02-01,Astoria,Coffee,108
+2023-02-02,Astoria,Coffee,123
+2023-02-03,Astoria,Coffee,128
+2023-02-04,Astoria,Coffee,130
+2023-02-05,Astoria,Coffee,134
+2023-02-06,Astoria,Coffee,84
+2023-02-07,Astoria,Coffee,106
+2023-02-08,Astoria,Coffee,92
+2023-02-09,Astoria,Coffee,100
+2023-02-10,Astoria,Coffee,103
+2023-02-11,Astoria,Coffee,89
+2023-02-12,Astoria,Coffee,82
+2023-02-13,Astoria,Coffee,85
+2023-02-14,Astoria,Coffee,76
+2023-02-15,Astoria,Coffee,146
+2023-02-16,Astoria,Coffee,139
+2023-02-17,Astoria,Coffee,134
+2023-02-18,Astoria,Coffee,104
+2023-02-19,Astoria,Coffee,134
+2023-02-20,Astoria,Coffee,63
+2023-02-21,Astoria,Coffee,93
+2023-02-22,Astoria,Coffee,142
+2023-02-23,Astoria,Coffee,115
+2023-02-24,Astoria,Coffee,153
+2023-02-25,Astoria,Coffee,128
+2023-02-26,Astoria,Coffee,165
+2023-02-27,Astoria,Coffee,110
+2023-02-28,Astoria,Coffee,136
+2023-03-01,Astoria,Coffee,122
+2023-03-02,Astoria,Coffee,150
+2023-03-03,Astoria,Coffee,175
+2023-03-04,Astoria,Coffee,133
+2023-03-05,Astoria,Coffee,152
+2023-03-06,Astoria,Coffee,90
+2023-03-07,Astoria,Coffee,136
+2023-03-08,Astoria,Coffee,123
+2023-03-09,Astoria,Coffee,106
+2023-03-10,Astoria,Coffee,114
+2023-03-11,Astoria,Coffee,113
+2023-03-12,Astoria,Coffee,94
+2023-03-13,Astoria,Coffee,111
+2023-03-14,Astoria,Coffee,95
+2023-03-15,Astoria,Coffee,165
+2023-03-16,Astoria,Coffee,150
+2023-03-17,Astoria,Coffee,161
+2023-03-18,Astoria,Coffee,133
+2023-03-19,Astoria,Coffee,144
+2023-03-20,Astoria,Coffee,82
+2023-03-21,Astoria,Coffee,77
+2023-03-22,Astoria,Coffee,160
+2023-03-23,Astoria,Coffee,138
+2023-03-24,Astoria,Coffee,187
+2023-03-25,Astoria,Coffee,162
+2023-03-26,Astoria,Coffee,188
+2023-03-27,Astoria,Coffee,161
+2023-03-28,Astoria,Coffee,145
+2023-03-29,Astoria,Coffee,136
+2023-03-30,Astoria,Coffee,122
+2023-03-31,Astoria,Coffee,132
+2023-04-01,Astoria,Coffee,201
+2023-04-02,Astoria,Coffee,181
+2023-04-03,Astoria,Coffee,200
+2023-04-04,Astoria,Coffee,151
+2023-04-05,Astoria,Coffee,176
+2023-04-06,Astoria,Coffee,121
+2023-04-07,Astoria,Coffee,164
+2023-04-08,Astoria,Coffee,153
+2023-04-09,Astoria,Coffee,129
+2023-04-10,Astoria,Coffee,163
+2023-04-11,Astoria,Coffee,152
+2023-04-12,Astoria,Coffee,121
+2023-04-13,Astoria,Coffee,144
+2023-04-14,Astoria,Coffee,117
+2023-04-15,Astoria,Coffee,193
+2023-04-16,Astoria,Coffee,196
+2023-04-17,Astoria,Coffee,195
+2023-04-18,Astoria,Coffee,173
+2023-04-19,Astoria,Coffee,203
+2023-04-20,Astoria,Coffee,92
+2023-04-21,Astoria,Coffee,106
+2023-04-22,Astoria,Coffee,195
+2023-04-23,Astoria,Coffee,191
+2023-04-24,Astoria,Coffee,231
+2023-04-25,Astoria,Coffee,209
+2023-04-26,Astoria,Coffee,228
+2023-04-27,Astoria,Coffee,171
+2023-04-28,Astoria,Coffee,190
+2023-04-29,Astoria,Coffee,147
+2023-04-30,Astoria,Coffee,145
+2023-05-01,Astoria,Coffee,233
+2023-05-02,Astoria,Coffee,233
+2023-05-03,Astoria,Coffee,270
+2023-05-04,Astoria,Coffee,240
+2023-05-05,Astoria,Coffee,252
+2023-05-06,Astoria,Coffee,171
+2023-05-07,Astoria,Coffee,166
+2023-05-08,Astoria,Coffee,202
+2023-05-09,Astoria,Coffee,165
+2023-05-10,Astoria,Coffee,210
+2023-05-11,Astoria,Coffee,165
+2023-05-12,Astoria,Coffee,155
+2023-05-13,Astoria,Coffee,168
+2023-05-14,Astoria,Coffee,133
+2023-05-15,Astoria,Coffee,264
+2023-05-16,Astoria,Coffee,257
+2023-05-17,Astoria,Coffee,220
+2023-05-18,Astoria,Coffee,218
+2023-05-19,Astoria,Coffee,255
+2023-05-20,Astoria,Coffee,128
+2023-05-21,Astoria,Coffee,148
+2023-05-22,Astoria,Coffee,248
+2023-05-23,Astoria,Coffee,241
+2023-05-24,Astoria,Coffee,302
+2023-05-25,Astoria,Coffee,236
+2023-05-26,Astoria,Coffee,301
+2023-05-27,Astoria,Coffee,223
+2023-05-28,Astoria,Coffee,262
+2023-05-29,Astoria,Coffee,215
+2023-05-30,Astoria,Coffee,223
+2023-05-31,Astoria,Coffee,229
+2023-06-01,Astoria,Coffee,264
+2023-06-02,Astoria,Coffee,256
+2023-06-03,Astoria,Coffee,287
+2023-06-04,Astoria,Coffee,251
+2023-06-05,Astoria,Coffee,283
+2023-06-06,Astoria,Coffee,183
+2023-06-07,Astoria,Coffee,202
+2023-06-08,Astoria,Coffee,217
+2023-06-09,Astoria,Coffee,195
+2023-06-10,Astoria,Coffee,201
+2023-06-11,Astoria,Coffee,197
+2023-06-12,Astoria,Coffee,166
+2023-06-13,Astoria,Coffee,188
+2023-06-14,Astoria,Coffee,156
+2023-06-15,Astoria,Coffee,272
+2023-06-16,Astoria,Coffee,287
+2023-06-17,Astoria,Coffee,242
+2023-06-18,Astoria,Coffee,220
+2023-06-19,Astoria,Coffee,266
+2023-06-20,Astoria,Coffee,137
+2023-06-21,Astoria,Coffee,151
+2023-06-22,Astoria,Coffee,249
+2023-06-23,Astoria,Coffee,266
+2023-06-24,Astoria,Coffee,328
+2023-06-25,Astoria,Coffee,262
+2023-06-26,Astoria,Coffee,319
+2023-06-27,Astoria,Coffee,250
+2023-06-28,Astoria,Coffee,287
+2023-06-29,Astoria,Coffee,240
+2023-06-30,Astoria,Coffee,268
+2023-01-01,Astoria,Coffee beans,0
+2023-01-02,Astoria,Coffee beans,0
+2023-01-03,Astoria,Coffee beans,0
+2023-01-04,Astoria,Coffee beans,0
+2023-01-05,Astoria,Coffee beans,0
+2023-01-06,Astoria,Coffee beans,0
+2023-01-07,Astoria,Coffee beans,0
+2023-01-08,Astoria,Coffee beans,3
+2023-01-09,Astoria,Coffee beans,4
+2023-01-10,Astoria,Coffee beans,2
+2023-01-11,Astoria,Coffee beans,0
+2023-01-12,Astoria,Coffee beans,2
+2023-01-13,Astoria,Coffee beans,0
+2023-01-14,Astoria,Coffee beans,4
+2023-01-15,Astoria,Coffee beans,9
+2023-01-16,Astoria,Coffee beans,2
+2023-01-17,Astoria,Coffee beans,3
+2023-01-18,Astoria,Coffee beans,5
+2023-01-19,Astoria,Coffee beans,4
+2023-01-20,Astoria,Coffee beans,7
+2023-01-21,Astoria,Coffee beans,5
+2023-01-22,Astoria,Coffee beans,0
+2023-01-23,Astoria,Coffee beans,0
+2023-01-24,Astoria,Coffee beans,0
+2023-01-25,Astoria,Coffee beans,0
+2023-01-26,Astoria,Coffee beans,0
+2023-01-27,Astoria,Coffee beans,0
+2023-01-28,Astoria,Coffee beans,0
+2023-01-29,Astoria,Coffee beans,0
+2023-01-30,Astoria,Coffee beans,5
+2023-01-31,Astoria,Coffee beans,4
+2023-02-01,Astoria,Coffee beans,0
+2023-02-02,Astoria,Coffee beans,0
+2023-02-03,Astoria,Coffee beans,0
+2023-02-04,Astoria,Coffee beans,0
+2023-02-05,Astoria,Coffee beans,0
+2023-02-06,Astoria,Coffee beans,0
+2023-02-07,Astoria,Coffee beans,0
+2023-02-08,Astoria,Coffee beans,3
+2023-02-09,Astoria,Coffee beans,7
+2023-02-10,Astoria,Coffee beans,1
+2023-02-11,Astoria,Coffee beans,0
+2023-02-12,Astoria,Coffee beans,1
+2023-02-13,Astoria,Coffee beans,0
+2023-02-14,Astoria,Coffee beans,4
+2023-02-15,Astoria,Coffee beans,7
+2023-02-16,Astoria,Coffee beans,5
+2023-02-17,Astoria,Coffee beans,2
+2023-02-18,Astoria,Coffee beans,3
+2023-02-19,Astoria,Coffee beans,8
+2023-02-20,Astoria,Coffee beans,4
+2023-02-21,Astoria,Coffee beans,8
+2023-02-22,Astoria,Coffee beans,0
+2023-02-23,Astoria,Coffee beans,0
+2023-02-24,Astoria,Coffee beans,0
+2023-02-25,Astoria,Coffee beans,0
+2023-02-26,Astoria,Coffee beans,0
+2023-02-27,Astoria,Coffee beans,0
+2023-02-28,Astoria,Coffee beans,0
+2023-03-01,Astoria,Coffee beans,0
+2023-03-02,Astoria,Coffee beans,0
+2023-03-03,Astoria,Coffee beans,0
+2023-03-04,Astoria,Coffee beans,0
+2023-03-05,Astoria,Coffee beans,0
+2023-03-06,Astoria,Coffee beans,0
+2023-03-07,Astoria,Coffee beans,0
+2023-03-08,Astoria,Coffee beans,4
+2023-03-09,Astoria,Coffee beans,5
+2023-03-10,Astoria,Coffee beans,5
+2023-03-11,Astoria,Coffee beans,3
+2023-03-12,Astoria,Coffee beans,3
+2023-03-13,Astoria,Coffee beans,0
+2023-03-14,Astoria,Coffee beans,6
+2023-03-15,Astoria,Coffee beans,10
+2023-03-16,Astoria,Coffee beans,3
+2023-03-17,Astoria,Coffee beans,5
+2023-03-18,Astoria,Coffee beans,5
+2023-03-19,Astoria,Coffee beans,12
+2023-03-20,Astoria,Coffee beans,9
+2023-03-21,Astoria,Coffee beans,6
+2023-03-22,Astoria,Coffee beans,0
+2023-03-23,Astoria,Coffee beans,0
+2023-03-24,Astoria,Coffee beans,0
+2023-03-25,Astoria,Coffee beans,0
+2023-03-26,Astoria,Coffee beans,0
+2023-03-27,Astoria,Coffee beans,0
+2023-03-28,Astoria,Coffee beans,0
+2023-03-29,Astoria,Coffee beans,0
+2023-03-30,Astoria,Coffee beans,0
+2023-03-31,Astoria,Coffee beans,2
+2023-04-01,Astoria,Coffee beans,0
+2023-04-02,Astoria,Coffee beans,0
+2023-04-03,Astoria,Coffee beans,0
+2023-04-04,Astoria,Coffee beans,0
+2023-04-05,Astoria,Coffee beans,0
+2023-04-06,Astoria,Coffee beans,0
+2023-04-07,Astoria,Coffee beans,0
+2023-04-08,Astoria,Coffee beans,8
+2023-04-09,Astoria,Coffee beans,7
+2023-04-10,Astoria,Coffee beans,5
+2023-04-11,Astoria,Coffee beans,1
+2023-04-12,Astoria,Coffee beans,4
+2023-04-13,Astoria,Coffee beans,0
+2023-04-14,Astoria,Coffee beans,6
+2023-04-15,Astoria,Coffee beans,7
+2023-04-16,Astoria,Coffee beans,3
+2023-04-17,Astoria,Coffee beans,4
+2023-04-18,Astoria,Coffee beans,7
+2023-04-19,Astoria,Coffee beans,12
+2023-04-20,Astoria,Coffee beans,9
+2023-04-21,Astoria,Coffee beans,5
+2023-04-22,Astoria,Coffee beans,0
+2023-04-23,Astoria,Coffee beans,0
+2023-04-24,Astoria,Coffee beans,0
+2023-04-25,Astoria,Coffee beans,0
+2023-04-26,Astoria,Coffee beans,0
+2023-04-27,Astoria,Coffee beans,0
+2023-04-28,Astoria,Coffee beans,0
+2023-04-29,Astoria,Coffee beans,0
+2023-04-30,Astoria,Coffee beans,4
+2023-05-01,Astoria,Coffee beans,0
+2023-05-02,Astoria,Coffee beans,0
+2023-05-03,Astoria,Coffee beans,0
+2023-05-04,Astoria,Coffee beans,0
+2023-05-05,Astoria,Coffee beans,0
+2023-05-06,Astoria,Coffee beans,0
+2023-05-07,Astoria,Coffee beans,0
+2023-05-08,Astoria,Coffee beans,9
+2023-05-09,Astoria,Coffee beans,6
+2023-05-10,Astoria,Coffee beans,6
+2023-05-11,Astoria,Coffee beans,1
+2023-05-12,Astoria,Coffee beans,5
+2023-05-13,Astoria,Coffee beans,0
+2023-05-14,Astoria,Coffee beans,6
+2023-05-15,Astoria,Coffee beans,12
+2023-05-16,Astoria,Coffee beans,9
+2023-05-17,Astoria,Coffee beans,4
+2023-05-18,Astoria,Coffee beans,8
+2023-05-19,Astoria,Coffee beans,13
+2023-05-20,Astoria,Coffee beans,18
+2023-05-21,Astoria,Coffee beans,9
+2023-05-22,Astoria,Coffee beans,0
+2023-05-23,Astoria,Coffee beans,0
+2023-05-24,Astoria,Coffee beans,0
+2023-05-25,Astoria,Coffee beans,0
+2023-05-26,Astoria,Coffee beans,0
+2023-05-27,Astoria,Coffee beans,0
+2023-05-28,Astoria,Coffee beans,0
+2023-05-29,Astoria,Coffee beans,0
+2023-05-30,Astoria,Coffee beans,1
+2023-05-31,Astoria,Coffee beans,7
+2023-06-01,Astoria,Coffee beans,0
+2023-06-02,Astoria,Coffee beans,0
+2023-06-03,Astoria,Coffee beans,0
+2023-06-04,Astoria,Coffee beans,0
+2023-06-05,Astoria,Coffee beans,0
+2023-06-06,Astoria,Coffee beans,0
+2023-06-07,Astoria,Coffee beans,0
+2023-06-08,Astoria,Coffee beans,11
+2023-06-09,Astoria,Coffee beans,7
+2023-06-10,Astoria,Coffee beans,7
+2023-06-11,Astoria,Coffee beans,3
+2023-06-12,Astoria,Coffee beans,4
+2023-06-13,Astoria,Coffee beans,0
+2023-06-14,Astoria,Coffee beans,10
+2023-06-15,Astoria,Coffee beans,15
+2023-06-16,Astoria,Coffee beans,8
+2023-06-17,Astoria,Coffee beans,5
+2023-06-18,Astoria,Coffee beans,8
+2023-06-19,Astoria,Coffee beans,16
+2023-06-20,Astoria,Coffee beans,12
+2023-06-21,Astoria,Coffee beans,8
+2023-06-22,Astoria,Coffee beans,0
+2023-06-23,Astoria,Coffee beans,0
+2023-06-24,Astoria,Coffee beans,0
+2023-06-25,Astoria,Coffee beans,0
+2023-06-26,Astoria,Coffee beans,0
+2023-06-27,Astoria,Coffee beans,0
+2023-06-28,Astoria,Coffee beans,0
+2023-06-29,Astoria,Coffee beans,0
+2023-06-30,Astoria,Coffee beans,2
+2023-01-01,Astoria,Drinking Chocolate,36
+2023-01-02,Astoria,Drinking Chocolate,21
+2023-01-03,Astoria,Drinking Chocolate,28
+2023-01-04,Astoria,Drinking Chocolate,27
+2023-01-05,Astoria,Drinking Chocolate,37
+2023-01-06,Astoria,Drinking Chocolate,21
+2023-01-07,Astoria,Drinking Chocolate,28
+2023-01-08,Astoria,Drinking Chocolate,25
+2023-01-09,Astoria,Drinking Chocolate,19
+2023-01-10,Astoria,Drinking Chocolate,27
+2023-01-11,Astoria,Drinking Chocolate,20
+2023-01-12,Astoria,Drinking Chocolate,10
+2023-01-13,Astoria,Drinking Chocolate,15
+2023-01-14,Astoria,Drinking Chocolate,25
+2023-01-15,Astoria,Drinking Chocolate,19
+2023-01-16,Astoria,Drinking Chocolate,37
+2023-01-17,Astoria,Drinking Chocolate,25
+2023-01-18,Astoria,Drinking Chocolate,21
+2023-01-19,Astoria,Drinking Chocolate,20
+2023-01-20,Astoria,Drinking Chocolate,13
+2023-01-21,Astoria,Drinking Chocolate,29
+2023-01-22,Astoria,Drinking Chocolate,28
+2023-01-23,Astoria,Drinking Chocolate,35
+2023-01-24,Astoria,Drinking Chocolate,30
+2023-01-25,Astoria,Drinking Chocolate,26
+2023-01-26,Astoria,Drinking Chocolate,18
+2023-01-27,Astoria,Drinking Chocolate,31
+2023-01-28,Astoria,Drinking Chocolate,18
+2023-01-29,Astoria,Drinking Chocolate,37
+2023-01-30,Astoria,Drinking Chocolate,14
+2023-01-31,Astoria,Drinking Chocolate,17
+2023-02-01,Astoria,Drinking Chocolate,28
+2023-02-02,Astoria,Drinking Chocolate,27
+2023-02-03,Astoria,Drinking Chocolate,38
+2023-02-04,Astoria,Drinking Chocolate,25
+2023-02-05,Astoria,Drinking Chocolate,22
+2023-02-06,Astoria,Drinking Chocolate,20
+2023-02-07,Astoria,Drinking Chocolate,25
+2023-02-08,Astoria,Drinking Chocolate,29
+2023-02-09,Astoria,Drinking Chocolate,18
+2023-02-10,Astoria,Drinking Chocolate,25
+2023-02-11,Astoria,Drinking Chocolate,21
+2023-02-12,Astoria,Drinking Chocolate,25
+2023-02-13,Astoria,Drinking Chocolate,22
+2023-02-14,Astoria,Drinking Chocolate,20
+2023-02-15,Astoria,Drinking Chocolate,34
+2023-02-16,Astoria,Drinking Chocolate,29
+2023-02-17,Astoria,Drinking Chocolate,21
+2023-02-18,Astoria,Drinking Chocolate,37
+2023-02-19,Astoria,Drinking Chocolate,27
+2023-02-20,Astoria,Drinking Chocolate,19
+2023-02-21,Astoria,Drinking Chocolate,17
+2023-02-22,Astoria,Drinking Chocolate,35
+2023-02-23,Astoria,Drinking Chocolate,32
+2023-02-24,Astoria,Drinking Chocolate,37
+2023-02-25,Astoria,Drinking Chocolate,18
+2023-02-26,Astoria,Drinking Chocolate,23
+2023-02-27,Astoria,Drinking Chocolate,33
+2023-02-28,Astoria,Drinking Chocolate,17
+2023-03-01,Astoria,Drinking Chocolate,29
+2023-03-02,Astoria,Drinking Chocolate,29
+2023-03-03,Astoria,Drinking Chocolate,34
+2023-03-04,Astoria,Drinking Chocolate,28
+2023-03-05,Astoria,Drinking Chocolate,44
+2023-03-06,Astoria,Drinking Chocolate,28
+2023-03-07,Astoria,Drinking Chocolate,22
+2023-03-08,Astoria,Drinking Chocolate,25
+2023-03-09,Astoria,Drinking Chocolate,26
+2023-03-10,Astoria,Drinking Chocolate,23
+2023-03-11,Astoria,Drinking Chocolate,20
+2023-03-12,Astoria,Drinking Chocolate,15
+2023-03-13,Astoria,Drinking Chocolate,23
+2023-03-14,Astoria,Drinking Chocolate,13
+2023-03-15,Astoria,Drinking Chocolate,29
+2023-03-16,Astoria,Drinking Chocolate,31
+2023-03-17,Astoria,Drinking Chocolate,21
+2023-03-18,Astoria,Drinking Chocolate,31
+2023-03-19,Astoria,Drinking Chocolate,38
+2023-03-20,Astoria,Drinking Chocolate,23
+2023-03-21,Astoria,Drinking Chocolate,27
+2023-03-22,Astoria,Drinking Chocolate,29
+2023-03-23,Astoria,Drinking Chocolate,46
+2023-03-24,Astoria,Drinking Chocolate,22
+2023-03-25,Astoria,Drinking Chocolate,28
+2023-03-26,Astoria,Drinking Chocolate,28
+2023-03-27,Astoria,Drinking Chocolate,37
+2023-03-28,Astoria,Drinking Chocolate,25
+2023-03-29,Astoria,Drinking Chocolate,37
+2023-03-30,Astoria,Drinking Chocolate,21
+2023-03-31,Astoria,Drinking Chocolate,19
+2023-04-01,Astoria,Drinking Chocolate,35
+2023-04-02,Astoria,Drinking Chocolate,41
+2023-04-03,Astoria,Drinking Chocolate,51
+2023-04-04,Astoria,Drinking Chocolate,41
+2023-04-05,Astoria,Drinking Chocolate,47
+2023-04-06,Astoria,Drinking Chocolate,32
+2023-04-07,Astoria,Drinking Chocolate,25
+2023-04-08,Astoria,Drinking Chocolate,38
+2023-04-09,Astoria,Drinking Chocolate,27
+2023-04-10,Astoria,Drinking Chocolate,31
+2023-04-11,Astoria,Drinking Chocolate,38
+2023-04-12,Astoria,Drinking Chocolate,26
+2023-04-13,Astoria,Drinking Chocolate,31
+2023-04-14,Astoria,Drinking Chocolate,28
+2023-04-15,Astoria,Drinking Chocolate,41
+2023-04-16,Astoria,Drinking Chocolate,37
+2023-04-17,Astoria,Drinking Chocolate,26
+2023-04-18,Astoria,Drinking Chocolate,34
+2023-04-19,Astoria,Drinking Chocolate,31
+2023-04-20,Astoria,Drinking Chocolate,27
+2023-04-21,Astoria,Drinking Chocolate,25
+2023-04-22,Astoria,Drinking Chocolate,40
+2023-04-23,Astoria,Drinking Chocolate,50
+2023-04-24,Astoria,Drinking Chocolate,47
+2023-04-25,Astoria,Drinking Chocolate,41
+2023-04-26,Astoria,Drinking Chocolate,45
+2023-04-27,Astoria,Drinking Chocolate,55
+2023-04-28,Astoria,Drinking Chocolate,26
+2023-04-29,Astoria,Drinking Chocolate,51
+2023-04-30,Astoria,Drinking Chocolate,37
+2023-05-01,Astoria,Drinking Chocolate,54
+2023-05-02,Astoria,Drinking Chocolate,49
+2023-05-03,Astoria,Drinking Chocolate,60
+2023-05-04,Astoria,Drinking Chocolate,53
+2023-05-05,Astoria,Drinking Chocolate,57
+2023-05-06,Astoria,Drinking Chocolate,38
+2023-05-07,Astoria,Drinking Chocolate,43
+2023-05-08,Astoria,Drinking Chocolate,49
+2023-05-09,Astoria,Drinking Chocolate,29
+2023-05-10,Astoria,Drinking Chocolate,43
+2023-05-11,Astoria,Drinking Chocolate,24
+2023-05-12,Astoria,Drinking Chocolate,37
+2023-05-13,Astoria,Drinking Chocolate,38
+2023-05-14,Astoria,Drinking Chocolate,44
+2023-05-15,Astoria,Drinking Chocolate,49
+2023-05-16,Astoria,Drinking Chocolate,51
+2023-05-17,Astoria,Drinking Chocolate,45
+2023-05-18,Astoria,Drinking Chocolate,53
+2023-05-19,Astoria,Drinking Chocolate,52
+2023-05-20,Astoria,Drinking Chocolate,31
+2023-05-21,Astoria,Drinking Chocolate,37
+2023-05-22,Astoria,Drinking Chocolate,44
+2023-05-23,Astoria,Drinking Chocolate,58
+2023-05-24,Astoria,Drinking Chocolate,54
+2023-05-25,Astoria,Drinking Chocolate,62
+2023-05-26,Astoria,Drinking Chocolate,41
+2023-05-27,Astoria,Drinking Chocolate,52
+2023-05-28,Astoria,Drinking Chocolate,40
+2023-05-29,Astoria,Drinking Chocolate,69
+2023-05-30,Astoria,Drinking Chocolate,43
+2023-05-31,Astoria,Drinking Chocolate,36
+2023-06-01,Astoria,Drinking Chocolate,54
+2023-06-02,Astoria,Drinking Chocolate,58
+2023-06-03,Astoria,Drinking Chocolate,72
+2023-06-04,Astoria,Drinking Chocolate,50
+2023-06-05,Astoria,Drinking Chocolate,59
+2023-06-06,Astoria,Drinking Chocolate,47
+2023-06-07,Astoria,Drinking Chocolate,45
+2023-06-08,Astoria,Drinking Chocolate,44
+2023-06-09,Astoria,Drinking Chocolate,35
+2023-06-10,Astoria,Drinking Chocolate,36
+2023-06-11,Astoria,Drinking Chocolate,37
+2023-06-12,Astoria,Drinking Chocolate,34
+2023-06-13,Astoria,Drinking Chocolate,51
+2023-06-14,Astoria,Drinking Chocolate,38
+2023-06-15,Astoria,Drinking Chocolate,51
+2023-06-16,Astoria,Drinking Chocolate,51
+2023-06-17,Astoria,Drinking Chocolate,41
+2023-06-18,Astoria,Drinking Chocolate,58
+2023-06-19,Astoria,Drinking Chocolate,55
+2023-06-20,Astoria,Drinking Chocolate,35
+2023-06-21,Astoria,Drinking Chocolate,37
+2023-06-22,Astoria,Drinking Chocolate,56
+2023-06-23,Astoria,Drinking Chocolate,54
+2023-06-24,Astoria,Drinking Chocolate,64
+2023-06-25,Astoria,Drinking Chocolate,58
+2023-06-26,Astoria,Drinking Chocolate,52
+2023-06-27,Astoria,Drinking Chocolate,66
+2023-06-28,Astoria,Drinking Chocolate,39
+2023-06-29,Astoria,Drinking Chocolate,64
+2023-06-30,Astoria,Drinking Chocolate,39
+2023-01-01,Astoria,Flavours,0
+2023-01-02,Astoria,Flavours,0
+2023-01-03,Astoria,Flavours,0
+2023-01-04,Astoria,Flavours,0
+2023-01-05,Astoria,Flavours,0
+2023-01-06,Astoria,Flavours,0
+2023-01-07,Astoria,Flavours,0
+2023-01-08,Astoria,Flavours,0
+2023-01-09,Astoria,Flavours,0
+2023-01-10,Astoria,Flavours,25
+2023-01-11,Astoria,Flavours,17
+2023-01-12,Astoria,Flavours,13
+2023-01-13,Astoria,Flavours,20
+2023-01-14,Astoria,Flavours,25
+2023-01-15,Astoria,Flavours,23
+2023-01-16,Astoria,Flavours,24
+2023-01-17,Astoria,Flavours,24
+2023-01-18,Astoria,Flavours,19
+2023-01-19,Astoria,Flavours,25
+2023-01-20,Astoria,Flavours,8
+2023-01-21,Astoria,Flavours,29
+2023-01-22,Astoria,Flavours,0
+2023-01-23,Astoria,Flavours,0
+2023-01-24,Astoria,Flavours,0
+2023-01-25,Astoria,Flavours,0
+2023-01-26,Astoria,Flavours,0
+2023-01-27,Astoria,Flavours,0
+2023-01-28,Astoria,Flavours,0
+2023-01-29,Astoria,Flavours,0
+2023-01-30,Astoria,Flavours,13
+2023-01-31,Astoria,Flavours,6
+2023-02-01,Astoria,Flavours,0
+2023-02-02,Astoria,Flavours,0
+2023-02-03,Astoria,Flavours,0
+2023-02-04,Astoria,Flavours,0
+2023-02-05,Astoria,Flavours,0
+2023-02-06,Astoria,Flavours,0
+2023-02-07,Astoria,Flavours,0
+2023-02-08,Astoria,Flavours,2
+2023-02-09,Astoria,Flavours,0
+2023-02-10,Astoria,Flavours,37
+2023-02-11,Astoria,Flavours,14
+2023-02-12,Astoria,Flavours,17
+2023-02-13,Astoria,Flavours,14
+2023-02-14,Astoria,Flavours,24
+2023-02-15,Astoria,Flavours,35
+2023-02-16,Astoria,Flavours,18
+2023-02-17,Astoria,Flavours,19
+2023-02-18,Astoria,Flavours,25
+2023-02-19,Astoria,Flavours,14
+2023-02-20,Astoria,Flavours,11
+2023-02-21,Astoria,Flavours,26
+2023-02-22,Astoria,Flavours,0
+2023-02-23,Astoria,Flavours,0
+2023-02-24,Astoria,Flavours,0
+2023-02-25,Astoria,Flavours,0
+2023-02-26,Astoria,Flavours,0
+2023-02-27,Astoria,Flavours,0
+2023-02-28,Astoria,Flavours,0
+2023-03-01,Astoria,Flavours,0
+2023-03-02,Astoria,Flavours,0
+2023-03-03,Astoria,Flavours,0
+2023-03-04,Astoria,Flavours,0
+2023-03-05,Astoria,Flavours,0
+2023-03-06,Astoria,Flavours,0
+2023-03-07,Astoria,Flavours,0
+2023-03-08,Astoria,Flavours,0
+2023-03-09,Astoria,Flavours,0
+2023-03-10,Astoria,Flavours,32
+2023-03-11,Astoria,Flavours,28
+2023-03-12,Astoria,Flavours,12
+2023-03-13,Astoria,Flavours,19
+2023-03-14,Astoria,Flavours,26
+2023-03-15,Astoria,Flavours,27
+2023-03-16,Astoria,Flavours,15
+2023-03-17,Astoria,Flavours,29
+2023-03-18,Astoria,Flavours,29
+2023-03-19,Astoria,Flavours,21
+2023-03-20,Astoria,Flavours,14
+2023-03-21,Astoria,Flavours,23
+2023-03-22,Astoria,Flavours,0
+2023-03-23,Astoria,Flavours,0
+2023-03-24,Astoria,Flavours,0
+2023-03-25,Astoria,Flavours,0
+2023-03-26,Astoria,Flavours,0
+2023-03-27,Astoria,Flavours,0
+2023-03-28,Astoria,Flavours,0
+2023-03-29,Astoria,Flavours,0
+2023-03-30,Astoria,Flavours,15
+2023-03-31,Astoria,Flavours,13
+2023-04-01,Astoria,Flavours,0
+2023-04-02,Astoria,Flavours,0
+2023-04-03,Astoria,Flavours,0
+2023-04-04,Astoria,Flavours,0
+2023-04-05,Astoria,Flavours,0
+2023-04-06,Astoria,Flavours,0
+2023-04-07,Astoria,Flavours,0
+2023-04-08,Astoria,Flavours,0
+2023-04-09,Astoria,Flavours,4
+2023-04-10,Astoria,Flavours,40
+2023-04-11,Astoria,Flavours,31
+2023-04-12,Astoria,Flavours,19
+2023-04-13,Astoria,Flavours,24
+2023-04-14,Astoria,Flavours,29
+2023-04-15,Astoria,Flavours,30
+2023-04-16,Astoria,Flavours,31
+2023-04-17,Astoria,Flavours,28
+2023-04-18,Astoria,Flavours,30
+2023-04-19,Astoria,Flavours,27
+2023-04-20,Astoria,Flavours,17
+2023-04-21,Astoria,Flavours,34
+2023-04-22,Astoria,Flavours,0
+2023-04-23,Astoria,Flavours,0
+2023-04-24,Astoria,Flavours,0
+2023-04-25,Astoria,Flavours,0
+2023-04-26,Astoria,Flavours,0
+2023-04-27,Astoria,Flavours,0
+2023-04-28,Astoria,Flavours,0
+2023-04-29,Astoria,Flavours,0
+2023-04-30,Astoria,Flavours,16
+2023-05-01,Astoria,Flavours,0
+2023-05-02,Astoria,Flavours,0
+2023-05-03,Astoria,Flavours,0
+2023-05-04,Astoria,Flavours,0
+2023-05-05,Astoria,Flavours,0
+2023-05-06,Astoria,Flavours,0
+2023-05-07,Astoria,Flavours,0
+2023-05-08,Astoria,Flavours,3
+2023-05-09,Astoria,Flavours,9
+2023-05-10,Astoria,Flavours,52
+2023-05-11,Astoria,Flavours,34
+2023-05-12,Astoria,Flavours,31
+2023-05-13,Astoria,Flavours,28
+2023-05-14,Astoria,Flavours,43
+2023-05-15,Astoria,Flavours,38
+2023-05-16,Astoria,Flavours,43
+2023-05-17,Astoria,Flavours,37
+2023-05-18,Astoria,Flavours,45
+2023-05-19,Astoria,Flavours,46
+2023-05-20,Astoria,Flavours,23
+2023-05-21,Astoria,Flavours,39
+2023-05-22,Astoria,Flavours,0
+2023-05-23,Astoria,Flavours,0
+2023-05-24,Astoria,Flavours,0
+2023-05-25,Astoria,Flavours,0
+2023-05-26,Astoria,Flavours,0
+2023-05-27,Astoria,Flavours,0
+2023-05-28,Astoria,Flavours,0
+2023-05-29,Astoria,Flavours,0
+2023-05-30,Astoria,Flavours,17
+2023-05-31,Astoria,Flavours,17
+2023-06-01,Astoria,Flavours,0
+2023-06-02,Astoria,Flavours,0
+2023-06-03,Astoria,Flavours,0
+2023-06-04,Astoria,Flavours,0
+2023-06-05,Astoria,Flavours,0
+2023-06-06,Astoria,Flavours,0
+2023-06-07,Astoria,Flavours,0
+2023-06-08,Astoria,Flavours,3
+2023-06-09,Astoria,Flavours,7
+2023-06-10,Astoria,Flavours,54
+2023-06-11,Astoria,Flavours,49
+2023-06-12,Astoria,Flavours,27
+2023-06-13,Astoria,Flavours,29
+2023-06-14,Astoria,Flavours,36
+2023-06-15,Astoria,Flavours,48
+2023-06-16,Astoria,Flavours,46
+2023-06-17,Astoria,Flavours,38
+2023-06-18,Astoria,Flavours,35
+2023-06-19,Astoria,Flavours,45
+2023-06-20,Astoria,Flavours,23
+2023-06-21,Astoria,Flavours,43
+2023-06-22,Astoria,Flavours,0
+2023-06-23,Astoria,Flavours,0
+2023-06-24,Astoria,Flavours,0
+2023-06-25,Astoria,Flavours,0
+2023-06-26,Astoria,Flavours,0
+2023-06-27,Astoria,Flavours,0
+2023-06-28,Astoria,Flavours,0
+2023-06-29,Astoria,Flavours,0
+2023-06-30,Astoria,Flavours,28
+2023-01-01,Astoria,Loose Tea,0
+2023-01-02,Astoria,Loose Tea,0
+2023-01-03,Astoria,Loose Tea,0
+2023-01-04,Astoria,Loose Tea,0
+2023-01-05,Astoria,Loose Tea,0
+2023-01-06,Astoria,Loose Tea,0
+2023-01-07,Astoria,Loose Tea,0
+2023-01-08,Astoria,Loose Tea,5
+2023-01-09,Astoria,Loose Tea,4
+2023-01-10,Astoria,Loose Tea,2
+2023-01-11,Astoria,Loose Tea,1
+2023-01-12,Astoria,Loose Tea,4
+2023-01-13,Astoria,Loose Tea,0
+2023-01-14,Astoria,Loose Tea,2
+2023-01-15,Astoria,Loose Tea,2
+2023-01-16,Astoria,Loose Tea,3
+2023-01-17,Astoria,Loose Tea,2
+2023-01-18,Astoria,Loose Tea,4
+2023-01-19,Astoria,Loose Tea,1
+2023-01-20,Astoria,Loose Tea,5
+2023-01-21,Astoria,Loose Tea,0
+2023-01-22,Astoria,Loose Tea,0
+2023-01-23,Astoria,Loose Tea,0
+2023-01-24,Astoria,Loose Tea,0
+2023-01-25,Astoria,Loose Tea,0
+2023-01-26,Astoria,Loose Tea,0
+2023-01-27,Astoria,Loose Tea,0
+2023-01-28,Astoria,Loose Tea,0
+2023-01-29,Astoria,Loose Tea,0
+2023-01-30,Astoria,Loose Tea,1
+2023-01-31,Astoria,Loose Tea,7
+2023-02-01,Astoria,Loose Tea,0
+2023-02-02,Astoria,Loose Tea,0
+2023-02-03,Astoria,Loose Tea,0
+2023-02-04,Astoria,Loose Tea,0
+2023-02-05,Astoria,Loose Tea,0
+2023-02-06,Astoria,Loose Tea,0
+2023-02-07,Astoria,Loose Tea,0
+2023-02-08,Astoria,Loose Tea,3
+2023-02-09,Astoria,Loose Tea,1
+2023-02-10,Astoria,Loose Tea,1
+2023-02-11,Astoria,Loose Tea,2
+2023-02-12,Astoria,Loose Tea,7
+2023-02-13,Astoria,Loose Tea,0
+2023-02-14,Astoria,Loose Tea,3
+2023-02-15,Astoria,Loose Tea,2
+2023-02-16,Astoria,Loose Tea,4
+2023-02-17,Astoria,Loose Tea,1
+2023-02-18,Astoria,Loose Tea,2
+2023-02-19,Astoria,Loose Tea,3
+2023-02-20,Astoria,Loose Tea,6
+2023-02-21,Astoria,Loose Tea,2
+2023-02-22,Astoria,Loose Tea,0
+2023-02-23,Astoria,Loose Tea,0
+2023-02-24,Astoria,Loose Tea,0
+2023-02-25,Astoria,Loose Tea,0
+2023-02-26,Astoria,Loose Tea,0
+2023-02-27,Astoria,Loose Tea,0
+2023-02-28,Astoria,Loose Tea,0
+2023-03-01,Astoria,Loose Tea,0
+2023-03-02,Astoria,Loose Tea,0
+2023-03-03,Astoria,Loose Tea,0
+2023-03-04,Astoria,Loose Tea,0
+2023-03-05,Astoria,Loose Tea,0
+2023-03-06,Astoria,Loose Tea,0
+2023-03-07,Astoria,Loose Tea,0
+2023-03-08,Astoria,Loose Tea,4
+2023-03-09,Astoria,Loose Tea,3
+2023-03-10,Astoria,Loose Tea,3
+2023-03-11,Astoria,Loose Tea,0
+2023-03-12,Astoria,Loose Tea,3
+2023-03-13,Astoria,Loose Tea,0
+2023-03-14,Astoria,Loose Tea,0
+2023-03-15,Astoria,Loose Tea,5
+2023-03-16,Astoria,Loose Tea,3
+2023-03-17,Astoria,Loose Tea,6
+2023-03-18,Astoria,Loose Tea,4
+2023-03-19,Astoria,Loose Tea,2
+2023-03-20,Astoria,Loose Tea,10
+2023-03-21,Astoria,Loose Tea,2
+2023-03-22,Astoria,Loose Tea,0
+2023-03-23,Astoria,Loose Tea,0
+2023-03-24,Astoria,Loose Tea,0
+2023-03-25,Astoria,Loose Tea,0
+2023-03-26,Astoria,Loose Tea,0
+2023-03-27,Astoria,Loose Tea,0
+2023-03-28,Astoria,Loose Tea,0
+2023-03-29,Astoria,Loose Tea,0
+2023-03-30,Astoria,Loose Tea,5
+2023-03-31,Astoria,Loose Tea,1
+2023-04-01,Astoria,Loose Tea,0
+2023-04-02,Astoria,Loose Tea,0
+2023-04-03,Astoria,Loose Tea,0
+2023-04-04,Astoria,Loose Tea,0
+2023-04-05,Astoria,Loose Tea,0
+2023-04-06,Astoria,Loose Tea,0
+2023-04-07,Astoria,Loose Tea,0
+2023-04-08,Astoria,Loose Tea,6
+2023-04-09,Astoria,Loose Tea,6
+2023-04-10,Astoria,Loose Tea,2
+2023-04-11,Astoria,Loose Tea,3
+2023-04-12,Astoria,Loose Tea,7
+2023-04-13,Astoria,Loose Tea,0
+2023-04-14,Astoria,Loose Tea,2
+2023-04-15,Astoria,Loose Tea,2
+2023-04-16,Astoria,Loose Tea,6
+2023-04-17,Astoria,Loose Tea,2
+2023-04-18,Astoria,Loose Tea,7
+2023-04-19,Astoria,Loose Tea,3
+2023-04-20,Astoria,Loose Tea,8
+2023-04-21,Astoria,Loose Tea,3
+2023-04-22,Astoria,Loose Tea,0
+2023-04-23,Astoria,Loose Tea,0
+2023-04-24,Astoria,Loose Tea,0
+2023-04-25,Astoria,Loose Tea,0
+2023-04-26,Astoria,Loose Tea,0
+2023-04-27,Astoria,Loose Tea,0
+2023-04-28,Astoria,Loose Tea,0
+2023-04-29,Astoria,Loose Tea,0
+2023-04-30,Astoria,Loose Tea,3
+2023-05-01,Astoria,Loose Tea,0
+2023-05-02,Astoria,Loose Tea,0
+2023-05-03,Astoria,Loose Tea,0
+2023-05-04,Astoria,Loose Tea,0
+2023-05-05,Astoria,Loose Tea,0
+2023-05-06,Astoria,Loose Tea,0
+2023-05-07,Astoria,Loose Tea,0
+2023-05-08,Astoria,Loose Tea,6
+2023-05-09,Astoria,Loose Tea,6
+2023-05-10,Astoria,Loose Tea,4
+2023-05-11,Astoria,Loose Tea,4
+2023-05-12,Astoria,Loose Tea,6
+2023-05-13,Astoria,Loose Tea,0
+2023-05-14,Astoria,Loose Tea,4
+2023-05-15,Astoria,Loose Tea,4
+2023-05-16,Astoria,Loose Tea,7
+2023-05-17,Astoria,Loose Tea,5
+2023-05-18,Astoria,Loose Tea,6
+2023-05-19,Astoria,Loose Tea,4
+2023-05-20,Astoria,Loose Tea,13
+2023-05-21,Astoria,Loose Tea,2
+2023-05-22,Astoria,Loose Tea,0
+2023-05-23,Astoria,Loose Tea,0
+2023-05-24,Astoria,Loose Tea,0
+2023-05-25,Astoria,Loose Tea,0
+2023-05-26,Astoria,Loose Tea,0
+2023-05-27,Astoria,Loose Tea,0
+2023-05-28,Astoria,Loose Tea,0
+2023-05-29,Astoria,Loose Tea,0
+2023-05-30,Astoria,Loose Tea,1
+2023-05-31,Astoria,Loose Tea,2
+2023-06-01,Astoria,Loose Tea,0
+2023-06-02,Astoria,Loose Tea,0
+2023-06-03,Astoria,Loose Tea,0
+2023-06-04,Astoria,Loose Tea,0
+2023-06-05,Astoria,Loose Tea,0
+2023-06-06,Astoria,Loose Tea,0
+2023-06-07,Astoria,Loose Tea,0
+2023-06-08,Astoria,Loose Tea,10
+2023-06-09,Astoria,Loose Tea,7
+2023-06-10,Astoria,Loose Tea,4
+2023-06-11,Astoria,Loose Tea,5
+2023-06-12,Astoria,Loose Tea,7
+2023-06-13,Astoria,Loose Tea,0
+2023-06-14,Astoria,Loose Tea,4
+2023-06-15,Astoria,Loose Tea,3
+2023-06-16,Astoria,Loose Tea,7
+2023-06-17,Astoria,Loose Tea,4
+2023-06-18,Astoria,Loose Tea,7
+2023-06-19,Astoria,Loose Tea,6
+2023-06-20,Astoria,Loose Tea,9
+2023-06-21,Astoria,Loose Tea,2
+2023-06-22,Astoria,Loose Tea,0
+2023-06-23,Astoria,Loose Tea,0
+2023-06-24,Astoria,Loose Tea,0
+2023-06-25,Astoria,Loose Tea,0
+2023-06-26,Astoria,Loose Tea,0
+2023-06-27,Astoria,Loose Tea,0
+2023-06-28,Astoria,Loose Tea,0
+2023-06-29,Astoria,Loose Tea,0
+2023-06-30,Astoria,Loose Tea,4
+2023-01-01,Astoria,Packaged Chocolate,0
+2023-01-02,Astoria,Packaged Chocolate,0
+2023-01-03,Astoria,Packaged Chocolate,0
+2023-01-04,Astoria,Packaged Chocolate,0
+2023-01-05,Astoria,Packaged Chocolate,0
+2023-01-06,Astoria,Packaged Chocolate,0
+2023-01-07,Astoria,Packaged Chocolate,0
+2023-01-08,Astoria,Packaged Chocolate,0
+2023-01-09,Astoria,Packaged Chocolate,4
+2023-01-10,Astoria,Packaged Chocolate,0
+2023-01-11,Astoria,Packaged Chocolate,0
+2023-01-12,Astoria,Packaged Chocolate,1
+2023-01-13,Astoria,Packaged Chocolate,0
+2023-01-14,Astoria,Packaged Chocolate,1
+2023-01-15,Astoria,Packaged Chocolate,2
+2023-01-16,Astoria,Packaged Chocolate,2
+2023-01-17,Astoria,Packaged Chocolate,0
+2023-01-18,Astoria,Packaged Chocolate,1
+2023-01-19,Astoria,Packaged Chocolate,2
+2023-01-20,Astoria,Packaged Chocolate,2
+2023-01-21,Astoria,Packaged Chocolate,0
+2023-01-22,Astoria,Packaged Chocolate,0
+2023-01-23,Astoria,Packaged Chocolate,0
+2023-01-24,Astoria,Packaged Chocolate,0
+2023-01-25,Astoria,Packaged Chocolate,0
+2023-01-26,Astoria,Packaged Chocolate,0
+2023-01-27,Astoria,Packaged Chocolate,0
+2023-01-28,Astoria,Packaged Chocolate,0
+2023-01-29,Astoria,Packaged Chocolate,0
+2023-01-30,Astoria,Packaged Chocolate,0
+2023-01-31,Astoria,Packaged Chocolate,0
+2023-02-01,Astoria,Packaged Chocolate,0
+2023-02-02,Astoria,Packaged Chocolate,0
+2023-02-03,Astoria,Packaged Chocolate,0
+2023-02-04,Astoria,Packaged Chocolate,0
+2023-02-05,Astoria,Packaged Chocolate,0
+2023-02-06,Astoria,Packaged Chocolate,0
+2023-02-07,Astoria,Packaged Chocolate,0
+2023-02-08,Astoria,Packaged Chocolate,1
+2023-02-09,Astoria,Packaged Chocolate,1
+2023-02-10,Astoria,Packaged Chocolate,1
+2023-02-11,Astoria,Packaged Chocolate,0
+2023-02-12,Astoria,Packaged Chocolate,2
+2023-02-13,Astoria,Packaged Chocolate,0
+2023-02-14,Astoria,Packaged Chocolate,1
+2023-02-15,Astoria,Packaged Chocolate,1
+2023-02-16,Astoria,Packaged Chocolate,0
+2023-02-17,Astoria,Packaged Chocolate,0
+2023-02-18,Astoria,Packaged Chocolate,1
+2023-02-19,Astoria,Packaged Chocolate,0
+2023-02-20,Astoria,Packaged Chocolate,1
+2023-02-21,Astoria,Packaged Chocolate,2
+2023-02-22,Astoria,Packaged Chocolate,0
+2023-02-23,Astoria,Packaged Chocolate,0
+2023-02-24,Astoria,Packaged Chocolate,0
+2023-02-25,Astoria,Packaged Chocolate,0
+2023-02-26,Astoria,Packaged Chocolate,0
+2023-02-27,Astoria,Packaged Chocolate,0
+2023-02-28,Astoria,Packaged Chocolate,0
+2023-03-01,Astoria,Packaged Chocolate,0
+2023-03-02,Astoria,Packaged Chocolate,0
+2023-03-03,Astoria,Packaged Chocolate,0
+2023-03-04,Astoria,Packaged Chocolate,0
+2023-03-05,Astoria,Packaged Chocolate,0
+2023-03-06,Astoria,Packaged Chocolate,0
+2023-03-07,Astoria,Packaged Chocolate,0
+2023-03-08,Astoria,Packaged Chocolate,1
+2023-03-09,Astoria,Packaged Chocolate,3
+2023-03-10,Astoria,Packaged Chocolate,0
+2023-03-11,Astoria,Packaged Chocolate,1
+2023-03-12,Astoria,Packaged Chocolate,2
+2023-03-13,Astoria,Packaged Chocolate,0
+2023-03-14,Astoria,Packaged Chocolate,0
+2023-03-15,Astoria,Packaged Chocolate,0
+2023-03-16,Astoria,Packaged Chocolate,1
+2023-03-17,Astoria,Packaged Chocolate,0
+2023-03-18,Astoria,Packaged Chocolate,1
+2023-03-19,Astoria,Packaged Chocolate,1
+2023-03-20,Astoria,Packaged Chocolate,3
+2023-03-21,Astoria,Packaged Chocolate,0
+2023-03-22,Astoria,Packaged Chocolate,0
+2023-03-23,Astoria,Packaged Chocolate,0
+2023-03-24,Astoria,Packaged Chocolate,0
+2023-03-25,Astoria,Packaged Chocolate,0
+2023-03-26,Astoria,Packaged Chocolate,0
+2023-03-27,Astoria,Packaged Chocolate,0
+2023-03-28,Astoria,Packaged Chocolate,0
+2023-03-29,Astoria,Packaged Chocolate,0
+2023-03-30,Astoria,Packaged Chocolate,0
+2023-03-31,Astoria,Packaged Chocolate,0
+2023-04-01,Astoria,Packaged Chocolate,0
+2023-04-02,Astoria,Packaged Chocolate,0
+2023-04-03,Astoria,Packaged Chocolate,0
+2023-04-04,Astoria,Packaged Chocolate,0
+2023-04-05,Astoria,Packaged Chocolate,0
+2023-04-06,Astoria,Packaged Chocolate,0
+2023-04-07,Astoria,Packaged Chocolate,0
+2023-04-08,Astoria,Packaged Chocolate,2
+2023-04-09,Astoria,Packaged Chocolate,2
+2023-04-10,Astoria,Packaged Chocolate,2
+2023-04-11,Astoria,Packaged Chocolate,1
+2023-04-12,Astoria,Packaged Chocolate,1
+2023-04-13,Astoria,Packaged Chocolate,0
+2023-04-14,Astoria,Packaged Chocolate,1
+2023-04-15,Astoria,Packaged Chocolate,3
+2023-04-16,Astoria,Packaged Chocolate,2
+2023-04-17,Astoria,Packaged Chocolate,0
+2023-04-18,Astoria,Packaged Chocolate,4
+2023-04-19,Astoria,Packaged Chocolate,2
+2023-04-20,Astoria,Packaged Chocolate,1
+2023-04-21,Astoria,Packaged Chocolate,3
+2023-04-22,Astoria,Packaged Chocolate,0
+2023-04-23,Astoria,Packaged Chocolate,0
+2023-04-24,Astoria,Packaged Chocolate,0
+2023-04-25,Astoria,Packaged Chocolate,0
+2023-04-26,Astoria,Packaged Chocolate,0
+2023-04-27,Astoria,Packaged Chocolate,0
+2023-04-28,Astoria,Packaged Chocolate,0
+2023-04-29,Astoria,Packaged Chocolate,0
+2023-04-30,Astoria,Packaged Chocolate,0
+2023-05-01,Astoria,Packaged Chocolate,0
+2023-05-02,Astoria,Packaged Chocolate,0
+2023-05-03,Astoria,Packaged Chocolate,0
+2023-05-04,Astoria,Packaged Chocolate,0
+2023-05-05,Astoria,Packaged Chocolate,0
+2023-05-06,Astoria,Packaged Chocolate,0
+2023-05-07,Astoria,Packaged Chocolate,0
+2023-05-08,Astoria,Packaged Chocolate,3
+2023-05-09,Astoria,Packaged Chocolate,2
+2023-05-10,Astoria,Packaged Chocolate,2
+2023-05-11,Astoria,Packaged Chocolate,1
+2023-05-12,Astoria,Packaged Chocolate,1
+2023-05-13,Astoria,Packaged Chocolate,0
+2023-05-14,Astoria,Packaged Chocolate,2
+2023-05-15,Astoria,Packaged Chocolate,2
+2023-05-16,Astoria,Packaged Chocolate,0
+2023-05-17,Astoria,Packaged Chocolate,1
+2023-05-18,Astoria,Packaged Chocolate,4
+2023-05-19,Astoria,Packaged Chocolate,1
+2023-05-20,Astoria,Packaged Chocolate,3
+2023-05-21,Astoria,Packaged Chocolate,3
+2023-05-22,Astoria,Packaged Chocolate,0
+2023-05-23,Astoria,Packaged Chocolate,0
+2023-05-24,Astoria,Packaged Chocolate,0
+2023-05-25,Astoria,Packaged Chocolate,0
+2023-05-26,Astoria,Packaged Chocolate,0
+2023-05-27,Astoria,Packaged Chocolate,0
+2023-05-28,Astoria,Packaged Chocolate,0
+2023-05-29,Astoria,Packaged Chocolate,0
+2023-05-30,Astoria,Packaged Chocolate,1
+2023-05-31,Astoria,Packaged Chocolate,2
+2023-06-01,Astoria,Packaged Chocolate,0
+2023-06-02,Astoria,Packaged Chocolate,0
+2023-06-03,Astoria,Packaged Chocolate,0
+2023-06-04,Astoria,Packaged Chocolate,0
+2023-06-05,Astoria,Packaged Chocolate,0
+2023-06-06,Astoria,Packaged Chocolate,0
+2023-06-07,Astoria,Packaged Chocolate,0
+2023-06-08,Astoria,Packaged Chocolate,2
+2023-06-09,Astoria,Packaged Chocolate,2
+2023-06-10,Astoria,Packaged Chocolate,1
+2023-06-11,Astoria,Packaged Chocolate,1
+2023-06-12,Astoria,Packaged Chocolate,1
+2023-06-13,Astoria,Packaged Chocolate,0
+2023-06-14,Astoria,Packaged Chocolate,0
+2023-06-15,Astoria,Packaged Chocolate,3
+2023-06-16,Astoria,Packaged Chocolate,1
+2023-06-17,Astoria,Packaged Chocolate,1
+2023-06-18,Astoria,Packaged Chocolate,1
+2023-06-19,Astoria,Packaged Chocolate,2
+2023-06-20,Astoria,Packaged Chocolate,3
+2023-06-21,Astoria,Packaged Chocolate,1
+2023-06-22,Astoria,Packaged Chocolate,0
+2023-06-23,Astoria,Packaged Chocolate,0
+2023-06-24,Astoria,Packaged Chocolate,0
+2023-06-25,Astoria,Packaged Chocolate,0
+2023-06-26,Astoria,Packaged Chocolate,0
+2023-06-27,Astoria,Packaged Chocolate,0
+2023-06-28,Astoria,Packaged Chocolate,0
+2023-06-29,Astoria,Packaged Chocolate,0
+2023-06-30,Astoria,Packaged Chocolate,0
+2023-01-01,Astoria,Tea,99
+2023-01-02,Astoria,Tea,103
+2023-01-03,Astoria,Tea,97
+2023-01-04,Astoria,Tea,100
+2023-01-05,Astoria,Tea,101
+2023-01-06,Astoria,Tea,81
+2023-01-07,Astoria,Tea,99
+2023-01-08,Astoria,Tea,74
+2023-01-09,Astoria,Tea,75
+2023-01-10,Astoria,Tea,101
+2023-01-11,Astoria,Tea,69
+2023-01-12,Astoria,Tea,59
+2023-01-13,Astoria,Tea,89
+2023-01-14,Astoria,Tea,56
+2023-01-15,Astoria,Tea,127
+2023-01-16,Astoria,Tea,92
+2023-01-17,Astoria,Tea,101
+2023-01-18,Astoria,Tea,98
+2023-01-19,Astoria,Tea,89
+2023-01-20,Astoria,Tea,61
+2023-01-21,Astoria,Tea,86
+2023-01-22,Astoria,Tea,92
+2023-01-23,Astoria,Tea,98
+2023-01-24,Astoria,Tea,104
+2023-01-25,Astoria,Tea,110
+2023-01-26,Astoria,Tea,99
+2023-01-27,Astoria,Tea,105
+2023-01-28,Astoria,Tea,80
+2023-01-29,Astoria,Tea,98
+2023-01-30,Astoria,Tea,80
+2023-01-31,Astoria,Tea,64
+2023-02-01,Astoria,Tea,106
+2023-02-02,Astoria,Tea,121
+2023-02-03,Astoria,Tea,104
+2023-02-04,Astoria,Tea,89
+2023-02-05,Astoria,Tea,92
+2023-02-06,Astoria,Tea,80
+2023-02-07,Astoria,Tea,97
+2023-02-08,Astoria,Tea,94
+2023-02-09,Astoria,Tea,75
+2023-02-10,Astoria,Tea,103
+2023-02-11,Astoria,Tea,66
+2023-02-12,Astoria,Tea,44
+2023-02-13,Astoria,Tea,71
+2023-02-14,Astoria,Tea,64
+2023-02-15,Astoria,Tea,110
+2023-02-16,Astoria,Tea,105
+2023-02-17,Astoria,Tea,81
+2023-02-18,Astoria,Tea,85
+2023-02-19,Astoria,Tea,118
+2023-02-20,Astoria,Tea,49
+2023-02-21,Astoria,Tea,69
+2023-02-22,Astoria,Tea,127
+2023-02-23,Astoria,Tea,105
+2023-02-24,Astoria,Tea,80
+2023-02-25,Astoria,Tea,95
+2023-02-26,Astoria,Tea,123
+2023-02-27,Astoria,Tea,128
+2023-02-28,Astoria,Tea,100
+2023-03-01,Astoria,Tea,145
+2023-03-02,Astoria,Tea,137
+2023-03-03,Astoria,Tea,130
+2023-03-04,Astoria,Tea,133
+2023-03-05,Astoria,Tea,123
+2023-03-06,Astoria,Tea,78
+2023-03-07,Astoria,Tea,102
+2023-03-08,Astoria,Tea,103
+2023-03-09,Astoria,Tea,74
+2023-03-10,Astoria,Tea,118
+2023-03-11,Astoria,Tea,101
+2023-03-12,Astoria,Tea,42
+2023-03-13,Astoria,Tea,99
+2023-03-14,Astoria,Tea,92
+2023-03-15,Astoria,Tea,115
+2023-03-16,Astoria,Tea,118
+2023-03-17,Astoria,Tea,135
+2023-03-18,Astoria,Tea,110
+2023-03-19,Astoria,Tea,135
+2023-03-20,Astoria,Tea,73
+2023-03-21,Astoria,Tea,74
+2023-03-22,Astoria,Tea,145
+2023-03-23,Astoria,Tea,110
+2023-03-24,Astoria,Tea,113
+2023-03-25,Astoria,Tea,121
+2023-03-26,Astoria,Tea,134
+2023-03-27,Astoria,Tea,125
+2023-03-28,Astoria,Tea,122
+2023-03-29,Astoria,Tea,105
+2023-03-30,Astoria,Tea,112
+2023-03-31,Astoria,Tea,91
+2023-04-01,Astoria,Tea,159
+2023-04-02,Astoria,Tea,159
+2023-04-03,Astoria,Tea,140
+2023-04-04,Astoria,Tea,152
+2023-04-05,Astoria,Tea,132
+2023-04-06,Astoria,Tea,127
+2023-04-07,Astoria,Tea,131
+2023-04-08,Astoria,Tea,148
+2023-04-09,Astoria,Tea,107
+2023-04-10,Astoria,Tea,130
+2023-04-11,Astoria,Tea,143
+2023-04-12,Astoria,Tea,65
+2023-04-13,Astoria,Tea,113
+2023-04-14,Astoria,Tea,109
+2023-04-15,Astoria,Tea,149
+2023-04-16,Astoria,Tea,132
+2023-04-17,Astoria,Tea,151
+2023-04-18,Astoria,Tea,147
+2023-04-19,Astoria,Tea,156
+2023-04-20,Astoria,Tea,70
+2023-04-21,Astoria,Tea,102
+2023-04-22,Astoria,Tea,144
+2023-04-23,Astoria,Tea,141
+2023-04-24,Astoria,Tea,157
+2023-04-25,Astoria,Tea,145
+2023-04-26,Astoria,Tea,149
+2023-04-27,Astoria,Tea,190
+2023-04-28,Astoria,Tea,138
+2023-04-29,Astoria,Tea,126
+2023-04-30,Astoria,Tea,138
+2023-05-01,Astoria,Tea,195
+2023-05-02,Astoria,Tea,213
+2023-05-03,Astoria,Tea,181
+2023-05-04,Astoria,Tea,191
+2023-05-05,Astoria,Tea,191
+2023-05-06,Astoria,Tea,151
+2023-05-07,Astoria,Tea,189
+2023-05-08,Astoria,Tea,180
+2023-05-09,Astoria,Tea,123
+2023-05-10,Astoria,Tea,181
+2023-05-11,Astoria,Tea,164
+2023-05-12,Astoria,Tea,81
+2023-05-13,Astoria,Tea,157
+2023-05-14,Astoria,Tea,146
+2023-05-15,Astoria,Tea,201
+2023-05-16,Astoria,Tea,191
+2023-05-17,Astoria,Tea,183
+2023-05-18,Astoria,Tea,171
+2023-05-19,Astoria,Tea,206
+2023-05-20,Astoria,Tea,101
+2023-05-21,Astoria,Tea,137
+2023-05-22,Astoria,Tea,240
+2023-05-23,Astoria,Tea,181
+2023-05-24,Astoria,Tea,190
+2023-05-25,Astoria,Tea,183
+2023-05-26,Astoria,Tea,200
+2023-05-27,Astoria,Tea,218
+2023-05-28,Astoria,Tea,187
+2023-05-29,Astoria,Tea,182
+2023-05-30,Astoria,Tea,191
+2023-05-31,Astoria,Tea,170
+2023-06-01,Astoria,Tea,210
+2023-06-02,Astoria,Tea,241
+2023-06-03,Astoria,Tea,202
+2023-06-04,Astoria,Tea,212
+2023-06-05,Astoria,Tea,189
+2023-06-06,Astoria,Tea,154
+2023-06-07,Astoria,Tea,188
+2023-06-08,Astoria,Tea,187
+2023-06-09,Astoria,Tea,135
+2023-06-10,Astoria,Tea,179
+2023-06-11,Astoria,Tea,183
+2023-06-12,Astoria,Tea,103
+2023-06-13,Astoria,Tea,162
+2023-06-14,Astoria,Tea,142
+2023-06-15,Astoria,Tea,192
+2023-06-16,Astoria,Tea,209
+2023-06-17,Astoria,Tea,219
+2023-06-18,Astoria,Tea,203
+2023-06-19,Astoria,Tea,232
+2023-06-20,Astoria,Tea,110
+2023-06-21,Astoria,Tea,146
+2023-06-22,Astoria,Tea,252
+2023-06-23,Astoria,Tea,218
+2023-06-24,Astoria,Tea,217
+2023-06-25,Astoria,Tea,205
+2023-06-26,Astoria,Tea,215
+2023-06-27,Astoria,Tea,224
+2023-06-28,Astoria,Tea,214
+2023-06-29,Astoria,Tea,220
+2023-06-30,Astoria,Tea,177
+2023-01-01,Hell's Kitchen,Bakery,18
+2023-01-02,Hell's Kitchen,Bakery,23
+2023-01-03,Hell's Kitchen,Bakery,29
+2023-01-04,Hell's Kitchen,Bakery,16
+2023-01-05,Hell's Kitchen,Bakery,17
+2023-01-06,Hell's Kitchen,Bakery,25
+2023-01-07,Hell's Kitchen,Bakery,30
+2023-01-08,Hell's Kitchen,Bakery,28
+2023-01-09,Hell's Kitchen,Bakery,25
+2023-01-10,Hell's Kitchen,Bakery,26
+2023-01-11,Hell's Kitchen,Bakery,34
+2023-01-12,Hell's Kitchen,Bakery,24
+2023-01-13,Hell's Kitchen,Bakery,35
+2023-01-14,Hell's Kitchen,Bakery,51
+2023-01-15,Hell's Kitchen,Bakery,35
+2023-01-16,Hell's Kitchen,Bakery,37
+2023-01-17,Hell's Kitchen,Bakery,22
+2023-01-18,Hell's Kitchen,Bakery,26
+2023-01-19,Hell's Kitchen,Bakery,38
+2023-01-20,Hell's Kitchen,Bakery,26
+2023-01-21,Hell's Kitchen,Bakery,39
+2023-01-22,Hell's Kitchen,Bakery,26
+2023-01-23,Hell's Kitchen,Bakery,35
+2023-01-24,Hell's Kitchen,Bakery,24
+2023-01-25,Hell's Kitchen,Bakery,35
+2023-01-26,Hell's Kitchen,Bakery,36
+2023-01-27,Hell's Kitchen,Bakery,12
+2023-01-28,Hell's Kitchen,Bakery,24
+2023-01-29,Hell's Kitchen,Bakery,25
+2023-01-30,Hell's Kitchen,Bakery,25
+2023-01-31,Hell's Kitchen,Bakery,30
+2023-02-01,Hell's Kitchen,Bakery,20
+2023-02-02,Hell's Kitchen,Bakery,22
+2023-02-03,Hell's Kitchen,Bakery,27
+2023-02-04,Hell's Kitchen,Bakery,22
+2023-02-05,Hell's Kitchen,Bakery,16
+2023-02-06,Hell's Kitchen,Bakery,22
+2023-02-07,Hell's Kitchen,Bakery,29
+2023-02-08,Hell's Kitchen,Bakery,23
+2023-02-09,Hell's Kitchen,Bakery,37
+2023-02-10,Hell's Kitchen,Bakery,43
+2023-02-11,Hell's Kitchen,Bakery,39
+2023-02-12,Hell's Kitchen,Bakery,33
+2023-02-13,Hell's Kitchen,Bakery,34
+2023-02-14,Hell's Kitchen,Bakery,55
+2023-02-15,Hell's Kitchen,Bakery,30
+2023-02-16,Hell's Kitchen,Bakery,32
+2023-02-17,Hell's Kitchen,Bakery,27
+2023-02-18,Hell's Kitchen,Bakery,28
+2023-02-19,Hell's Kitchen,Bakery,48
+2023-02-20,Hell's Kitchen,Bakery,29
+2023-02-21,Hell's Kitchen,Bakery,33
+2023-02-22,Hell's Kitchen,Bakery,25
+2023-02-23,Hell's Kitchen,Bakery,34
+2023-02-24,Hell's Kitchen,Bakery,28
+2023-02-25,Hell's Kitchen,Bakery,31
+2023-02-26,Hell's Kitchen,Bakery,36
+2023-02-27,Hell's Kitchen,Bakery,13
+2023-02-28,Hell's Kitchen,Bakery,23
+2023-03-01,Hell's Kitchen,Bakery,22
+2023-03-02,Hell's Kitchen,Bakery,28
+2023-03-03,Hell's Kitchen,Bakery,26
+2023-03-04,Hell's Kitchen,Bakery,20
+2023-03-05,Hell's Kitchen,Bakery,19
+2023-03-06,Hell's Kitchen,Bakery,23
+2023-03-07,Hell's Kitchen,Bakery,40
+2023-03-08,Hell's Kitchen,Bakery,45
+2023-03-09,Hell's Kitchen,Bakery,40
+2023-03-10,Hell's Kitchen,Bakery,47
+2023-03-11,Hell's Kitchen,Bakery,38
+2023-03-12,Hell's Kitchen,Bakery,37
+2023-03-13,Hell's Kitchen,Bakery,36
+2023-03-14,Hell's Kitchen,Bakery,62
+2023-03-15,Hell's Kitchen,Bakery,39
+2023-03-16,Hell's Kitchen,Bakery,41
+2023-03-17,Hell's Kitchen,Bakery,27
+2023-03-18,Hell's Kitchen,Bakery,39
+2023-03-19,Hell's Kitchen,Bakery,48
+2023-03-20,Hell's Kitchen,Bakery,33
+2023-03-21,Hell's Kitchen,Bakery,49
+2023-03-22,Hell's Kitchen,Bakery,42
+2023-03-23,Hell's Kitchen,Bakery,40
+2023-03-24,Hell's Kitchen,Bakery,41
+2023-03-25,Hell's Kitchen,Bakery,34
+2023-03-26,Hell's Kitchen,Bakery,40
+2023-03-27,Hell's Kitchen,Bakery,30
+2023-03-28,Hell's Kitchen,Bakery,36
+2023-03-29,Hell's Kitchen,Bakery,21
+2023-03-30,Hell's Kitchen,Bakery,41
+2023-03-31,Hell's Kitchen,Bakery,37
+2023-04-01,Hell's Kitchen,Bakery,31
+2023-04-02,Hell's Kitchen,Bakery,30
+2023-04-03,Hell's Kitchen,Bakery,31
+2023-04-04,Hell's Kitchen,Bakery,27
+2023-04-05,Hell's Kitchen,Bakery,33
+2023-04-06,Hell's Kitchen,Bakery,28
+2023-04-07,Hell's Kitchen,Bakery,55
+2023-04-08,Hell's Kitchen,Bakery,50
+2023-04-09,Hell's Kitchen,Bakery,45
+2023-04-10,Hell's Kitchen,Bakery,54
+2023-04-11,Hell's Kitchen,Bakery,48
+2023-04-12,Hell's Kitchen,Bakery,43
+2023-04-13,Hell's Kitchen,Bakery,56
+2023-04-14,Hell's Kitchen,Bakery,72
+2023-04-15,Hell's Kitchen,Bakery,50
+2023-04-16,Hell's Kitchen,Bakery,57
+2023-04-17,Hell's Kitchen,Bakery,39
+2023-04-18,Hell's Kitchen,Bakery,46
+2023-04-19,Hell's Kitchen,Bakery,55
+2023-04-20,Hell's Kitchen,Bakery,32
+2023-04-21,Hell's Kitchen,Bakery,54
+2023-04-22,Hell's Kitchen,Bakery,37
+2023-04-23,Hell's Kitchen,Bakery,42
+2023-04-24,Hell's Kitchen,Bakery,43
+2023-04-25,Hell's Kitchen,Bakery,49
+2023-04-26,Hell's Kitchen,Bakery,56
+2023-04-27,Hell's Kitchen,Bakery,28
+2023-04-28,Hell's Kitchen,Bakery,31
+2023-04-29,Hell's Kitchen,Bakery,33
+2023-04-30,Hell's Kitchen,Bakery,54
+2023-05-01,Hell's Kitchen,Bakery,47
+2023-05-02,Hell's Kitchen,Bakery,36
+2023-05-03,Hell's Kitchen,Bakery,38
+2023-05-04,Hell's Kitchen,Bakery,38
+2023-05-05,Hell's Kitchen,Bakery,33
+2023-05-06,Hell's Kitchen,Bakery,40
+2023-05-07,Hell's Kitchen,Bakery,68
+2023-05-08,Hell's Kitchen,Bakery,62
+2023-05-09,Hell's Kitchen,Bakery,59
+2023-05-10,Hell's Kitchen,Bakery,71
+2023-05-11,Hell's Kitchen,Bakery,65
+2023-05-12,Hell's Kitchen,Bakery,52
+2023-05-13,Hell's Kitchen,Bakery,76
+2023-05-14,Hell's Kitchen,Bakery,86
+2023-05-15,Hell's Kitchen,Bakery,55
+2023-05-16,Hell's Kitchen,Bakery,66
+2023-05-17,Hell's Kitchen,Bakery,43
+2023-05-18,Hell's Kitchen,Bakery,65
+2023-05-19,Hell's Kitchen,Bakery,75
+2023-05-20,Hell's Kitchen,Bakery,48
+2023-05-21,Hell's Kitchen,Bakery,65
+2023-05-22,Hell's Kitchen,Bakery,58
+2023-05-23,Hell's Kitchen,Bakery,71
+2023-05-24,Hell's Kitchen,Bakery,56
+2023-05-25,Hell's Kitchen,Bakery,63
+2023-05-26,Hell's Kitchen,Bakery,66
+2023-05-27,Hell's Kitchen,Bakery,38
+2023-05-28,Hell's Kitchen,Bakery,46
+2023-05-29,Hell's Kitchen,Bakery,39
+2023-05-30,Hell's Kitchen,Bakery,51
+2023-05-31,Hell's Kitchen,Bakery,50
+2023-06-01,Hell's Kitchen,Bakery,51
+2023-06-02,Hell's Kitchen,Bakery,39
+2023-06-03,Hell's Kitchen,Bakery,37
+2023-06-04,Hell's Kitchen,Bakery,40
+2023-06-05,Hell's Kitchen,Bakery,41
+2023-06-06,Hell's Kitchen,Bakery,37
+2023-06-07,Hell's Kitchen,Bakery,74
+2023-06-08,Hell's Kitchen,Bakery,69
+2023-06-09,Hell's Kitchen,Bakery,70
+2023-06-10,Hell's Kitchen,Bakery,65
+2023-06-11,Hell's Kitchen,Bakery,76
+2023-06-12,Hell's Kitchen,Bakery,59
+2023-06-13,Hell's Kitchen,Bakery,72
+2023-06-14,Hell's Kitchen,Bakery,97
+2023-06-15,Hell's Kitchen,Bakery,61
+2023-06-16,Hell's Kitchen,Bakery,72
+2023-06-17,Hell's Kitchen,Bakery,49
+2023-06-18,Hell's Kitchen,Bakery,72
+2023-06-19,Hell's Kitchen,Bakery,84
+2023-06-20,Hell's Kitchen,Bakery,49
+2023-06-21,Hell's Kitchen,Bakery,77
+2023-06-22,Hell's Kitchen,Bakery,58
+2023-06-23,Hell's Kitchen,Bakery,62
+2023-06-24,Hell's Kitchen,Bakery,60
+2023-06-25,Hell's Kitchen,Bakery,75
+2023-06-26,Hell's Kitchen,Bakery,71
+2023-06-27,Hell's Kitchen,Bakery,37
+2023-06-28,Hell's Kitchen,Bakery,50
+2023-06-29,Hell's Kitchen,Bakery,38
+2023-06-30,Hell's Kitchen,Bakery,65
+2023-01-01,Hell's Kitchen,Branded,0
+2023-01-02,Hell's Kitchen,Branded,0
+2023-01-03,Hell's Kitchen,Branded,0
+2023-01-04,Hell's Kitchen,Branded,0
+2023-01-05,Hell's Kitchen,Branded,0
+2023-01-06,Hell's Kitchen,Branded,0
+2023-01-07,Hell's Kitchen,Branded,0
+2023-01-08,Hell's Kitchen,Branded,0
+2023-01-09,Hell's Kitchen,Branded,0
+2023-01-10,Hell's Kitchen,Branded,1
+2023-01-11,Hell's Kitchen,Branded,2
+2023-01-12,Hell's Kitchen,Branded,1
+2023-01-13,Hell's Kitchen,Branded,0
+2023-01-14,Hell's Kitchen,Branded,0
+2023-01-15,Hell's Kitchen,Branded,2
+2023-01-16,Hell's Kitchen,Branded,0
+2023-01-17,Hell's Kitchen,Branded,0
+2023-01-18,Hell's Kitchen,Branded,1
+2023-01-19,Hell's Kitchen,Branded,1
+2023-01-20,Hell's Kitchen,Branded,1
+2023-01-21,Hell's Kitchen,Branded,2
+2023-01-22,Hell's Kitchen,Branded,0
+2023-01-23,Hell's Kitchen,Branded,0
+2023-01-24,Hell's Kitchen,Branded,0
+2023-01-25,Hell's Kitchen,Branded,0
+2023-01-26,Hell's Kitchen,Branded,0
+2023-01-27,Hell's Kitchen,Branded,0
+2023-01-28,Hell's Kitchen,Branded,0
+2023-01-29,Hell's Kitchen,Branded,0
+2023-01-30,Hell's Kitchen,Branded,0
+2023-01-31,Hell's Kitchen,Branded,0
+2023-02-01,Hell's Kitchen,Branded,0
+2023-02-02,Hell's Kitchen,Branded,0
+2023-02-03,Hell's Kitchen,Branded,0
+2023-02-04,Hell's Kitchen,Branded,0
+2023-02-05,Hell's Kitchen,Branded,0
+2023-02-06,Hell's Kitchen,Branded,0
+2023-02-07,Hell's Kitchen,Branded,0
+2023-02-08,Hell's Kitchen,Branded,0
+2023-02-09,Hell's Kitchen,Branded,0
+2023-02-10,Hell's Kitchen,Branded,0
+2023-02-11,Hell's Kitchen,Branded,1
+2023-02-12,Hell's Kitchen,Branded,3
+2023-02-13,Hell's Kitchen,Branded,0
+2023-02-14,Hell's Kitchen,Branded,0
+2023-02-15,Hell's Kitchen,Branded,1
+2023-02-16,Hell's Kitchen,Branded,2
+2023-02-17,Hell's Kitchen,Branded,0
+2023-02-18,Hell's Kitchen,Branded,1
+2023-02-19,Hell's Kitchen,Branded,1
+2023-02-20,Hell's Kitchen,Branded,4
+2023-02-21,Hell's Kitchen,Branded,1
+2023-02-22,Hell's Kitchen,Branded,0
+2023-02-23,Hell's Kitchen,Branded,0
+2023-02-24,Hell's Kitchen,Branded,0
+2023-02-25,Hell's Kitchen,Branded,0
+2023-02-26,Hell's Kitchen,Branded,0
+2023-02-27,Hell's Kitchen,Branded,0
+2023-02-28,Hell's Kitchen,Branded,0
+2023-03-01,Hell's Kitchen,Branded,0
+2023-03-02,Hell's Kitchen,Branded,0
+2023-03-03,Hell's Kitchen,Branded,0
+2023-03-04,Hell's Kitchen,Branded,0
+2023-03-05,Hell's Kitchen,Branded,0
+2023-03-06,Hell's Kitchen,Branded,0
+2023-03-07,Hell's Kitchen,Branded,0
+2023-03-08,Hell's Kitchen,Branded,0
+2023-03-09,Hell's Kitchen,Branded,0
+2023-03-10,Hell's Kitchen,Branded,1
+2023-03-11,Hell's Kitchen,Branded,2
+2023-03-12,Hell's Kitchen,Branded,2
+2023-03-13,Hell's Kitchen,Branded,0
+2023-03-14,Hell's Kitchen,Branded,0
+2023-03-15,Hell's Kitchen,Branded,1
+2023-03-16,Hell's Kitchen,Branded,1
+2023-03-17,Hell's Kitchen,Branded,0
+2023-03-18,Hell's Kitchen,Branded,1
+2023-03-19,Hell's Kitchen,Branded,0
+2023-03-20,Hell's Kitchen,Branded,2
+2023-03-21,Hell's Kitchen,Branded,2
+2023-03-22,Hell's Kitchen,Branded,0
+2023-03-23,Hell's Kitchen,Branded,0
+2023-03-24,Hell's Kitchen,Branded,0
+2023-03-25,Hell's Kitchen,Branded,0
+2023-03-26,Hell's Kitchen,Branded,0
+2023-03-27,Hell's Kitchen,Branded,0
+2023-03-28,Hell's Kitchen,Branded,0
+2023-03-29,Hell's Kitchen,Branded,0
+2023-03-30,Hell's Kitchen,Branded,1
+2023-03-31,Hell's Kitchen,Branded,0
+2023-04-01,Hell's Kitchen,Branded,0
+2023-04-02,Hell's Kitchen,Branded,0
+2023-04-03,Hell's Kitchen,Branded,0
+2023-04-04,Hell's Kitchen,Branded,0
+2023-04-05,Hell's Kitchen,Branded,0
+2023-04-06,Hell's Kitchen,Branded,0
+2023-04-07,Hell's Kitchen,Branded,0
+2023-04-08,Hell's Kitchen,Branded,0
+2023-04-09,Hell's Kitchen,Branded,0
+2023-04-10,Hell's Kitchen,Branded,1
+2023-04-11,Hell's Kitchen,Branded,4
+2023-04-12,Hell's Kitchen,Branded,3
+2023-04-13,Hell's Kitchen,Branded,0
+2023-04-14,Hell's Kitchen,Branded,0
+2023-04-15,Hell's Kitchen,Branded,2
+2023-04-16,Hell's Kitchen,Branded,3
+2023-04-17,Hell's Kitchen,Branded,1
+2023-04-18,Hell's Kitchen,Branded,3
+2023-04-19,Hell's Kitchen,Branded,1
+2023-04-20,Hell's Kitchen,Branded,4
+2023-04-21,Hell's Kitchen,Branded,2
+2023-04-22,Hell's Kitchen,Branded,0
+2023-04-23,Hell's Kitchen,Branded,0
+2023-04-24,Hell's Kitchen,Branded,0
+2023-04-25,Hell's Kitchen,Branded,0
+2023-04-26,Hell's Kitchen,Branded,0
+2023-04-27,Hell's Kitchen,Branded,0
+2023-04-28,Hell's Kitchen,Branded,0
+2023-04-29,Hell's Kitchen,Branded,0
+2023-04-30,Hell's Kitchen,Branded,0
+2023-05-01,Hell's Kitchen,Branded,0
+2023-05-02,Hell's Kitchen,Branded,0
+2023-05-03,Hell's Kitchen,Branded,0
+2023-05-04,Hell's Kitchen,Branded,0
+2023-05-05,Hell's Kitchen,Branded,0
+2023-05-06,Hell's Kitchen,Branded,0
+2023-05-07,Hell's Kitchen,Branded,0
+2023-05-08,Hell's Kitchen,Branded,0
+2023-05-09,Hell's Kitchen,Branded,0
+2023-05-10,Hell's Kitchen,Branded,2
+2023-05-11,Hell's Kitchen,Branded,5
+2023-05-12,Hell's Kitchen,Branded,2
+2023-05-13,Hell's Kitchen,Branded,0
+2023-05-14,Hell's Kitchen,Branded,0
+2023-05-15,Hell's Kitchen,Branded,2
+2023-05-16,Hell's Kitchen,Branded,1
+2023-05-17,Hell's Kitchen,Branded,0
+2023-05-18,Hell's Kitchen,Branded,3
+2023-05-19,Hell's Kitchen,Branded,2
+2023-05-20,Hell's Kitchen,Branded,5
+2023-05-21,Hell's Kitchen,Branded,4
+2023-05-22,Hell's Kitchen,Branded,0
+2023-05-23,Hell's Kitchen,Branded,0
+2023-05-24,Hell's Kitchen,Branded,0
+2023-05-25,Hell's Kitchen,Branded,0
+2023-05-26,Hell's Kitchen,Branded,0
+2023-05-27,Hell's Kitchen,Branded,0
+2023-05-28,Hell's Kitchen,Branded,0
+2023-05-29,Hell's Kitchen,Branded,0
+2023-05-30,Hell's Kitchen,Branded,1
+2023-05-31,Hell's Kitchen,Branded,3
+2023-06-01,Hell's Kitchen,Branded,0
+2023-06-02,Hell's Kitchen,Branded,0
+2023-06-03,Hell's Kitchen,Branded,0
+2023-06-04,Hell's Kitchen,Branded,0
+2023-06-05,Hell's Kitchen,Branded,0
+2023-06-06,Hell's Kitchen,Branded,0
+2023-06-07,Hell's Kitchen,Branded,0
+2023-06-08,Hell's Kitchen,Branded,0
+2023-06-09,Hell's Kitchen,Branded,0
+2023-06-10,Hell's Kitchen,Branded,2
+2023-06-11,Hell's Kitchen,Branded,4
+2023-06-12,Hell's Kitchen,Branded,3
+2023-06-13,Hell's Kitchen,Branded,0
+2023-06-14,Hell's Kitchen,Branded,0
+2023-06-15,Hell's Kitchen,Branded,3
+2023-06-16,Hell's Kitchen,Branded,3
+2023-06-17,Hell's Kitchen,Branded,0
+2023-06-18,Hell's Kitchen,Branded,3
+2023-06-19,Hell's Kitchen,Branded,2
+2023-06-20,Hell's Kitchen,Branded,3
+2023-06-21,Hell's Kitchen,Branded,4
+2023-06-22,Hell's Kitchen,Branded,0
+2023-06-23,Hell's Kitchen,Branded,0
+2023-06-24,Hell's Kitchen,Branded,0
+2023-06-25,Hell's Kitchen,Branded,0
+2023-06-26,Hell's Kitchen,Branded,0
+2023-06-27,Hell's Kitchen,Branded,0
+2023-06-28,Hell's Kitchen,Branded,0
+2023-06-29,Hell's Kitchen,Branded,0
+2023-06-30,Hell's Kitchen,Branded,0
+2023-01-01,Hell's Kitchen,Coffee,133
+2023-01-02,Hell's Kitchen,Coffee,134
+2023-01-03,Hell's Kitchen,Coffee,114
+2023-01-04,Hell's Kitchen,Coffee,130
+2023-01-05,Hell's Kitchen,Coffee,109
+2023-01-06,Hell's Kitchen,Coffee,136
+2023-01-07,Hell's Kitchen,Coffee,149
+2023-01-08,Hell's Kitchen,Coffee,122
+2023-01-09,Hell's Kitchen,Coffee,100
+2023-01-10,Hell's Kitchen,Coffee,111
+2023-01-11,Hell's Kitchen,Coffee,113
+2023-01-12,Hell's Kitchen,Coffee,98
+2023-01-13,Hell's Kitchen,Coffee,164
+2023-01-14,Hell's Kitchen,Coffee,128
+2023-01-15,Hell's Kitchen,Coffee,84
+2023-01-16,Hell's Kitchen,Coffee,120
+2023-01-17,Hell's Kitchen,Coffee,79
+2023-01-18,Hell's Kitchen,Coffee,88
+2023-01-19,Hell's Kitchen,Coffee,120
+2023-01-20,Hell's Kitchen,Coffee,122
+2023-01-21,Hell's Kitchen,Coffee,121
+2023-01-22,Hell's Kitchen,Coffee,81
+2023-01-23,Hell's Kitchen,Coffee,130
+2023-01-24,Hell's Kitchen,Coffee,95
+2023-01-25,Hell's Kitchen,Coffee,114
+2023-01-26,Hell's Kitchen,Coffee,111
+2023-01-27,Hell's Kitchen,Coffee,119
+2023-01-28,Hell's Kitchen,Coffee,99
+2023-01-29,Hell's Kitchen,Coffee,99
+2023-01-30,Hell's Kitchen,Coffee,99
+2023-01-31,Hell's Kitchen,Coffee,84
+2023-02-01,Hell's Kitchen,Coffee,119
+2023-02-02,Hell's Kitchen,Coffee,131
+2023-02-03,Hell's Kitchen,Coffee,111
+2023-02-04,Hell's Kitchen,Coffee,143
+2023-02-05,Hell's Kitchen,Coffee,84
+2023-02-06,Hell's Kitchen,Coffee,138
+2023-02-07,Hell's Kitchen,Coffee,123
+2023-02-08,Hell's Kitchen,Coffee,144
+2023-02-09,Hell's Kitchen,Coffee,114
+2023-02-10,Hell's Kitchen,Coffee,135
+2023-02-11,Hell's Kitchen,Coffee,116
+2023-02-12,Hell's Kitchen,Coffee,112
+2023-02-13,Hell's Kitchen,Coffee,168
+2023-02-14,Hell's Kitchen,Coffee,136
+2023-02-15,Hell's Kitchen,Coffee,84
+2023-02-16,Hell's Kitchen,Coffee,89
+2023-02-17,Hell's Kitchen,Coffee,84
+2023-02-18,Hell's Kitchen,Coffee,121
+2023-02-19,Hell's Kitchen,Coffee,137
+2023-02-20,Hell's Kitchen,Coffee,115
+2023-02-21,Hell's Kitchen,Coffee,136
+2023-02-22,Hell's Kitchen,Coffee,116
+2023-02-23,Hell's Kitchen,Coffee,102
+2023-02-24,Hell's Kitchen,Coffee,104
+2023-02-25,Hell's Kitchen,Coffee,104
+2023-02-26,Hell's Kitchen,Coffee,122
+2023-02-27,Hell's Kitchen,Coffee,119
+2023-02-28,Hell's Kitchen,Coffee,106
+2023-03-01,Hell's Kitchen,Coffee,152
+2023-03-02,Hell's Kitchen,Coffee,159
+2023-03-03,Hell's Kitchen,Coffee,126
+2023-03-04,Hell's Kitchen,Coffee,132
+2023-03-05,Hell's Kitchen,Coffee,138
+2023-03-06,Hell's Kitchen,Coffee,143
+2023-03-07,Hell's Kitchen,Coffee,180
+2023-03-08,Hell's Kitchen,Coffee,153
+2023-03-09,Hell's Kitchen,Coffee,159
+2023-03-10,Hell's Kitchen,Coffee,145
+2023-03-11,Hell's Kitchen,Coffee,150
+2023-03-12,Hell's Kitchen,Coffee,150
+2023-03-13,Hell's Kitchen,Coffee,205
+2023-03-14,Hell's Kitchen,Coffee,142
+2023-03-15,Hell's Kitchen,Coffee,112
+2023-03-16,Hell's Kitchen,Coffee,147
+2023-03-17,Hell's Kitchen,Coffee,102
+2023-03-18,Hell's Kitchen,Coffee,129
+2023-03-19,Hell's Kitchen,Coffee,131
+2023-03-20,Hell's Kitchen,Coffee,135
+2023-03-21,Hell's Kitchen,Coffee,146
+2023-03-22,Hell's Kitchen,Coffee,112
+2023-03-23,Hell's Kitchen,Coffee,135
+2023-03-24,Hell's Kitchen,Coffee,126
+2023-03-25,Hell's Kitchen,Coffee,141
+2023-03-26,Hell's Kitchen,Coffee,118
+2023-03-27,Hell's Kitchen,Coffee,161
+2023-03-28,Hell's Kitchen,Coffee,137
+2023-03-29,Hell's Kitchen,Coffee,117
+2023-03-30,Hell's Kitchen,Coffee,133
+2023-03-31,Hell's Kitchen,Coffee,114
+2023-04-01,Hell's Kitchen,Coffee,193
+2023-04-02,Hell's Kitchen,Coffee,197
+2023-04-03,Hell's Kitchen,Coffee,154
+2023-04-04,Hell's Kitchen,Coffee,163
+2023-04-05,Hell's Kitchen,Coffee,140
+2023-04-06,Hell's Kitchen,Coffee,182
+2023-04-07,Hell's Kitchen,Coffee,217
+2023-04-08,Hell's Kitchen,Coffee,199
+2023-04-09,Hell's Kitchen,Coffee,195
+2023-04-10,Hell's Kitchen,Coffee,169
+2023-04-11,Hell's Kitchen,Coffee,179
+2023-04-12,Hell's Kitchen,Coffee,187
+2023-04-13,Hell's Kitchen,Coffee,224
+2023-04-14,Hell's Kitchen,Coffee,182
+2023-04-15,Hell's Kitchen,Coffee,133
+2023-04-16,Hell's Kitchen,Coffee,182
+2023-04-17,Hell's Kitchen,Coffee,111
+2023-04-18,Hell's Kitchen,Coffee,195
+2023-04-19,Hell's Kitchen,Coffee,170
+2023-04-20,Hell's Kitchen,Coffee,163
+2023-04-21,Hell's Kitchen,Coffee,182
+2023-04-22,Hell's Kitchen,Coffee,130
+2023-04-23,Hell's Kitchen,Coffee,161
+2023-04-24,Hell's Kitchen,Coffee,142
+2023-04-25,Hell's Kitchen,Coffee,160
+2023-04-26,Hell's Kitchen,Coffee,186
+2023-04-27,Hell's Kitchen,Coffee,199
+2023-04-28,Hell's Kitchen,Coffee,170
+2023-04-29,Hell's Kitchen,Coffee,155
+2023-04-30,Hell's Kitchen,Coffee,130
+2023-05-01,Hell's Kitchen,Coffee,226
+2023-05-02,Hell's Kitchen,Coffee,234
+2023-05-03,Hell's Kitchen,Coffee,217
+2023-05-04,Hell's Kitchen,Coffee,221
+2023-05-05,Hell's Kitchen,Coffee,203
+2023-05-06,Hell's Kitchen,Coffee,230
+2023-05-07,Hell's Kitchen,Coffee,268
+2023-05-08,Hell's Kitchen,Coffee,245
+2023-05-09,Hell's Kitchen,Coffee,250
+2023-05-10,Hell's Kitchen,Coffee,221
+2023-05-11,Hell's Kitchen,Coffee,227
+2023-05-12,Hell's Kitchen,Coffee,219
+2023-05-13,Hell's Kitchen,Coffee,282
+2023-05-14,Hell's Kitchen,Coffee,227
+2023-05-15,Hell's Kitchen,Coffee,157
+2023-05-16,Hell's Kitchen,Coffee,212
+2023-05-17,Hell's Kitchen,Coffee,138
+2023-05-18,Hell's Kitchen,Coffee,232
+2023-05-19,Hell's Kitchen,Coffee,218
+2023-05-20,Hell's Kitchen,Coffee,226
+2023-05-21,Hell's Kitchen,Coffee,235
+2023-05-22,Hell's Kitchen,Coffee,197
+2023-05-23,Hell's Kitchen,Coffee,235
+2023-05-24,Hell's Kitchen,Coffee,188
+2023-05-25,Hell's Kitchen,Coffee,180
+2023-05-26,Hell's Kitchen,Coffee,199
+2023-05-27,Hell's Kitchen,Coffee,237
+2023-05-28,Hell's Kitchen,Coffee,193
+2023-05-29,Hell's Kitchen,Coffee,173
+2023-05-30,Hell's Kitchen,Coffee,179
+2023-05-31,Hell's Kitchen,Coffee,172
+2023-06-01,Hell's Kitchen,Coffee,275
+2023-06-02,Hell's Kitchen,Coffee,254
+2023-06-03,Hell's Kitchen,Coffee,216
+2023-06-04,Hell's Kitchen,Coffee,272
+2023-06-05,Hell's Kitchen,Coffee,214
+2023-06-06,Hell's Kitchen,Coffee,263
+2023-06-07,Hell's Kitchen,Coffee,296
+2023-06-08,Hell's Kitchen,Coffee,268
+2023-06-09,Hell's Kitchen,Coffee,275
+2023-06-10,Hell's Kitchen,Coffee,244
+2023-06-11,Hell's Kitchen,Coffee,258
+2023-06-12,Hell's Kitchen,Coffee,236
+2023-06-13,Hell's Kitchen,Coffee,344
+2023-06-14,Hell's Kitchen,Coffee,267
+2023-06-15,Hell's Kitchen,Coffee,203
+2023-06-16,Hell's Kitchen,Coffee,237
+2023-06-17,Hell's Kitchen,Coffee,164
+2023-06-18,Hell's Kitchen,Coffee,263
+2023-06-19,Hell's Kitchen,Coffee,236
+2023-06-20,Hell's Kitchen,Coffee,231
+2023-06-21,Hell's Kitchen,Coffee,252
+2023-06-22,Hell's Kitchen,Coffee,200
+2023-06-23,Hell's Kitchen,Coffee,266
+2023-06-24,Hell's Kitchen,Coffee,228
+2023-06-25,Hell's Kitchen,Coffee,228
+2023-06-26,Hell's Kitchen,Coffee,241
+2023-06-27,Hell's Kitchen,Coffee,247
+2023-06-28,Hell's Kitchen,Coffee,205
+2023-06-29,Hell's Kitchen,Coffee,218
+2023-06-30,Hell's Kitchen,Coffee,179
+2023-01-01,Hell's Kitchen,Coffee beans,0
+2023-01-02,Hell's Kitchen,Coffee beans,0
+2023-01-03,Hell's Kitchen,Coffee beans,0
+2023-01-04,Hell's Kitchen,Coffee beans,0
+2023-01-05,Hell's Kitchen,Coffee beans,0
+2023-01-06,Hell's Kitchen,Coffee beans,0
+2023-01-07,Hell's Kitchen,Coffee beans,3
+2023-01-08,Hell's Kitchen,Coffee beans,2
+2023-01-09,Hell's Kitchen,Coffee beans,4
+2023-01-10,Hell's Kitchen,Coffee beans,0
+2023-01-11,Hell's Kitchen,Coffee beans,1
+2023-01-12,Hell's Kitchen,Coffee beans,2
+2023-01-13,Hell's Kitchen,Coffee beans,7
+2023-01-14,Hell's Kitchen,Coffee beans,7
+2023-01-15,Hell's Kitchen,Coffee beans,3
+2023-01-16,Hell's Kitchen,Coffee beans,4
+2023-01-17,Hell's Kitchen,Coffee beans,21
+2023-01-18,Hell's Kitchen,Coffee beans,4
+2023-01-19,Hell's Kitchen,Coffee beans,8
+2023-01-20,Hell's Kitchen,Coffee beans,4
+2023-01-21,Hell's Kitchen,Coffee beans,5
+2023-01-22,Hell's Kitchen,Coffee beans,2
+2023-01-23,Hell's Kitchen,Coffee beans,6
+2023-01-24,Hell's Kitchen,Coffee beans,6
+2023-01-25,Hell's Kitchen,Coffee beans,1
+2023-01-26,Hell's Kitchen,Coffee beans,3
+2023-01-27,Hell's Kitchen,Coffee beans,1
+2023-01-28,Hell's Kitchen,Coffee beans,0
+2023-01-29,Hell's Kitchen,Coffee beans,0
+2023-01-30,Hell's Kitchen,Coffee beans,6
+2023-01-31,Hell's Kitchen,Coffee beans,5
+2023-02-01,Hell's Kitchen,Coffee beans,0
+2023-02-02,Hell's Kitchen,Coffee beans,0
+2023-02-03,Hell's Kitchen,Coffee beans,0
+2023-02-04,Hell's Kitchen,Coffee beans,0
+2023-02-05,Hell's Kitchen,Coffee beans,0
+2023-02-06,Hell's Kitchen,Coffee beans,0
+2023-02-07,Hell's Kitchen,Coffee beans,3
+2023-02-08,Hell's Kitchen,Coffee beans,4
+2023-02-09,Hell's Kitchen,Coffee beans,0
+2023-02-10,Hell's Kitchen,Coffee beans,6
+2023-02-11,Hell's Kitchen,Coffee beans,4
+2023-02-12,Hell's Kitchen,Coffee beans,6
+2023-02-13,Hell's Kitchen,Coffee beans,7
+2023-02-14,Hell's Kitchen,Coffee beans,6
+2023-02-15,Hell's Kitchen,Coffee beans,3
+2023-02-16,Hell's Kitchen,Coffee beans,5
+2023-02-17,Hell's Kitchen,Coffee beans,1
+2023-02-18,Hell's Kitchen,Coffee beans,8
+2023-02-19,Hell's Kitchen,Coffee beans,7
+2023-02-20,Hell's Kitchen,Coffee beans,4
+2023-02-21,Hell's Kitchen,Coffee beans,2
+2023-02-22,Hell's Kitchen,Coffee beans,2
+2023-02-23,Hell's Kitchen,Coffee beans,6
+2023-02-24,Hell's Kitchen,Coffee beans,2
+2023-02-25,Hell's Kitchen,Coffee beans,2
+2023-02-26,Hell's Kitchen,Coffee beans,4
+2023-02-27,Hell's Kitchen,Coffee beans,0
+2023-02-28,Hell's Kitchen,Coffee beans,0
+2023-03-01,Hell's Kitchen,Coffee beans,0
+2023-03-02,Hell's Kitchen,Coffee beans,0
+2023-03-03,Hell's Kitchen,Coffee beans,0
+2023-03-04,Hell's Kitchen,Coffee beans,0
+2023-03-05,Hell's Kitchen,Coffee beans,0
+2023-03-06,Hell's Kitchen,Coffee beans,0
+2023-03-07,Hell's Kitchen,Coffee beans,2
+2023-03-08,Hell's Kitchen,Coffee beans,5
+2023-03-09,Hell's Kitchen,Coffee beans,6
+2023-03-10,Hell's Kitchen,Coffee beans,5
+2023-03-11,Hell's Kitchen,Coffee beans,2
+2023-03-12,Hell's Kitchen,Coffee beans,8
+2023-03-13,Hell's Kitchen,Coffee beans,9
+2023-03-14,Hell's Kitchen,Coffee beans,9
+2023-03-15,Hell's Kitchen,Coffee beans,0
+2023-03-16,Hell's Kitchen,Coffee beans,3
+2023-03-17,Hell's Kitchen,Coffee beans,6
+2023-03-18,Hell's Kitchen,Coffee beans,7
+2023-03-19,Hell's Kitchen,Coffee beans,4
+2023-03-20,Hell's Kitchen,Coffee beans,1
+2023-03-21,Hell's Kitchen,Coffee beans,4
+2023-03-22,Hell's Kitchen,Coffee beans,4
+2023-03-23,Hell's Kitchen,Coffee beans,6
+2023-03-24,Hell's Kitchen,Coffee beans,5
+2023-03-25,Hell's Kitchen,Coffee beans,3
+2023-03-26,Hell's Kitchen,Coffee beans,5
+2023-03-27,Hell's Kitchen,Coffee beans,0
+2023-03-28,Hell's Kitchen,Coffee beans,0
+2023-03-29,Hell's Kitchen,Coffee beans,0
+2023-03-30,Hell's Kitchen,Coffee beans,3
+2023-03-31,Hell's Kitchen,Coffee beans,1
+2023-04-01,Hell's Kitchen,Coffee beans,0
+2023-04-02,Hell's Kitchen,Coffee beans,0
+2023-04-03,Hell's Kitchen,Coffee beans,0
+2023-04-04,Hell's Kitchen,Coffee beans,0
+2023-04-05,Hell's Kitchen,Coffee beans,0
+2023-04-06,Hell's Kitchen,Coffee beans,0
+2023-04-07,Hell's Kitchen,Coffee beans,4
+2023-04-08,Hell's Kitchen,Coffee beans,4
+2023-04-09,Hell's Kitchen,Coffee beans,4
+2023-04-10,Hell's Kitchen,Coffee beans,5
+2023-04-11,Hell's Kitchen,Coffee beans,4
+2023-04-12,Hell's Kitchen,Coffee beans,6
+2023-04-13,Hell's Kitchen,Coffee beans,7
+2023-04-14,Hell's Kitchen,Coffee beans,15
+2023-04-15,Hell's Kitchen,Coffee beans,2
+2023-04-16,Hell's Kitchen,Coffee beans,5
+2023-04-17,Hell's Kitchen,Coffee beans,20
+2023-04-18,Hell's Kitchen,Coffee beans,6
+2023-04-19,Hell's Kitchen,Coffee beans,10
+2023-04-20,Hell's Kitchen,Coffee beans,2
+2023-04-21,Hell's Kitchen,Coffee beans,6
+2023-04-22,Hell's Kitchen,Coffee beans,4
+2023-04-23,Hell's Kitchen,Coffee beans,8
+2023-04-24,Hell's Kitchen,Coffee beans,6
+2023-04-25,Hell's Kitchen,Coffee beans,5
+2023-04-26,Hell's Kitchen,Coffee beans,8
+2023-04-27,Hell's Kitchen,Coffee beans,1
+2023-04-28,Hell's Kitchen,Coffee beans,0
+2023-04-29,Hell's Kitchen,Coffee beans,0
+2023-04-30,Hell's Kitchen,Coffee beans,2
+2023-05-01,Hell's Kitchen,Coffee beans,0
+2023-05-02,Hell's Kitchen,Coffee beans,0
+2023-05-03,Hell's Kitchen,Coffee beans,0
+2023-05-04,Hell's Kitchen,Coffee beans,0
+2023-05-05,Hell's Kitchen,Coffee beans,0
+2023-05-06,Hell's Kitchen,Coffee beans,0
+2023-05-07,Hell's Kitchen,Coffee beans,4
+2023-05-08,Hell's Kitchen,Coffee beans,4
+2023-05-09,Hell's Kitchen,Coffee beans,7
+2023-05-10,Hell's Kitchen,Coffee beans,8
+2023-05-11,Hell's Kitchen,Coffee beans,7
+2023-05-12,Hell's Kitchen,Coffee beans,8
+2023-05-13,Hell's Kitchen,Coffee beans,13
+2023-05-14,Hell's Kitchen,Coffee beans,12
+2023-05-15,Hell's Kitchen,Coffee beans,4
+2023-05-16,Hell's Kitchen,Coffee beans,9
+2023-05-17,Hell's Kitchen,Coffee beans,18
+2023-05-18,Hell's Kitchen,Coffee beans,7
+2023-05-19,Hell's Kitchen,Coffee beans,9
+2023-05-20,Hell's Kitchen,Coffee beans,5
+2023-05-21,Hell's Kitchen,Coffee beans,9
+2023-05-22,Hell's Kitchen,Coffee beans,8
+2023-05-23,Hell's Kitchen,Coffee beans,10
+2023-05-24,Hell's Kitchen,Coffee beans,11
+2023-05-25,Hell's Kitchen,Coffee beans,8
+2023-05-26,Hell's Kitchen,Coffee beans,6
+2023-05-27,Hell's Kitchen,Coffee beans,1
+2023-05-28,Hell's Kitchen,Coffee beans,0
+2023-05-29,Hell's Kitchen,Coffee beans,0
+2023-05-30,Hell's Kitchen,Coffee beans,7
+2023-05-31,Hell's Kitchen,Coffee beans,4
+2023-06-01,Hell's Kitchen,Coffee beans,0
+2023-06-02,Hell's Kitchen,Coffee beans,0
+2023-06-03,Hell's Kitchen,Coffee beans,0
+2023-06-04,Hell's Kitchen,Coffee beans,0
+2023-06-05,Hell's Kitchen,Coffee beans,0
+2023-06-06,Hell's Kitchen,Coffee beans,0
+2023-06-07,Hell's Kitchen,Coffee beans,5
+2023-06-08,Hell's Kitchen,Coffee beans,8
+2023-06-09,Hell's Kitchen,Coffee beans,7
+2023-06-10,Hell's Kitchen,Coffee beans,7
+2023-06-11,Hell's Kitchen,Coffee beans,4
+2023-06-12,Hell's Kitchen,Coffee beans,9
+2023-06-13,Hell's Kitchen,Coffee beans,14
+2023-06-14,Hell's Kitchen,Coffee beans,19
+2023-06-15,Hell's Kitchen,Coffee beans,3
+2023-06-16,Hell's Kitchen,Coffee beans,7
+2023-06-17,Hell's Kitchen,Coffee beans,31
+2023-06-18,Hell's Kitchen,Coffee beans,10
+2023-06-19,Hell's Kitchen,Coffee beans,9
+2023-06-20,Hell's Kitchen,Coffee beans,5
+2023-06-21,Hell's Kitchen,Coffee beans,10
+2023-06-22,Hell's Kitchen,Coffee beans,5
+2023-06-23,Hell's Kitchen,Coffee beans,9
+2023-06-24,Hell's Kitchen,Coffee beans,6
+2023-06-25,Hell's Kitchen,Coffee beans,6
+2023-06-26,Hell's Kitchen,Coffee beans,5
+2023-06-27,Hell's Kitchen,Coffee beans,0
+2023-06-28,Hell's Kitchen,Coffee beans,0
+2023-06-29,Hell's Kitchen,Coffee beans,0
+2023-06-30,Hell's Kitchen,Coffee beans,13
+2023-01-01,Hell's Kitchen,Drinking Chocolate,17
+2023-01-02,Hell's Kitchen,Drinking Chocolate,16
+2023-01-03,Hell's Kitchen,Drinking Chocolate,33
+2023-01-04,Hell's Kitchen,Drinking Chocolate,23
+2023-01-05,Hell's Kitchen,Drinking Chocolate,21
+2023-01-06,Hell's Kitchen,Drinking Chocolate,14
+2023-01-07,Hell's Kitchen,Drinking Chocolate,28
+2023-01-08,Hell's Kitchen,Drinking Chocolate,18
+2023-01-09,Hell's Kitchen,Drinking Chocolate,32
+2023-01-10,Hell's Kitchen,Drinking Chocolate,11
+2023-01-11,Hell's Kitchen,Drinking Chocolate,24
+2023-01-12,Hell's Kitchen,Drinking Chocolate,15
+2023-01-13,Hell's Kitchen,Drinking Chocolate,33
+2023-01-14,Hell's Kitchen,Drinking Chocolate,17
+2023-01-15,Hell's Kitchen,Drinking Chocolate,30
+2023-01-16,Hell's Kitchen,Drinking Chocolate,19
+2023-01-17,Hell's Kitchen,Drinking Chocolate,10
+2023-01-18,Hell's Kitchen,Drinking Chocolate,23
+2023-01-19,Hell's Kitchen,Drinking Chocolate,20
+2023-01-20,Hell's Kitchen,Drinking Chocolate,20
+2023-01-21,Hell's Kitchen,Drinking Chocolate,24
+2023-01-22,Hell's Kitchen,Drinking Chocolate,18
+2023-01-23,Hell's Kitchen,Drinking Chocolate,20
+2023-01-24,Hell's Kitchen,Drinking Chocolate,27
+2023-01-25,Hell's Kitchen,Drinking Chocolate,17
+2023-01-26,Hell's Kitchen,Drinking Chocolate,17
+2023-01-27,Hell's Kitchen,Drinking Chocolate,25
+2023-01-28,Hell's Kitchen,Drinking Chocolate,25
+2023-01-29,Hell's Kitchen,Drinking Chocolate,16
+2023-01-30,Hell's Kitchen,Drinking Chocolate,33
+2023-01-31,Hell's Kitchen,Drinking Chocolate,4
+2023-02-01,Hell's Kitchen,Drinking Chocolate,31
+2023-02-02,Hell's Kitchen,Drinking Chocolate,29
+2023-02-03,Hell's Kitchen,Drinking Chocolate,25
+2023-02-04,Hell's Kitchen,Drinking Chocolate,28
+2023-02-05,Hell's Kitchen,Drinking Chocolate,22
+2023-02-06,Hell's Kitchen,Drinking Chocolate,16
+2023-02-07,Hell's Kitchen,Drinking Chocolate,24
+2023-02-08,Hell's Kitchen,Drinking Chocolate,17
+2023-02-09,Hell's Kitchen,Drinking Chocolate,24
+2023-02-10,Hell's Kitchen,Drinking Chocolate,17
+2023-02-11,Hell's Kitchen,Drinking Chocolate,21
+2023-02-12,Hell's Kitchen,Drinking Chocolate,25
+2023-02-13,Hell's Kitchen,Drinking Chocolate,31
+2023-02-14,Hell's Kitchen,Drinking Chocolate,23
+2023-02-15,Hell's Kitchen,Drinking Chocolate,26
+2023-02-16,Hell's Kitchen,Drinking Chocolate,21
+2023-02-17,Hell's Kitchen,Drinking Chocolate,15
+2023-02-18,Hell's Kitchen,Drinking Chocolate,31
+2023-02-19,Hell's Kitchen,Drinking Chocolate,30
+2023-02-20,Hell's Kitchen,Drinking Chocolate,34
+2023-02-21,Hell's Kitchen,Drinking Chocolate,23
+2023-02-22,Hell's Kitchen,Drinking Chocolate,22
+2023-02-23,Hell's Kitchen,Drinking Chocolate,13
+2023-02-24,Hell's Kitchen,Drinking Chocolate,19
+2023-02-25,Hell's Kitchen,Drinking Chocolate,20
+2023-02-26,Hell's Kitchen,Drinking Chocolate,14
+2023-02-27,Hell's Kitchen,Drinking Chocolate,23
+2023-02-28,Hell's Kitchen,Drinking Chocolate,24
+2023-03-01,Hell's Kitchen,Drinking Chocolate,28
+2023-03-02,Hell's Kitchen,Drinking Chocolate,27
+2023-03-03,Hell's Kitchen,Drinking Chocolate,38
+2023-03-04,Hell's Kitchen,Drinking Chocolate,25
+2023-03-05,Hell's Kitchen,Drinking Chocolate,22
+2023-03-06,Hell's Kitchen,Drinking Chocolate,30
+2023-03-07,Hell's Kitchen,Drinking Chocolate,18
+2023-03-08,Hell's Kitchen,Drinking Chocolate,26
+2023-03-09,Hell's Kitchen,Drinking Chocolate,28
+2023-03-10,Hell's Kitchen,Drinking Chocolate,20
+2023-03-11,Hell's Kitchen,Drinking Chocolate,25
+2023-03-12,Hell's Kitchen,Drinking Chocolate,29
+2023-03-13,Hell's Kitchen,Drinking Chocolate,22
+2023-03-14,Hell's Kitchen,Drinking Chocolate,11
+2023-03-15,Hell's Kitchen,Drinking Chocolate,40
+2023-03-16,Hell's Kitchen,Drinking Chocolate,27
+2023-03-17,Hell's Kitchen,Drinking Chocolate,12
+2023-03-18,Hell's Kitchen,Drinking Chocolate,31
+2023-03-19,Hell's Kitchen,Drinking Chocolate,24
+2023-03-20,Hell's Kitchen,Drinking Chocolate,34
+2023-03-21,Hell's Kitchen,Drinking Chocolate,29
+2023-03-22,Hell's Kitchen,Drinking Chocolate,32
+2023-03-23,Hell's Kitchen,Drinking Chocolate,25
+2023-03-24,Hell's Kitchen,Drinking Chocolate,28
+2023-03-25,Hell's Kitchen,Drinking Chocolate,22
+2023-03-26,Hell's Kitchen,Drinking Chocolate,17
+2023-03-27,Hell's Kitchen,Drinking Chocolate,29
+2023-03-28,Hell's Kitchen,Drinking Chocolate,26
+2023-03-29,Hell's Kitchen,Drinking Chocolate,16
+2023-03-30,Hell's Kitchen,Drinking Chocolate,18
+2023-03-31,Hell's Kitchen,Drinking Chocolate,18
+2023-04-01,Hell's Kitchen,Drinking Chocolate,33
+2023-04-02,Hell's Kitchen,Drinking Chocolate,32
+2023-04-03,Hell's Kitchen,Drinking Chocolate,42
+2023-04-04,Hell's Kitchen,Drinking Chocolate,38
+2023-04-05,Hell's Kitchen,Drinking Chocolate,40
+2023-04-06,Hell's Kitchen,Drinking Chocolate,30
+2023-04-07,Hell's Kitchen,Drinking Chocolate,38
+2023-04-08,Hell's Kitchen,Drinking Chocolate,21
+2023-04-09,Hell's Kitchen,Drinking Chocolate,38
+2023-04-10,Hell's Kitchen,Drinking Chocolate,25
+2023-04-11,Hell's Kitchen,Drinking Chocolate,30
+2023-04-12,Hell's Kitchen,Drinking Chocolate,38
+2023-04-13,Hell's Kitchen,Drinking Chocolate,50
+2023-04-14,Hell's Kitchen,Drinking Chocolate,27
+2023-04-15,Hell's Kitchen,Drinking Chocolate,44
+2023-04-16,Hell's Kitchen,Drinking Chocolate,36
+2023-04-17,Hell's Kitchen,Drinking Chocolate,14
+2023-04-18,Hell's Kitchen,Drinking Chocolate,49
+2023-04-19,Hell's Kitchen,Drinking Chocolate,31
+2023-04-20,Hell's Kitchen,Drinking Chocolate,32
+2023-04-21,Hell's Kitchen,Drinking Chocolate,30
+2023-04-22,Hell's Kitchen,Drinking Chocolate,27
+2023-04-23,Hell's Kitchen,Drinking Chocolate,26
+2023-04-24,Hell's Kitchen,Drinking Chocolate,33
+2023-04-25,Hell's Kitchen,Drinking Chocolate,32
+2023-04-26,Hell's Kitchen,Drinking Chocolate,21
+2023-04-27,Hell's Kitchen,Drinking Chocolate,37
+2023-04-28,Hell's Kitchen,Drinking Chocolate,43
+2023-04-29,Hell's Kitchen,Drinking Chocolate,16
+2023-04-30,Hell's Kitchen,Drinking Chocolate,22
+2023-05-01,Hell's Kitchen,Drinking Chocolate,47
+2023-05-02,Hell's Kitchen,Drinking Chocolate,43
+2023-05-03,Hell's Kitchen,Drinking Chocolate,44
+2023-05-04,Hell's Kitchen,Drinking Chocolate,46
+2023-05-05,Hell's Kitchen,Drinking Chocolate,55
+2023-05-06,Hell's Kitchen,Drinking Chocolate,28
+2023-05-07,Hell's Kitchen,Drinking Chocolate,49
+2023-05-08,Hell's Kitchen,Drinking Chocolate,31
+2023-05-09,Hell's Kitchen,Drinking Chocolate,51
+2023-05-10,Hell's Kitchen,Drinking Chocolate,28
+2023-05-11,Hell's Kitchen,Drinking Chocolate,39
+2023-05-12,Hell's Kitchen,Drinking Chocolate,47
+2023-05-13,Hell's Kitchen,Drinking Chocolate,53
+2023-05-14,Hell's Kitchen,Drinking Chocolate,22
+2023-05-15,Hell's Kitchen,Drinking Chocolate,55
+2023-05-16,Hell's Kitchen,Drinking Chocolate,42
+2023-05-17,Hell's Kitchen,Drinking Chocolate,25
+2023-05-18,Hell's Kitchen,Drinking Chocolate,72
+2023-05-19,Hell's Kitchen,Drinking Chocolate,39
+2023-05-20,Hell's Kitchen,Drinking Chocolate,43
+2023-05-21,Hell's Kitchen,Drinking Chocolate,49
+2023-05-22,Hell's Kitchen,Drinking Chocolate,37
+2023-05-23,Hell's Kitchen,Drinking Chocolate,33
+2023-05-24,Hell's Kitchen,Drinking Chocolate,37
+2023-05-25,Hell's Kitchen,Drinking Chocolate,39
+2023-05-26,Hell's Kitchen,Drinking Chocolate,26
+2023-05-27,Hell's Kitchen,Drinking Chocolate,57
+2023-05-28,Hell's Kitchen,Drinking Chocolate,33
+2023-05-29,Hell's Kitchen,Drinking Chocolate,23
+2023-05-30,Hell's Kitchen,Drinking Chocolate,32
+2023-05-31,Hell's Kitchen,Drinking Chocolate,23
+2023-06-01,Hell's Kitchen,Drinking Chocolate,50
+2023-06-02,Hell's Kitchen,Drinking Chocolate,45
+2023-06-03,Hell's Kitchen,Drinking Chocolate,58
+2023-06-04,Hell's Kitchen,Drinking Chocolate,44
+2023-06-05,Hell's Kitchen,Drinking Chocolate,49
+2023-06-06,Hell's Kitchen,Drinking Chocolate,44
+2023-06-07,Hell's Kitchen,Drinking Chocolate,43
+2023-06-08,Hell's Kitchen,Drinking Chocolate,42
+2023-06-09,Hell's Kitchen,Drinking Chocolate,64
+2023-06-10,Hell's Kitchen,Drinking Chocolate,35
+2023-06-11,Hell's Kitchen,Drinking Chocolate,45
+2023-06-12,Hell's Kitchen,Drinking Chocolate,44
+2023-06-13,Hell's Kitchen,Drinking Chocolate,50
+2023-06-14,Hell's Kitchen,Drinking Chocolate,30
+2023-06-15,Hell's Kitchen,Drinking Chocolate,60
+2023-06-16,Hell's Kitchen,Drinking Chocolate,44
+2023-06-17,Hell's Kitchen,Drinking Chocolate,20
+2023-06-18,Hell's Kitchen,Drinking Chocolate,74
+2023-06-19,Hell's Kitchen,Drinking Chocolate,51
+2023-06-20,Hell's Kitchen,Drinking Chocolate,49
+2023-06-21,Hell's Kitchen,Drinking Chocolate,51
+2023-06-22,Hell's Kitchen,Drinking Chocolate,48
+2023-06-23,Hell's Kitchen,Drinking Chocolate,37
+2023-06-24,Hell's Kitchen,Drinking Chocolate,51
+2023-06-25,Hell's Kitchen,Drinking Chocolate,45
+2023-06-26,Hell's Kitchen,Drinking Chocolate,30
+2023-06-27,Hell's Kitchen,Drinking Chocolate,52
+2023-06-28,Hell's Kitchen,Drinking Chocolate,58
+2023-06-29,Hell's Kitchen,Drinking Chocolate,30
+2023-06-30,Hell's Kitchen,Drinking Chocolate,31
+2023-01-01,Hell's Kitchen,Flavours,0
+2023-01-02,Hell's Kitchen,Flavours,0
+2023-01-03,Hell's Kitchen,Flavours,0
+2023-01-04,Hell's Kitchen,Flavours,0
+2023-01-05,Hell's Kitchen,Flavours,0
+2023-01-06,Hell's Kitchen,Flavours,0
+2023-01-07,Hell's Kitchen,Flavours,18
+2023-01-08,Hell's Kitchen,Flavours,20
+2023-01-09,Hell's Kitchen,Flavours,16
+2023-01-10,Hell's Kitchen,Flavours,26
+2023-01-11,Hell's Kitchen,Flavours,23
+2023-01-12,Hell's Kitchen,Flavours,21
+2023-01-13,Hell's Kitchen,Flavours,33
+2023-01-14,Hell's Kitchen,Flavours,30
+2023-01-15,Hell's Kitchen,Flavours,13
+2023-01-16,Hell's Kitchen,Flavours,14
+2023-01-17,Hell's Kitchen,Flavours,14
+2023-01-18,Hell's Kitchen,Flavours,21
+2023-01-19,Hell's Kitchen,Flavours,9
+2023-01-20,Hell's Kitchen,Flavours,26
+2023-01-21,Hell's Kitchen,Flavours,21
+2023-01-22,Hell's Kitchen,Flavours,5
+2023-01-23,Hell's Kitchen,Flavours,8
+2023-01-24,Hell's Kitchen,Flavours,3
+2023-01-25,Hell's Kitchen,Flavours,3
+2023-01-26,Hell's Kitchen,Flavours,10
+2023-01-27,Hell's Kitchen,Flavours,26
+2023-01-28,Hell's Kitchen,Flavours,0
+2023-01-29,Hell's Kitchen,Flavours,0
+2023-01-30,Hell's Kitchen,Flavours,5
+2023-01-31,Hell's Kitchen,Flavours,13
+2023-02-01,Hell's Kitchen,Flavours,0
+2023-02-02,Hell's Kitchen,Flavours,0
+2023-02-03,Hell's Kitchen,Flavours,0
+2023-02-04,Hell's Kitchen,Flavours,0
+2023-02-05,Hell's Kitchen,Flavours,0
+2023-02-06,Hell's Kitchen,Flavours,0
+2023-02-07,Hell's Kitchen,Flavours,21
+2023-02-08,Hell's Kitchen,Flavours,24
+2023-02-09,Hell's Kitchen,Flavours,30
+2023-02-10,Hell's Kitchen,Flavours,12
+2023-02-11,Hell's Kitchen,Flavours,32
+2023-02-12,Hell's Kitchen,Flavours,30
+2023-02-13,Hell's Kitchen,Flavours,25
+2023-02-14,Hell's Kitchen,Flavours,41
+2023-02-15,Hell's Kitchen,Flavours,14
+2023-02-16,Hell's Kitchen,Flavours,16
+2023-02-17,Hell's Kitchen,Flavours,8
+2023-02-18,Hell's Kitchen,Flavours,16
+2023-02-19,Hell's Kitchen,Flavours,19
+2023-02-20,Hell's Kitchen,Flavours,40
+2023-02-21,Hell's Kitchen,Flavours,33
+2023-02-22,Hell's Kitchen,Flavours,5
+2023-02-23,Hell's Kitchen,Flavours,1
+2023-02-24,Hell's Kitchen,Flavours,2
+2023-02-25,Hell's Kitchen,Flavours,3
+2023-02-26,Hell's Kitchen,Flavours,4
+2023-02-27,Hell's Kitchen,Flavours,24
+2023-02-28,Hell's Kitchen,Flavours,0
+2023-03-01,Hell's Kitchen,Flavours,0
+2023-03-02,Hell's Kitchen,Flavours,0
+2023-03-03,Hell's Kitchen,Flavours,0
+2023-03-04,Hell's Kitchen,Flavours,0
+2023-03-05,Hell's Kitchen,Flavours,0
+2023-03-06,Hell's Kitchen,Flavours,0
+2023-03-07,Hell's Kitchen,Flavours,26
+2023-03-08,Hell's Kitchen,Flavours,22
+2023-03-09,Hell's Kitchen,Flavours,35
+2023-03-10,Hell's Kitchen,Flavours,21
+2023-03-11,Hell's Kitchen,Flavours,39
+2023-03-12,Hell's Kitchen,Flavours,35
+2023-03-13,Hell's Kitchen,Flavours,27
+2023-03-14,Hell's Kitchen,Flavours,33
+2023-03-15,Hell's Kitchen,Flavours,29
+2023-03-16,Hell's Kitchen,Flavours,24
+2023-03-17,Hell's Kitchen,Flavours,22
+2023-03-18,Hell's Kitchen,Flavours,16
+2023-03-19,Hell's Kitchen,Flavours,20
+2023-03-20,Hell's Kitchen,Flavours,37
+2023-03-21,Hell's Kitchen,Flavours,37
+2023-03-22,Hell's Kitchen,Flavours,6
+2023-03-23,Hell's Kitchen,Flavours,5
+2023-03-24,Hell's Kitchen,Flavours,1
+2023-03-25,Hell's Kitchen,Flavours,7
+2023-03-26,Hell's Kitchen,Flavours,14
+2023-03-27,Hell's Kitchen,Flavours,31
+2023-03-28,Hell's Kitchen,Flavours,0
+2023-03-29,Hell's Kitchen,Flavours,0
+2023-03-30,Hell's Kitchen,Flavours,16
+2023-03-31,Hell's Kitchen,Flavours,18
+2023-04-01,Hell's Kitchen,Flavours,0
+2023-04-02,Hell's Kitchen,Flavours,0
+2023-04-03,Hell's Kitchen,Flavours,0
+2023-04-04,Hell's Kitchen,Flavours,0
+2023-04-05,Hell's Kitchen,Flavours,0
+2023-04-06,Hell's Kitchen,Flavours,0
+2023-04-07,Hell's Kitchen,Flavours,35
+2023-04-08,Hell's Kitchen,Flavours,35
+2023-04-09,Hell's Kitchen,Flavours,43
+2023-04-10,Hell's Kitchen,Flavours,31
+2023-04-11,Hell's Kitchen,Flavours,35
+2023-04-12,Hell's Kitchen,Flavours,52
+2023-04-13,Hell's Kitchen,Flavours,45
+2023-04-14,Hell's Kitchen,Flavours,41
+2023-04-15,Hell's Kitchen,Flavours,16
+2023-04-16,Hell's Kitchen,Flavours,25
+2023-04-17,Hell's Kitchen,Flavours,12
+2023-04-18,Hell's Kitchen,Flavours,29
+2023-04-19,Hell's Kitchen,Flavours,23
+2023-04-20,Hell's Kitchen,Flavours,41
+2023-04-21,Hell's Kitchen,Flavours,34
+2023-04-22,Hell's Kitchen,Flavours,10
+2023-04-23,Hell's Kitchen,Flavours,4
+2023-04-24,Hell's Kitchen,Flavours,4
+2023-04-25,Hell's Kitchen,Flavours,9
+2023-04-26,Hell's Kitchen,Flavours,18
+2023-04-27,Hell's Kitchen,Flavours,50
+2023-04-28,Hell's Kitchen,Flavours,0
+2023-04-29,Hell's Kitchen,Flavours,0
+2023-04-30,Hell's Kitchen,Flavours,13
+2023-05-01,Hell's Kitchen,Flavours,0
+2023-05-02,Hell's Kitchen,Flavours,0
+2023-05-03,Hell's Kitchen,Flavours,0
+2023-05-04,Hell's Kitchen,Flavours,0
+2023-05-05,Hell's Kitchen,Flavours,0
+2023-05-06,Hell's Kitchen,Flavours,0
+2023-05-07,Hell's Kitchen,Flavours,50
+2023-05-08,Hell's Kitchen,Flavours,41
+2023-05-09,Hell's Kitchen,Flavours,56
+2023-05-10,Hell's Kitchen,Flavours,36
+2023-05-11,Hell's Kitchen,Flavours,40
+2023-05-12,Hell's Kitchen,Flavours,57
+2023-05-13,Hell's Kitchen,Flavours,48
+2023-05-14,Hell's Kitchen,Flavours,52
+2023-05-15,Hell's Kitchen,Flavours,27
+2023-05-16,Hell's Kitchen,Flavours,34
+2023-05-17,Hell's Kitchen,Flavours,21
+2023-05-18,Hell's Kitchen,Flavours,39
+2023-05-19,Hell's Kitchen,Flavours,42
+2023-05-20,Hell's Kitchen,Flavours,54
+2023-05-21,Hell's Kitchen,Flavours,49
+2023-05-22,Hell's Kitchen,Flavours,9
+2023-05-23,Hell's Kitchen,Flavours,8
+2023-05-24,Hell's Kitchen,Flavours,4
+2023-05-25,Hell's Kitchen,Flavours,7
+2023-05-26,Hell's Kitchen,Flavours,14
+2023-05-27,Hell's Kitchen,Flavours,65
+2023-05-28,Hell's Kitchen,Flavours,0
+2023-05-29,Hell's Kitchen,Flavours,0
+2023-05-30,Hell's Kitchen,Flavours,33
+2023-05-31,Hell's Kitchen,Flavours,27
+2023-06-01,Hell's Kitchen,Flavours,0
+2023-06-02,Hell's Kitchen,Flavours,0
+2023-06-03,Hell's Kitchen,Flavours,0
+2023-06-04,Hell's Kitchen,Flavours,0
+2023-06-05,Hell's Kitchen,Flavours,0
+2023-06-06,Hell's Kitchen,Flavours,0
+2023-06-07,Hell's Kitchen,Flavours,48
+2023-06-08,Hell's Kitchen,Flavours,46
+2023-06-09,Hell's Kitchen,Flavours,69
+2023-06-10,Hell's Kitchen,Flavours,46
+2023-06-11,Hell's Kitchen,Flavours,55
+2023-06-12,Hell's Kitchen,Flavours,56
+2023-06-13,Hell's Kitchen,Flavours,62
+2023-06-14,Hell's Kitchen,Flavours,56
+2023-06-15,Hell's Kitchen,Flavours,36
+2023-06-16,Hell's Kitchen,Flavours,39
+2023-06-17,Hell's Kitchen,Flavours,28
+2023-06-18,Hell's Kitchen,Flavours,40
+2023-06-19,Hell's Kitchen,Flavours,40
+2023-06-20,Hell's Kitchen,Flavours,50
+2023-06-21,Hell's Kitchen,Flavours,63
+2023-06-22,Hell's Kitchen,Flavours,5
+2023-06-23,Hell's Kitchen,Flavours,10
+2023-06-24,Hell's Kitchen,Flavours,7
+2023-06-25,Hell's Kitchen,Flavours,12
+2023-06-26,Hell's Kitchen,Flavours,15
+2023-06-27,Hell's Kitchen,Flavours,56
+2023-06-28,Hell's Kitchen,Flavours,0
+2023-06-29,Hell's Kitchen,Flavours,0
+2023-06-30,Hell's Kitchen,Flavours,40
+2023-01-01,Hell's Kitchen,Loose Tea,0
+2023-01-02,Hell's Kitchen,Loose Tea,0
+2023-01-03,Hell's Kitchen,Loose Tea,0
+2023-01-04,Hell's Kitchen,Loose Tea,0
+2023-01-05,Hell's Kitchen,Loose Tea,0
+2023-01-06,Hell's Kitchen,Loose Tea,0
+2023-01-07,Hell's Kitchen,Loose Tea,1
+2023-01-08,Hell's Kitchen,Loose Tea,3
+2023-01-09,Hell's Kitchen,Loose Tea,1
+2023-01-10,Hell's Kitchen,Loose Tea,3
+2023-01-11,Hell's Kitchen,Loose Tea,2
+2023-01-12,Hell's Kitchen,Loose Tea,1
+2023-01-13,Hell's Kitchen,Loose Tea,7
+2023-01-14,Hell's Kitchen,Loose Tea,4
+2023-01-15,Hell's Kitchen,Loose Tea,1
+2023-01-16,Hell's Kitchen,Loose Tea,4
+2023-01-17,Hell's Kitchen,Loose Tea,1
+2023-01-18,Hell's Kitchen,Loose Tea,4
+2023-01-19,Hell's Kitchen,Loose Tea,2
+2023-01-20,Hell's Kitchen,Loose Tea,3
+2023-01-21,Hell's Kitchen,Loose Tea,2
+2023-01-22,Hell's Kitchen,Loose Tea,1
+2023-01-23,Hell's Kitchen,Loose Tea,1
+2023-01-24,Hell's Kitchen,Loose Tea,3
+2023-01-25,Hell's Kitchen,Loose Tea,3
+2023-01-26,Hell's Kitchen,Loose Tea,4
+2023-01-27,Hell's Kitchen,Loose Tea,0
+2023-01-28,Hell's Kitchen,Loose Tea,0
+2023-01-29,Hell's Kitchen,Loose Tea,0
+2023-01-30,Hell's Kitchen,Loose Tea,1
+2023-01-31,Hell's Kitchen,Loose Tea,5
+2023-02-01,Hell's Kitchen,Loose Tea,0
+2023-02-02,Hell's Kitchen,Loose Tea,0
+2023-02-03,Hell's Kitchen,Loose Tea,0
+2023-02-04,Hell's Kitchen,Loose Tea,0
+2023-02-05,Hell's Kitchen,Loose Tea,0
+2023-02-06,Hell's Kitchen,Loose Tea,0
+2023-02-07,Hell's Kitchen,Loose Tea,0
+2023-02-08,Hell's Kitchen,Loose Tea,1
+2023-02-09,Hell's Kitchen,Loose Tea,1
+2023-02-10,Hell's Kitchen,Loose Tea,2
+2023-02-11,Hell's Kitchen,Loose Tea,0
+2023-02-12,Hell's Kitchen,Loose Tea,3
+2023-02-13,Hell's Kitchen,Loose Tea,3
+2023-02-14,Hell's Kitchen,Loose Tea,7
+2023-02-15,Hell's Kitchen,Loose Tea,4
+2023-02-16,Hell's Kitchen,Loose Tea,4
+2023-02-17,Hell's Kitchen,Loose Tea,0
+2023-02-18,Hell's Kitchen,Loose Tea,4
+2023-02-19,Hell's Kitchen,Loose Tea,3
+2023-02-20,Hell's Kitchen,Loose Tea,1
+2023-02-21,Hell's Kitchen,Loose Tea,0
+2023-02-22,Hell's Kitchen,Loose Tea,3
+2023-02-23,Hell's Kitchen,Loose Tea,0
+2023-02-24,Hell's Kitchen,Loose Tea,3
+2023-02-25,Hell's Kitchen,Loose Tea,7
+2023-02-26,Hell's Kitchen,Loose Tea,4
+2023-02-27,Hell's Kitchen,Loose Tea,0
+2023-02-28,Hell's Kitchen,Loose Tea,0
+2023-03-01,Hell's Kitchen,Loose Tea,0
+2023-03-02,Hell's Kitchen,Loose Tea,0
+2023-03-03,Hell's Kitchen,Loose Tea,0
+2023-03-04,Hell's Kitchen,Loose Tea,0
+2023-03-05,Hell's Kitchen,Loose Tea,0
+2023-03-06,Hell's Kitchen,Loose Tea,0
+2023-03-07,Hell's Kitchen,Loose Tea,1
+2023-03-08,Hell's Kitchen,Loose Tea,4
+2023-03-09,Hell's Kitchen,Loose Tea,1
+2023-03-10,Hell's Kitchen,Loose Tea,2
+2023-03-11,Hell's Kitchen,Loose Tea,3
+2023-03-12,Hell's Kitchen,Loose Tea,4
+2023-03-13,Hell's Kitchen,Loose Tea,6
+2023-03-14,Hell's Kitchen,Loose Tea,9
+2023-03-15,Hell's Kitchen,Loose Tea,5
+2023-03-16,Hell's Kitchen,Loose Tea,1
+2023-03-17,Hell's Kitchen,Loose Tea,0
+2023-03-18,Hell's Kitchen,Loose Tea,4
+2023-03-19,Hell's Kitchen,Loose Tea,3
+2023-03-20,Hell's Kitchen,Loose Tea,4
+2023-03-21,Hell's Kitchen,Loose Tea,2
+2023-03-22,Hell's Kitchen,Loose Tea,1
+2023-03-23,Hell's Kitchen,Loose Tea,2
+2023-03-24,Hell's Kitchen,Loose Tea,3
+2023-03-25,Hell's Kitchen,Loose Tea,4
+2023-03-26,Hell's Kitchen,Loose Tea,5
+2023-03-27,Hell's Kitchen,Loose Tea,0
+2023-03-28,Hell's Kitchen,Loose Tea,0
+2023-03-29,Hell's Kitchen,Loose Tea,0
+2023-03-30,Hell's Kitchen,Loose Tea,2
+2023-03-31,Hell's Kitchen,Loose Tea,3
+2023-04-01,Hell's Kitchen,Loose Tea,0
+2023-04-02,Hell's Kitchen,Loose Tea,0
+2023-04-03,Hell's Kitchen,Loose Tea,0
+2023-04-04,Hell's Kitchen,Loose Tea,0
+2023-04-05,Hell's Kitchen,Loose Tea,0
+2023-04-06,Hell's Kitchen,Loose Tea,0
+2023-04-07,Hell's Kitchen,Loose Tea,2
+2023-04-08,Hell's Kitchen,Loose Tea,5
+2023-04-09,Hell's Kitchen,Loose Tea,3
+2023-04-10,Hell's Kitchen,Loose Tea,8
+2023-04-11,Hell's Kitchen,Loose Tea,1
+2023-04-12,Hell's Kitchen,Loose Tea,6
+2023-04-13,Hell's Kitchen,Loose Tea,5
+2023-04-14,Hell's Kitchen,Loose Tea,12
+2023-04-15,Hell's Kitchen,Loose Tea,1
+2023-04-16,Hell's Kitchen,Loose Tea,4
+2023-04-17,Hell's Kitchen,Loose Tea,1
+2023-04-18,Hell's Kitchen,Loose Tea,4
+2023-04-19,Hell's Kitchen,Loose Tea,3
+2023-04-20,Hell's Kitchen,Loose Tea,2
+2023-04-21,Hell's Kitchen,Loose Tea,2
+2023-04-22,Hell's Kitchen,Loose Tea,3
+2023-04-23,Hell's Kitchen,Loose Tea,2
+2023-04-24,Hell's Kitchen,Loose Tea,3
+2023-04-25,Hell's Kitchen,Loose Tea,6
+2023-04-26,Hell's Kitchen,Loose Tea,4
+2023-04-27,Hell's Kitchen,Loose Tea,0
+2023-04-28,Hell's Kitchen,Loose Tea,0
+2023-04-29,Hell's Kitchen,Loose Tea,0
+2023-04-30,Hell's Kitchen,Loose Tea,2
+2023-05-01,Hell's Kitchen,Loose Tea,0
+2023-05-02,Hell's Kitchen,Loose Tea,0
+2023-05-03,Hell's Kitchen,Loose Tea,0
+2023-05-04,Hell's Kitchen,Loose Tea,0
+2023-05-05,Hell's Kitchen,Loose Tea,0
+2023-05-06,Hell's Kitchen,Loose Tea,0
+2023-05-07,Hell's Kitchen,Loose Tea,0
+2023-05-08,Hell's Kitchen,Loose Tea,6
+2023-05-09,Hell's Kitchen,Loose Tea,2
+2023-05-10,Hell's Kitchen,Loose Tea,9
+2023-05-11,Hell's Kitchen,Loose Tea,3
+2023-05-12,Hell's Kitchen,Loose Tea,7
+2023-05-13,Hell's Kitchen,Loose Tea,8
+2023-05-14,Hell's Kitchen,Loose Tea,11
+2023-05-15,Hell's Kitchen,Loose Tea,5
+2023-05-16,Hell's Kitchen,Loose Tea,5
+2023-05-17,Hell's Kitchen,Loose Tea,2
+2023-05-18,Hell's Kitchen,Loose Tea,10
+2023-05-19,Hell's Kitchen,Loose Tea,4
+2023-05-20,Hell's Kitchen,Loose Tea,6
+2023-05-21,Hell's Kitchen,Loose Tea,3
+2023-05-22,Hell's Kitchen,Loose Tea,3
+2023-05-23,Hell's Kitchen,Loose Tea,3
+2023-05-24,Hell's Kitchen,Loose Tea,1
+2023-05-25,Hell's Kitchen,Loose Tea,6
+2023-05-26,Hell's Kitchen,Loose Tea,6
+2023-05-27,Hell's Kitchen,Loose Tea,0
+2023-05-28,Hell's Kitchen,Loose Tea,0
+2023-05-29,Hell's Kitchen,Loose Tea,0
+2023-05-30,Hell's Kitchen,Loose Tea,2
+2023-05-31,Hell's Kitchen,Loose Tea,6
+2023-06-01,Hell's Kitchen,Loose Tea,0
+2023-06-02,Hell's Kitchen,Loose Tea,0
+2023-06-03,Hell's Kitchen,Loose Tea,0
+2023-06-04,Hell's Kitchen,Loose Tea,0
+2023-06-05,Hell's Kitchen,Loose Tea,0
+2023-06-06,Hell's Kitchen,Loose Tea,0
+2023-06-07,Hell's Kitchen,Loose Tea,3
+2023-06-08,Hell's Kitchen,Loose Tea,7
+2023-06-09,Hell's Kitchen,Loose Tea,5
+2023-06-10,Hell's Kitchen,Loose Tea,9
+2023-06-11,Hell's Kitchen,Loose Tea,3
+2023-06-12,Hell's Kitchen,Loose Tea,6
+2023-06-13,Hell's Kitchen,Loose Tea,7
+2023-06-14,Hell's Kitchen,Loose Tea,14
+2023-06-15,Hell's Kitchen,Loose Tea,5
+2023-06-16,Hell's Kitchen,Loose Tea,7
+2023-06-17,Hell's Kitchen,Loose Tea,2
+2023-06-18,Hell's Kitchen,Loose Tea,8
+2023-06-19,Hell's Kitchen,Loose Tea,5
+2023-06-20,Hell's Kitchen,Loose Tea,7
+2023-06-21,Hell's Kitchen,Loose Tea,4
+2023-06-22,Hell's Kitchen,Loose Tea,2
+2023-06-23,Hell's Kitchen,Loose Tea,4
+2023-06-24,Hell's Kitchen,Loose Tea,4
+2023-06-25,Hell's Kitchen,Loose Tea,9
+2023-06-26,Hell's Kitchen,Loose Tea,8
+2023-06-27,Hell's Kitchen,Loose Tea,0
+2023-06-28,Hell's Kitchen,Loose Tea,0
+2023-06-29,Hell's Kitchen,Loose Tea,0
+2023-06-30,Hell's Kitchen,Loose Tea,3
+2023-01-01,Hell's Kitchen,Packaged Chocolate,0
+2023-01-02,Hell's Kitchen,Packaged Chocolate,0
+2023-01-03,Hell's Kitchen,Packaged Chocolate,0
+2023-01-04,Hell's Kitchen,Packaged Chocolate,0
+2023-01-05,Hell's Kitchen,Packaged Chocolate,0
+2023-01-06,Hell's Kitchen,Packaged Chocolate,0
+2023-01-07,Hell's Kitchen,Packaged Chocolate,1
+2023-01-08,Hell's Kitchen,Packaged Chocolate,2
+2023-01-09,Hell's Kitchen,Packaged Chocolate,1
+2023-01-10,Hell's Kitchen,Packaged Chocolate,1
+2023-01-11,Hell's Kitchen,Packaged Chocolate,5
+2023-01-12,Hell's Kitchen,Packaged Chocolate,0
+2023-01-13,Hell's Kitchen,Packaged Chocolate,2
+2023-01-14,Hell's Kitchen,Packaged Chocolate,3
+2023-01-15,Hell's Kitchen,Packaged Chocolate,3
+2023-01-16,Hell's Kitchen,Packaged Chocolate,1
+2023-01-17,Hell's Kitchen,Packaged Chocolate,1
+2023-01-18,Hell's Kitchen,Packaged Chocolate,0
+2023-01-19,Hell's Kitchen,Packaged Chocolate,1
+2023-01-20,Hell's Kitchen,Packaged Chocolate,0
+2023-01-21,Hell's Kitchen,Packaged Chocolate,0
+2023-01-22,Hell's Kitchen,Packaged Chocolate,0
+2023-01-23,Hell's Kitchen,Packaged Chocolate,1
+2023-01-24,Hell's Kitchen,Packaged Chocolate,0
+2023-01-25,Hell's Kitchen,Packaged Chocolate,1
+2023-01-26,Hell's Kitchen,Packaged Chocolate,1
+2023-01-27,Hell's Kitchen,Packaged Chocolate,0
+2023-01-28,Hell's Kitchen,Packaged Chocolate,0
+2023-01-29,Hell's Kitchen,Packaged Chocolate,0
+2023-01-30,Hell's Kitchen,Packaged Chocolate,0
+2023-01-31,Hell's Kitchen,Packaged Chocolate,0
+2023-02-01,Hell's Kitchen,Packaged Chocolate,0
+2023-02-02,Hell's Kitchen,Packaged Chocolate,0
+2023-02-03,Hell's Kitchen,Packaged Chocolate,0
+2023-02-04,Hell's Kitchen,Packaged Chocolate,0
+2023-02-05,Hell's Kitchen,Packaged Chocolate,0
+2023-02-06,Hell's Kitchen,Packaged Chocolate,0
+2023-02-07,Hell's Kitchen,Packaged Chocolate,2
+2023-02-08,Hell's Kitchen,Packaged Chocolate,1
+2023-02-09,Hell's Kitchen,Packaged Chocolate,2
+2023-02-10,Hell's Kitchen,Packaged Chocolate,1
+2023-02-11,Hell's Kitchen,Packaged Chocolate,4
+2023-02-12,Hell's Kitchen,Packaged Chocolate,0
+2023-02-13,Hell's Kitchen,Packaged Chocolate,0
+2023-02-14,Hell's Kitchen,Packaged Chocolate,0
+2023-02-15,Hell's Kitchen,Packaged Chocolate,0
+2023-02-16,Hell's Kitchen,Packaged Chocolate,1
+2023-02-17,Hell's Kitchen,Packaged Chocolate,2
+2023-02-18,Hell's Kitchen,Packaged Chocolate,0
+2023-02-19,Hell's Kitchen,Packaged Chocolate,0
+2023-02-20,Hell's Kitchen,Packaged Chocolate,1
+2023-02-21,Hell's Kitchen,Packaged Chocolate,0
+2023-02-22,Hell's Kitchen,Packaged Chocolate,0
+2023-02-23,Hell's Kitchen,Packaged Chocolate,2
+2023-02-24,Hell's Kitchen,Packaged Chocolate,0
+2023-02-25,Hell's Kitchen,Packaged Chocolate,0
+2023-02-26,Hell's Kitchen,Packaged Chocolate,0
+2023-02-27,Hell's Kitchen,Packaged Chocolate,0
+2023-02-28,Hell's Kitchen,Packaged Chocolate,0
+2023-03-01,Hell's Kitchen,Packaged Chocolate,0
+2023-03-02,Hell's Kitchen,Packaged Chocolate,0
+2023-03-03,Hell's Kitchen,Packaged Chocolate,0
+2023-03-04,Hell's Kitchen,Packaged Chocolate,0
+2023-03-05,Hell's Kitchen,Packaged Chocolate,0
+2023-03-06,Hell's Kitchen,Packaged Chocolate,0
+2023-03-07,Hell's Kitchen,Packaged Chocolate,0
+2023-03-08,Hell's Kitchen,Packaged Chocolate,2
+2023-03-09,Hell's Kitchen,Packaged Chocolate,3
+2023-03-10,Hell's Kitchen,Packaged Chocolate,4
+2023-03-11,Hell's Kitchen,Packaged Chocolate,1
+2023-03-12,Hell's Kitchen,Packaged Chocolate,0
+2023-03-13,Hell's Kitchen,Packaged Chocolate,1
+2023-03-14,Hell's Kitchen,Packaged Chocolate,1
+2023-03-15,Hell's Kitchen,Packaged Chocolate,3
+2023-03-16,Hell's Kitchen,Packaged Chocolate,2
+2023-03-17,Hell's Kitchen,Packaged Chocolate,2
+2023-03-18,Hell's Kitchen,Packaged Chocolate,1
+2023-03-19,Hell's Kitchen,Packaged Chocolate,1
+2023-03-20,Hell's Kitchen,Packaged Chocolate,1
+2023-03-21,Hell's Kitchen,Packaged Chocolate,2
+2023-03-22,Hell's Kitchen,Packaged Chocolate,1
+2023-03-23,Hell's Kitchen,Packaged Chocolate,1
+2023-03-24,Hell's Kitchen,Packaged Chocolate,0
+2023-03-25,Hell's Kitchen,Packaged Chocolate,0
+2023-03-26,Hell's Kitchen,Packaged Chocolate,1
+2023-03-27,Hell's Kitchen,Packaged Chocolate,0
+2023-03-28,Hell's Kitchen,Packaged Chocolate,0
+2023-03-29,Hell's Kitchen,Packaged Chocolate,0
+2023-03-30,Hell's Kitchen,Packaged Chocolate,1
+2023-03-31,Hell's Kitchen,Packaged Chocolate,1
+2023-04-01,Hell's Kitchen,Packaged Chocolate,0
+2023-04-02,Hell's Kitchen,Packaged Chocolate,0
+2023-04-03,Hell's Kitchen,Packaged Chocolate,0
+2023-04-04,Hell's Kitchen,Packaged Chocolate,0
+2023-04-05,Hell's Kitchen,Packaged Chocolate,0
+2023-04-06,Hell's Kitchen,Packaged Chocolate,0
+2023-04-07,Hell's Kitchen,Packaged Chocolate,0
+2023-04-08,Hell's Kitchen,Packaged Chocolate,2
+2023-04-09,Hell's Kitchen,Packaged Chocolate,3
+2023-04-10,Hell's Kitchen,Packaged Chocolate,2
+2023-04-11,Hell's Kitchen,Packaged Chocolate,3
+2023-04-12,Hell's Kitchen,Packaged Chocolate,1
+2023-04-13,Hell's Kitchen,Packaged Chocolate,3
+2023-04-14,Hell's Kitchen,Packaged Chocolate,3
+2023-04-15,Hell's Kitchen,Packaged Chocolate,3
+2023-04-16,Hell's Kitchen,Packaged Chocolate,2
+2023-04-17,Hell's Kitchen,Packaged Chocolate,1
+2023-04-18,Hell's Kitchen,Packaged Chocolate,3
+2023-04-19,Hell's Kitchen,Packaged Chocolate,2
+2023-04-20,Hell's Kitchen,Packaged Chocolate,2
+2023-04-21,Hell's Kitchen,Packaged Chocolate,0
+2023-04-22,Hell's Kitchen,Packaged Chocolate,1
+2023-04-23,Hell's Kitchen,Packaged Chocolate,2
+2023-04-24,Hell's Kitchen,Packaged Chocolate,0
+2023-04-25,Hell's Kitchen,Packaged Chocolate,1
+2023-04-26,Hell's Kitchen,Packaged Chocolate,0
+2023-04-27,Hell's Kitchen,Packaged Chocolate,0
+2023-04-28,Hell's Kitchen,Packaged Chocolate,0
+2023-04-29,Hell's Kitchen,Packaged Chocolate,0
+2023-04-30,Hell's Kitchen,Packaged Chocolate,3
+2023-05-01,Hell's Kitchen,Packaged Chocolate,0
+2023-05-02,Hell's Kitchen,Packaged Chocolate,0
+2023-05-03,Hell's Kitchen,Packaged Chocolate,0
+2023-05-04,Hell's Kitchen,Packaged Chocolate,0
+2023-05-05,Hell's Kitchen,Packaged Chocolate,0
+2023-05-06,Hell's Kitchen,Packaged Chocolate,0
+2023-05-07,Hell's Kitchen,Packaged Chocolate,2
+2023-05-08,Hell's Kitchen,Packaged Chocolate,1
+2023-05-09,Hell's Kitchen,Packaged Chocolate,4
+2023-05-10,Hell's Kitchen,Packaged Chocolate,2
+2023-05-11,Hell's Kitchen,Packaged Chocolate,5
+2023-05-12,Hell's Kitchen,Packaged Chocolate,1
+2023-05-13,Hell's Kitchen,Packaged Chocolate,4
+2023-05-14,Hell's Kitchen,Packaged Chocolate,4
+2023-05-15,Hell's Kitchen,Packaged Chocolate,1
+2023-05-16,Hell's Kitchen,Packaged Chocolate,1
+2023-05-17,Hell's Kitchen,Packaged Chocolate,0
+2023-05-18,Hell's Kitchen,Packaged Chocolate,1
+2023-05-19,Hell's Kitchen,Packaged Chocolate,2
+2023-05-20,Hell's Kitchen,Packaged Chocolate,2
+2023-05-21,Hell's Kitchen,Packaged Chocolate,2
+2023-05-22,Hell's Kitchen,Packaged Chocolate,1
+2023-05-23,Hell's Kitchen,Packaged Chocolate,1
+2023-05-24,Hell's Kitchen,Packaged Chocolate,0
+2023-05-25,Hell's Kitchen,Packaged Chocolate,1
+2023-05-26,Hell's Kitchen,Packaged Chocolate,1
+2023-05-27,Hell's Kitchen,Packaged Chocolate,0
+2023-05-28,Hell's Kitchen,Packaged Chocolate,0
+2023-05-29,Hell's Kitchen,Packaged Chocolate,0
+2023-05-30,Hell's Kitchen,Packaged Chocolate,1
+2023-05-31,Hell's Kitchen,Packaged Chocolate,2
+2023-06-01,Hell's Kitchen,Packaged Chocolate,0
+2023-06-02,Hell's Kitchen,Packaged Chocolate,0
+2023-06-03,Hell's Kitchen,Packaged Chocolate,0
+2023-06-04,Hell's Kitchen,Packaged Chocolate,0
+2023-06-05,Hell's Kitchen,Packaged Chocolate,0
+2023-06-06,Hell's Kitchen,Packaged Chocolate,0
+2023-06-07,Hell's Kitchen,Packaged Chocolate,2
+2023-06-08,Hell's Kitchen,Packaged Chocolate,3
+2023-06-09,Hell's Kitchen,Packaged Chocolate,3
+2023-06-10,Hell's Kitchen,Packaged Chocolate,3
+2023-06-11,Hell's Kitchen,Packaged Chocolate,6
+2023-06-12,Hell's Kitchen,Packaged Chocolate,1
+2023-06-13,Hell's Kitchen,Packaged Chocolate,4
+2023-06-14,Hell's Kitchen,Packaged Chocolate,5
+2023-06-15,Hell's Kitchen,Packaged Chocolate,3
+2023-06-16,Hell's Kitchen,Packaged Chocolate,0
+2023-06-17,Hell's Kitchen,Packaged Chocolate,1
+2023-06-18,Hell's Kitchen,Packaged Chocolate,4
+2023-06-19,Hell's Kitchen,Packaged Chocolate,2
+2023-06-20,Hell's Kitchen,Packaged Chocolate,1
+2023-06-21,Hell's Kitchen,Packaged Chocolate,4
+2023-06-22,Hell's Kitchen,Packaged Chocolate,1
+2023-06-23,Hell's Kitchen,Packaged Chocolate,2
+2023-06-24,Hell's Kitchen,Packaged Chocolate,0
+2023-06-25,Hell's Kitchen,Packaged Chocolate,1
+2023-06-26,Hell's Kitchen,Packaged Chocolate,1
+2023-06-27,Hell's Kitchen,Packaged Chocolate,0
+2023-06-28,Hell's Kitchen,Packaged Chocolate,0
+2023-06-29,Hell's Kitchen,Packaged Chocolate,0
+2023-06-30,Hell's Kitchen,Packaged Chocolate,5
+2023-01-01,Hell's Kitchen,Tea,102
+2023-01-02,Hell's Kitchen,Tea,99
+2023-01-03,Hell's Kitchen,Tea,119
+2023-01-04,Hell's Kitchen,Tea,87
+2023-01-05,Hell's Kitchen,Tea,88
+2023-01-06,Hell's Kitchen,Tea,81
+2023-01-07,Hell's Kitchen,Tea,93
+2023-01-08,Hell's Kitchen,Tea,82
+2023-01-09,Hell's Kitchen,Tea,93
+2023-01-10,Hell's Kitchen,Tea,94
+2023-01-11,Hell's Kitchen,Tea,91
+2023-01-12,Hell's Kitchen,Tea,89
+2023-01-13,Hell's Kitchen,Tea,128
+2023-01-14,Hell's Kitchen,Tea,86
+2023-01-15,Hell's Kitchen,Tea,109
+2023-01-16,Hell's Kitchen,Tea,78
+2023-01-17,Hell's Kitchen,Tea,66
+2023-01-18,Hell's Kitchen,Tea,96
+2023-01-19,Hell's Kitchen,Tea,94
+2023-01-20,Hell's Kitchen,Tea,82
+2023-01-21,Hell's Kitchen,Tea,104
+2023-01-22,Hell's Kitchen,Tea,63
+2023-01-23,Hell's Kitchen,Tea,103
+2023-01-24,Hell's Kitchen,Tea,84
+2023-01-25,Hell's Kitchen,Tea,84
+2023-01-26,Hell's Kitchen,Tea,73
+2023-01-27,Hell's Kitchen,Tea,81
+2023-01-28,Hell's Kitchen,Tea,79
+2023-01-29,Hell's Kitchen,Tea,55
+2023-01-30,Hell's Kitchen,Tea,73
+2023-01-31,Hell's Kitchen,Tea,77
+2023-02-01,Hell's Kitchen,Tea,99
+2023-02-02,Hell's Kitchen,Tea,105
+2023-02-03,Hell's Kitchen,Tea,128
+2023-02-04,Hell's Kitchen,Tea,85
+2023-02-05,Hell's Kitchen,Tea,111
+2023-02-06,Hell's Kitchen,Tea,88
+2023-02-07,Hell's Kitchen,Tea,90
+2023-02-08,Hell's Kitchen,Tea,84
+2023-02-09,Hell's Kitchen,Tea,84
+2023-02-10,Hell's Kitchen,Tea,110
+2023-02-11,Hell's Kitchen,Tea,90
+2023-02-12,Hell's Kitchen,Tea,114
+2023-02-13,Hell's Kitchen,Tea,95
+2023-02-14,Hell's Kitchen,Tea,81
+2023-02-15,Hell's Kitchen,Tea,92
+2023-02-16,Hell's Kitchen,Tea,95
+2023-02-17,Hell's Kitchen,Tea,72
+2023-02-18,Hell's Kitchen,Tea,88
+2023-02-19,Hell's Kitchen,Tea,86
+2023-02-20,Hell's Kitchen,Tea,88
+2023-02-21,Hell's Kitchen,Tea,79
+2023-02-22,Hell's Kitchen,Tea,81
+2023-02-23,Hell's Kitchen,Tea,82
+2023-02-24,Hell's Kitchen,Tea,98
+2023-02-25,Hell's Kitchen,Tea,88
+2023-02-26,Hell's Kitchen,Tea,85
+2023-02-27,Hell's Kitchen,Tea,93
+2023-02-28,Hell's Kitchen,Tea,84
+2023-03-01,Hell's Kitchen,Tea,128
+2023-03-02,Hell's Kitchen,Tea,117
+2023-03-03,Hell's Kitchen,Tea,138
+2023-03-04,Hell's Kitchen,Tea,104
+2023-03-05,Hell's Kitchen,Tea,120
+2023-03-06,Hell's Kitchen,Tea,110
+2023-03-07,Hell's Kitchen,Tea,107
+2023-03-08,Hell's Kitchen,Tea,100
+2023-03-09,Hell's Kitchen,Tea,127
+2023-03-10,Hell's Kitchen,Tea,139
+2023-03-11,Hell's Kitchen,Tea,103
+2023-03-12,Hell's Kitchen,Tea,105
+2023-03-13,Hell's Kitchen,Tea,117
+2023-03-14,Hell's Kitchen,Tea,113
+2023-03-15,Hell's Kitchen,Tea,88
+2023-03-16,Hell's Kitchen,Tea,104
+2023-03-17,Hell's Kitchen,Tea,65
+2023-03-18,Hell's Kitchen,Tea,109
+2023-03-19,Hell's Kitchen,Tea,109
+2023-03-20,Hell's Kitchen,Tea,104
+2023-03-21,Hell's Kitchen,Tea,123
+2023-03-22,Hell's Kitchen,Tea,79
+2023-03-23,Hell's Kitchen,Tea,111
+2023-03-24,Hell's Kitchen,Tea,96
+2023-03-25,Hell's Kitchen,Tea,86
+2023-03-26,Hell's Kitchen,Tea,87
+2023-03-27,Hell's Kitchen,Tea,129
+2023-03-28,Hell's Kitchen,Tea,81
+2023-03-29,Hell's Kitchen,Tea,67
+2023-03-30,Hell's Kitchen,Tea,76
+2023-03-31,Hell's Kitchen,Tea,98
+2023-04-01,Hell's Kitchen,Tea,133
+2023-04-02,Hell's Kitchen,Tea,140
+2023-04-03,Hell's Kitchen,Tea,140
+2023-04-04,Hell's Kitchen,Tea,127
+2023-04-05,Hell's Kitchen,Tea,143
+2023-04-06,Hell's Kitchen,Tea,149
+2023-04-07,Hell's Kitchen,Tea,139
+2023-04-08,Hell's Kitchen,Tea,127
+2023-04-09,Hell's Kitchen,Tea,129
+2023-04-10,Hell's Kitchen,Tea,130
+2023-04-11,Hell's Kitchen,Tea,116
+2023-04-12,Hell's Kitchen,Tea,140
+2023-04-13,Hell's Kitchen,Tea,157
+2023-04-14,Hell's Kitchen,Tea,131
+2023-04-15,Hell's Kitchen,Tea,121
+2023-04-16,Hell's Kitchen,Tea,147
+2023-04-17,Hell's Kitchen,Tea,92
+2023-04-18,Hell's Kitchen,Tea,135
+2023-04-19,Hell's Kitchen,Tea,123
+2023-04-20,Hell's Kitchen,Tea,144
+2023-04-21,Hell's Kitchen,Tea,156
+2023-04-22,Hell's Kitchen,Tea,103
+2023-04-23,Hell's Kitchen,Tea,151
+2023-04-24,Hell's Kitchen,Tea,117
+2023-04-25,Hell's Kitchen,Tea,114
+2023-04-26,Hell's Kitchen,Tea,124
+2023-04-27,Hell's Kitchen,Tea,147
+2023-04-28,Hell's Kitchen,Tea,100
+2023-04-29,Hell's Kitchen,Tea,86
+2023-04-30,Hell's Kitchen,Tea,120
+2023-05-01,Hell's Kitchen,Tea,192
+2023-05-02,Hell's Kitchen,Tea,204
+2023-05-03,Hell's Kitchen,Tea,204
+2023-05-04,Hell's Kitchen,Tea,162
+2023-05-05,Hell's Kitchen,Tea,172
+2023-05-06,Hell's Kitchen,Tea,180
+2023-05-07,Hell's Kitchen,Tea,194
+2023-05-08,Hell's Kitchen,Tea,170
+2023-05-09,Hell's Kitchen,Tea,179
+2023-05-10,Hell's Kitchen,Tea,209
+2023-05-11,Hell's Kitchen,Tea,171
+2023-05-12,Hell's Kitchen,Tea,190
+2023-05-13,Hell's Kitchen,Tea,200
+2023-05-14,Hell's Kitchen,Tea,147
+2023-05-15,Hell's Kitchen,Tea,174
+2023-05-16,Hell's Kitchen,Tea,171
+2023-05-17,Hell's Kitchen,Tea,112
+2023-05-18,Hell's Kitchen,Tea,154
+2023-05-19,Hell's Kitchen,Tea,170
+2023-05-20,Hell's Kitchen,Tea,179
+2023-05-21,Hell's Kitchen,Tea,189
+2023-05-22,Hell's Kitchen,Tea,129
+2023-05-23,Hell's Kitchen,Tea,183
+2023-05-24,Hell's Kitchen,Tea,147
+2023-05-25,Hell's Kitchen,Tea,152
+2023-05-26,Hell's Kitchen,Tea,133
+2023-05-27,Hell's Kitchen,Tea,184
+2023-05-28,Hell's Kitchen,Tea,132
+2023-05-29,Hell's Kitchen,Tea,128
+2023-05-30,Hell's Kitchen,Tea,120
+2023-05-31,Hell's Kitchen,Tea,129
+2023-06-01,Hell's Kitchen,Tea,206
+2023-06-02,Hell's Kitchen,Tea,217
+2023-06-03,Hell's Kitchen,Tea,211
+2023-06-04,Hell's Kitchen,Tea,173
+2023-06-05,Hell's Kitchen,Tea,191
+2023-06-06,Hell's Kitchen,Tea,189
+2023-06-07,Hell's Kitchen,Tea,181
+2023-06-08,Hell's Kitchen,Tea,180
+2023-06-09,Hell's Kitchen,Tea,200
+2023-06-10,Hell's Kitchen,Tea,201
+2023-06-11,Hell's Kitchen,Tea,185
+2023-06-12,Hell's Kitchen,Tea,230
+2023-06-13,Hell's Kitchen,Tea,216
+2023-06-14,Hell's Kitchen,Tea,184
+2023-06-15,Hell's Kitchen,Tea,175
+2023-06-16,Hell's Kitchen,Tea,188
+2023-06-17,Hell's Kitchen,Tea,102
+2023-06-18,Hell's Kitchen,Tea,164
+2023-06-19,Hell's Kitchen,Tea,195
+2023-06-20,Hell's Kitchen,Tea,180
+2023-06-21,Hell's Kitchen,Tea,206
+2023-06-22,Hell's Kitchen,Tea,150
+2023-06-23,Hell's Kitchen,Tea,180
+2023-06-24,Hell's Kitchen,Tea,155
+2023-06-25,Hell's Kitchen,Tea,151
+2023-06-26,Hell's Kitchen,Tea,157
+2023-06-27,Hell's Kitchen,Tea,202
+2023-06-28,Hell's Kitchen,Tea,146
+2023-06-29,Hell's Kitchen,Tea,134
+2023-06-30,Hell's Kitchen,Tea,142
+2023-01-01,Lower Manhattan,Bakery,33
+2023-01-02,Lower Manhattan,Bakery,28
+2023-01-03,Lower Manhattan,Bakery,30
+2023-01-04,Lower Manhattan,Bakery,22
+2023-01-05,Lower Manhattan,Bakery,26
+2023-01-06,Lower Manhattan,Bakery,24
+2023-01-07,Lower Manhattan,Bakery,23
+2023-01-08,Lower Manhattan,Bakery,31
+2023-01-09,Lower Manhattan,Bakery,24
+2023-01-10,Lower Manhattan,Bakery,37
+2023-01-11,Lower Manhattan,Bakery,29
+2023-01-12,Lower Manhattan,Bakery,43
+2023-01-13,Lower Manhattan,Bakery,37
+2023-01-14,Lower Manhattan,Bakery,44
+2023-01-15,Lower Manhattan,Bakery,28
+2023-01-16,Lower Manhattan,Bakery,26
+2023-01-17,Lower Manhattan,Bakery,24
+2023-01-18,Lower Manhattan,Bakery,28
+2023-01-19,Lower Manhattan,Bakery,21
+2023-01-20,Lower Manhattan,Bakery,44
+2023-01-21,Lower Manhattan,Bakery,41
+2023-01-22,Lower Manhattan,Bakery,25
+2023-01-23,Lower Manhattan,Bakery,33
+2023-01-24,Lower Manhattan,Bakery,36
+2023-01-25,Lower Manhattan,Bakery,30
+2023-01-26,Lower Manhattan,Bakery,26
+2023-01-27,Lower Manhattan,Bakery,33
+2023-01-28,Lower Manhattan,Bakery,26
+2023-01-29,Lower Manhattan,Bakery,30
+2023-01-30,Lower Manhattan,Bakery,33
+2023-01-31,Lower Manhattan,Bakery,27
+2023-02-01,Lower Manhattan,Bakery,31
+2023-02-02,Lower Manhattan,Bakery,27
+2023-02-03,Lower Manhattan,Bakery,29
+2023-02-04,Lower Manhattan,Bakery,37
+2023-02-05,Lower Manhattan,Bakery,33
+2023-02-06,Lower Manhattan,Bakery,20
+2023-02-07,Lower Manhattan,Bakery,24
+2023-02-08,Lower Manhattan,Bakery,29
+2023-02-09,Lower Manhattan,Bakery,24
+2023-02-10,Lower Manhattan,Bakery,35
+2023-02-11,Lower Manhattan,Bakery,31
+2023-02-12,Lower Manhattan,Bakery,45
+2023-02-13,Lower Manhattan,Bakery,45
+2023-02-14,Lower Manhattan,Bakery,31
+2023-02-15,Lower Manhattan,Bakery,19
+2023-02-16,Lower Manhattan,Bakery,29
+2023-02-17,Lower Manhattan,Bakery,26
+2023-02-18,Lower Manhattan,Bakery,23
+2023-02-19,Lower Manhattan,Bakery,24
+2023-02-20,Lower Manhattan,Bakery,53
+2023-02-21,Lower Manhattan,Bakery,36
+2023-02-22,Lower Manhattan,Bakery,36
+2023-02-23,Lower Manhattan,Bakery,28
+2023-02-24,Lower Manhattan,Bakery,40
+2023-02-25,Lower Manhattan,Bakery,35
+2023-02-26,Lower Manhattan,Bakery,21
+2023-02-27,Lower Manhattan,Bakery,53
+2023-02-28,Lower Manhattan,Bakery,27
+2023-03-01,Lower Manhattan,Bakery,40
+2023-03-02,Lower Manhattan,Bakery,33
+2023-03-03,Lower Manhattan,Bakery,40
+2023-03-04,Lower Manhattan,Bakery,32
+2023-03-05,Lower Manhattan,Bakery,45
+2023-03-06,Lower Manhattan,Bakery,35
+2023-03-07,Lower Manhattan,Bakery,19
+2023-03-08,Lower Manhattan,Bakery,26
+2023-03-09,Lower Manhattan,Bakery,31
+2023-03-10,Lower Manhattan,Bakery,30
+2023-03-11,Lower Manhattan,Bakery,37
+2023-03-12,Lower Manhattan,Bakery,47
+2023-03-13,Lower Manhattan,Bakery,50
+2023-03-14,Lower Manhattan,Bakery,46
+2023-03-15,Lower Manhattan,Bakery,27
+2023-03-16,Lower Manhattan,Bakery,36
+2023-03-17,Lower Manhattan,Bakery,36
+2023-03-18,Lower Manhattan,Bakery,37
+2023-03-19,Lower Manhattan,Bakery,22
+2023-03-20,Lower Manhattan,Bakery,44
+2023-03-21,Lower Manhattan,Bakery,40
+2023-03-22,Lower Manhattan,Bakery,34
+2023-03-23,Lower Manhattan,Bakery,35
+2023-03-24,Lower Manhattan,Bakery,50
+2023-03-25,Lower Manhattan,Bakery,35
+2023-03-26,Lower Manhattan,Bakery,30
+2023-03-27,Lower Manhattan,Bakery,45
+2023-03-28,Lower Manhattan,Bakery,41
+2023-03-29,Lower Manhattan,Bakery,43
+2023-03-30,Lower Manhattan,Bakery,44
+2023-03-31,Lower Manhattan,Bakery,37
+2023-04-01,Lower Manhattan,Bakery,47
+2023-04-02,Lower Manhattan,Bakery,38
+2023-04-03,Lower Manhattan,Bakery,48
+2023-04-04,Lower Manhattan,Bakery,31
+2023-04-05,Lower Manhattan,Bakery,56
+2023-04-06,Lower Manhattan,Bakery,34
+2023-04-07,Lower Manhattan,Bakery,36
+2023-04-08,Lower Manhattan,Bakery,38
+2023-04-09,Lower Manhattan,Bakery,28
+2023-04-10,Lower Manhattan,Bakery,53
+2023-04-11,Lower Manhattan,Bakery,48
+2023-04-12,Lower Manhattan,Bakery,63
+2023-04-13,Lower Manhattan,Bakery,45
+2023-04-14,Lower Manhattan,Bakery,52
+2023-04-15,Lower Manhattan,Bakery,38
+2023-04-16,Lower Manhattan,Bakery,49
+2023-04-17,Lower Manhattan,Bakery,47
+2023-04-18,Lower Manhattan,Bakery,39
+2023-04-19,Lower Manhattan,Bakery,36
+2023-04-20,Lower Manhattan,Bakery,69
+2023-04-21,Lower Manhattan,Bakery,63
+2023-04-22,Lower Manhattan,Bakery,43
+2023-04-23,Lower Manhattan,Bakery,39
+2023-04-24,Lower Manhattan,Bakery,55
+2023-04-25,Lower Manhattan,Bakery,46
+2023-04-26,Lower Manhattan,Bakery,48
+2023-04-27,Lower Manhattan,Bakery,51
+2023-04-28,Lower Manhattan,Bakery,47
+2023-04-29,Lower Manhattan,Bakery,57
+2023-04-30,Lower Manhattan,Bakery,42
+2023-05-01,Lower Manhattan,Bakery,56
+2023-05-02,Lower Manhattan,Bakery,45
+2023-05-03,Lower Manhattan,Bakery,58
+2023-05-04,Lower Manhattan,Bakery,52
+2023-05-05,Lower Manhattan,Bakery,67
+2023-05-06,Lower Manhattan,Bakery,57
+2023-05-07,Lower Manhattan,Bakery,41
+2023-05-08,Lower Manhattan,Bakery,56
+2023-05-09,Lower Manhattan,Bakery,48
+2023-05-10,Lower Manhattan,Bakery,58
+2023-05-11,Lower Manhattan,Bakery,51
+2023-05-12,Lower Manhattan,Bakery,74
+2023-05-13,Lower Manhattan,Bakery,74
+2023-05-14,Lower Manhattan,Bakery,79
+2023-05-15,Lower Manhattan,Bakery,48
+2023-05-16,Lower Manhattan,Bakery,53
+2023-05-17,Lower Manhattan,Bakery,60
+2023-05-18,Lower Manhattan,Bakery,61
+2023-05-19,Lower Manhattan,Bakery,40
+2023-05-20,Lower Manhattan,Bakery,80
+2023-05-21,Lower Manhattan,Bakery,65
+2023-05-22,Lower Manhattan,Bakery,67
+2023-05-23,Lower Manhattan,Bakery,41
+2023-05-24,Lower Manhattan,Bakery,61
+2023-05-25,Lower Manhattan,Bakery,46
+2023-05-26,Lower Manhattan,Bakery,52
+2023-05-27,Lower Manhattan,Bakery,71
+2023-05-28,Lower Manhattan,Bakery,54
+2023-05-29,Lower Manhattan,Bakery,77
+2023-05-30,Lower Manhattan,Bakery,48
+2023-05-31,Lower Manhattan,Bakery,59
+2023-06-01,Lower Manhattan,Bakery,55
+2023-06-02,Lower Manhattan,Bakery,48
+2023-06-03,Lower Manhattan,Bakery,66
+2023-06-04,Lower Manhattan,Bakery,59
+2023-06-05,Lower Manhattan,Bakery,65
+2023-06-06,Lower Manhattan,Bakery,56
+2023-06-07,Lower Manhattan,Bakery,42
+2023-06-08,Lower Manhattan,Bakery,56
+2023-06-09,Lower Manhattan,Bakery,51
+2023-06-10,Lower Manhattan,Bakery,64
+2023-06-11,Lower Manhattan,Bakery,53
+2023-06-12,Lower Manhattan,Bakery,86
+2023-06-13,Lower Manhattan,Bakery,85
+2023-06-14,Lower Manhattan,Bakery,85
+2023-06-15,Lower Manhattan,Bakery,49
+2023-06-16,Lower Manhattan,Bakery,55
+2023-06-17,Lower Manhattan,Bakery,64
+2023-06-18,Lower Manhattan,Bakery,56
+2023-06-19,Lower Manhattan,Bakery,54
+2023-06-20,Lower Manhattan,Bakery,86
+2023-06-21,Lower Manhattan,Bakery,72
+2023-06-22,Lower Manhattan,Bakery,63
+2023-06-23,Lower Manhattan,Bakery,42
+2023-06-24,Lower Manhattan,Bakery,65
+2023-06-25,Lower Manhattan,Bakery,66
+2023-06-26,Lower Manhattan,Bakery,62
+2023-06-27,Lower Manhattan,Bakery,74
+2023-06-28,Lower Manhattan,Bakery,61
+2023-06-29,Lower Manhattan,Bakery,77
+2023-06-30,Lower Manhattan,Bakery,58
+2023-01-01,Lower Manhattan,Branded,0
+2023-01-02,Lower Manhattan,Branded,0
+2023-01-03,Lower Manhattan,Branded,0
+2023-01-04,Lower Manhattan,Branded,0
+2023-01-05,Lower Manhattan,Branded,0
+2023-01-06,Lower Manhattan,Branded,0
+2023-01-07,Lower Manhattan,Branded,0
+2023-01-08,Lower Manhattan,Branded,1
+2023-01-09,Lower Manhattan,Branded,6
+2023-01-10,Lower Manhattan,Branded,1
+2023-01-11,Lower Manhattan,Branded,0
+2023-01-12,Lower Manhattan,Branded,0
+2023-01-13,Lower Manhattan,Branded,2
+2023-01-14,Lower Manhattan,Branded,6
+2023-01-15,Lower Manhattan,Branded,1
+2023-01-16,Lower Manhattan,Branded,1
+2023-01-17,Lower Manhattan,Branded,2
+2023-01-18,Lower Manhattan,Branded,1
+2023-01-19,Lower Manhattan,Branded,2
+2023-01-20,Lower Manhattan,Branded,0
+2023-01-21,Lower Manhattan,Branded,1
+2023-01-22,Lower Manhattan,Branded,3
+2023-01-23,Lower Manhattan,Branded,2
+2023-01-24,Lower Manhattan,Branded,3
+2023-01-25,Lower Manhattan,Branded,0
+2023-01-26,Lower Manhattan,Branded,4
+2023-01-27,Lower Manhattan,Branded,4
+2023-01-28,Lower Manhattan,Branded,0
+2023-01-29,Lower Manhattan,Branded,0
+2023-01-30,Lower Manhattan,Branded,6
+2023-01-31,Lower Manhattan,Branded,1
+2023-02-01,Lower Manhattan,Branded,0
+2023-02-02,Lower Manhattan,Branded,0
+2023-02-03,Lower Manhattan,Branded,0
+2023-02-04,Lower Manhattan,Branded,0
+2023-02-05,Lower Manhattan,Branded,0
+2023-02-06,Lower Manhattan,Branded,0
+2023-02-07,Lower Manhattan,Branded,0
+2023-02-08,Lower Manhattan,Branded,1
+2023-02-09,Lower Manhattan,Branded,3
+2023-02-10,Lower Manhattan,Branded,1
+2023-02-11,Lower Manhattan,Branded,0
+2023-02-12,Lower Manhattan,Branded,0
+2023-02-13,Lower Manhattan,Branded,0
+2023-02-14,Lower Manhattan,Branded,4
+2023-02-15,Lower Manhattan,Branded,4
+2023-02-16,Lower Manhattan,Branded,3
+2023-02-17,Lower Manhattan,Branded,1
+2023-02-18,Lower Manhattan,Branded,1
+2023-02-19,Lower Manhattan,Branded,2
+2023-02-20,Lower Manhattan,Branded,3
+2023-02-21,Lower Manhattan,Branded,3
+2023-02-22,Lower Manhattan,Branded,1
+2023-02-23,Lower Manhattan,Branded,1
+2023-02-24,Lower Manhattan,Branded,0
+2023-02-25,Lower Manhattan,Branded,0
+2023-02-26,Lower Manhattan,Branded,3
+2023-02-27,Lower Manhattan,Branded,4
+2023-02-28,Lower Manhattan,Branded,0
+2023-03-01,Lower Manhattan,Branded,0
+2023-03-02,Lower Manhattan,Branded,0
+2023-03-03,Lower Manhattan,Branded,0
+2023-03-04,Lower Manhattan,Branded,0
+2023-03-05,Lower Manhattan,Branded,0
+2023-03-06,Lower Manhattan,Branded,0
+2023-03-07,Lower Manhattan,Branded,0
+2023-03-08,Lower Manhattan,Branded,1
+2023-03-09,Lower Manhattan,Branded,12
+2023-03-10,Lower Manhattan,Branded,2
+2023-03-11,Lower Manhattan,Branded,0
+2023-03-12,Lower Manhattan,Branded,0
+2023-03-13,Lower Manhattan,Branded,1
+2023-03-14,Lower Manhattan,Branded,6
+2023-03-15,Lower Manhattan,Branded,3
+2023-03-16,Lower Manhattan,Branded,2
+2023-03-17,Lower Manhattan,Branded,3
+2023-03-18,Lower Manhattan,Branded,3
+2023-03-19,Lower Manhattan,Branded,0
+2023-03-20,Lower Manhattan,Branded,2
+2023-03-21,Lower Manhattan,Branded,2
+2023-03-22,Lower Manhattan,Branded,4
+2023-03-23,Lower Manhattan,Branded,0
+2023-03-24,Lower Manhattan,Branded,2
+2023-03-25,Lower Manhattan,Branded,3
+2023-03-26,Lower Manhattan,Branded,1
+2023-03-27,Lower Manhattan,Branded,2
+2023-03-28,Lower Manhattan,Branded,0
+2023-03-29,Lower Manhattan,Branded,0
+2023-03-30,Lower Manhattan,Branded,0
+2023-03-31,Lower Manhattan,Branded,1
+2023-04-01,Lower Manhattan,Branded,0
+2023-04-02,Lower Manhattan,Branded,0
+2023-04-03,Lower Manhattan,Branded,0
+2023-04-04,Lower Manhattan,Branded,0
+2023-04-05,Lower Manhattan,Branded,0
+2023-04-06,Lower Manhattan,Branded,0
+2023-04-07,Lower Manhattan,Branded,0
+2023-04-08,Lower Manhattan,Branded,2
+2023-04-09,Lower Manhattan,Branded,12
+2023-04-10,Lower Manhattan,Branded,3
+2023-04-11,Lower Manhattan,Branded,0
+2023-04-12,Lower Manhattan,Branded,0
+2023-04-13,Lower Manhattan,Branded,2
+2023-04-14,Lower Manhattan,Branded,10
+2023-04-15,Lower Manhattan,Branded,3
+2023-04-16,Lower Manhattan,Branded,5
+2023-04-17,Lower Manhattan,Branded,3
+2023-04-18,Lower Manhattan,Branded,3
+2023-04-19,Lower Manhattan,Branded,2
+2023-04-20,Lower Manhattan,Branded,2
+2023-04-21,Lower Manhattan,Branded,1
+2023-04-22,Lower Manhattan,Branded,2
+2023-04-23,Lower Manhattan,Branded,2
+2023-04-24,Lower Manhattan,Branded,2
+2023-04-25,Lower Manhattan,Branded,3
+2023-04-26,Lower Manhattan,Branded,4
+2023-04-27,Lower Manhattan,Branded,4
+2023-04-28,Lower Manhattan,Branded,0
+2023-04-29,Lower Manhattan,Branded,0
+2023-04-30,Lower Manhattan,Branded,1
+2023-05-01,Lower Manhattan,Branded,0
+2023-05-02,Lower Manhattan,Branded,0
+2023-05-03,Lower Manhattan,Branded,0
+2023-05-04,Lower Manhattan,Branded,0
+2023-05-05,Lower Manhattan,Branded,0
+2023-05-06,Lower Manhattan,Branded,0
+2023-05-07,Lower Manhattan,Branded,0
+2023-05-08,Lower Manhattan,Branded,2
+2023-05-09,Lower Manhattan,Branded,12
+2023-05-10,Lower Manhattan,Branded,2
+2023-05-11,Lower Manhattan,Branded,0
+2023-05-12,Lower Manhattan,Branded,0
+2023-05-13,Lower Manhattan,Branded,2
+2023-05-14,Lower Manhattan,Branded,10
+2023-05-15,Lower Manhattan,Branded,3
+2023-05-16,Lower Manhattan,Branded,4
+2023-05-17,Lower Manhattan,Branded,6
+2023-05-18,Lower Manhattan,Branded,5
+2023-05-19,Lower Manhattan,Branded,5
+2023-05-20,Lower Manhattan,Branded,4
+2023-05-21,Lower Manhattan,Branded,3
+2023-05-22,Lower Manhattan,Branded,1
+2023-05-23,Lower Manhattan,Branded,2
+2023-05-24,Lower Manhattan,Branded,3
+2023-05-25,Lower Manhattan,Branded,4
+2023-05-26,Lower Manhattan,Branded,3
+2023-05-27,Lower Manhattan,Branded,3
+2023-05-28,Lower Manhattan,Branded,0
+2023-05-29,Lower Manhattan,Branded,0
+2023-05-30,Lower Manhattan,Branded,5
+2023-05-31,Lower Manhattan,Branded,2
+2023-06-01,Lower Manhattan,Branded,0
+2023-06-02,Lower Manhattan,Branded,0
+2023-06-03,Lower Manhattan,Branded,0
+2023-06-04,Lower Manhattan,Branded,0
+2023-06-05,Lower Manhattan,Branded,0
+2023-06-06,Lower Manhattan,Branded,0
+2023-06-07,Lower Manhattan,Branded,0
+2023-06-08,Lower Manhattan,Branded,1
+2023-06-09,Lower Manhattan,Branded,23
+2023-06-10,Lower Manhattan,Branded,3
+2023-06-11,Lower Manhattan,Branded,0
+2023-06-12,Lower Manhattan,Branded,0
+2023-06-13,Lower Manhattan,Branded,3
+2023-06-14,Lower Manhattan,Branded,13
+2023-06-15,Lower Manhattan,Branded,2
+2023-06-16,Lower Manhattan,Branded,6
+2023-06-17,Lower Manhattan,Branded,4
+2023-06-18,Lower Manhattan,Branded,7
+2023-06-19,Lower Manhattan,Branded,4
+2023-06-20,Lower Manhattan,Branded,3
+2023-06-21,Lower Manhattan,Branded,3
+2023-06-22,Lower Manhattan,Branded,3
+2023-06-23,Lower Manhattan,Branded,2
+2023-06-24,Lower Manhattan,Branded,5
+2023-06-25,Lower Manhattan,Branded,3
+2023-06-26,Lower Manhattan,Branded,5
+2023-06-27,Lower Manhattan,Branded,5
+2023-06-28,Lower Manhattan,Branded,0
+2023-06-29,Lower Manhattan,Branded,0
+2023-06-30,Lower Manhattan,Branded,4
+2023-01-01,Lower Manhattan,Coffee,117
+2023-01-02,Lower Manhattan,Coffee,101
+2023-01-03,Lower Manhattan,Coffee,111
+2023-01-04,Lower Manhattan,Coffee,95
+2023-01-05,Lower Manhattan,Coffee,120
+2023-01-06,Lower Manhattan,Coffee,121
+2023-01-07,Lower Manhattan,Coffee,85
+2023-01-08,Lower Manhattan,Coffee,119
+2023-01-09,Lower Manhattan,Coffee,111
+2023-01-10,Lower Manhattan,Coffee,104
+2023-01-11,Lower Manhattan,Coffee,84
+2023-01-12,Lower Manhattan,Coffee,102
+2023-01-13,Lower Manhattan,Coffee,120
+2023-01-14,Lower Manhattan,Coffee,92
+2023-01-15,Lower Manhattan,Coffee,126
+2023-01-16,Lower Manhattan,Coffee,110
+2023-01-17,Lower Manhattan,Coffee,98
+2023-01-18,Lower Manhattan,Coffee,105
+2023-01-19,Lower Manhattan,Coffee,106
+2023-01-20,Lower Manhattan,Coffee,103
+2023-01-21,Lower Manhattan,Coffee,118
+2023-01-22,Lower Manhattan,Coffee,143
+2023-01-23,Lower Manhattan,Coffee,141
+2023-01-24,Lower Manhattan,Coffee,132
+2023-01-25,Lower Manhattan,Coffee,134
+2023-01-26,Lower Manhattan,Coffee,128
+2023-01-27,Lower Manhattan,Coffee,132
+2023-01-28,Lower Manhattan,Coffee,102
+2023-01-29,Lower Manhattan,Coffee,98
+2023-01-30,Lower Manhattan,Coffee,72
+2023-01-31,Lower Manhattan,Coffee,84
+2023-02-01,Lower Manhattan,Coffee,122
+2023-02-02,Lower Manhattan,Coffee,92
+2023-02-03,Lower Manhattan,Coffee,117
+2023-02-04,Lower Manhattan,Coffee,120
+2023-02-05,Lower Manhattan,Coffee,94
+2023-02-06,Lower Manhattan,Coffee,103
+2023-02-07,Lower Manhattan,Coffee,88
+2023-02-08,Lower Manhattan,Coffee,100
+2023-02-09,Lower Manhattan,Coffee,104
+2023-02-10,Lower Manhattan,Coffee,126
+2023-02-11,Lower Manhattan,Coffee,92
+2023-02-12,Lower Manhattan,Coffee,131
+2023-02-13,Lower Manhattan,Coffee,131
+2023-02-14,Lower Manhattan,Coffee,110
+2023-02-15,Lower Manhattan,Coffee,89
+2023-02-16,Lower Manhattan,Coffee,96
+2023-02-17,Lower Manhattan,Coffee,88
+2023-02-18,Lower Manhattan,Coffee,82
+2023-02-19,Lower Manhattan,Coffee,117
+2023-02-20,Lower Manhattan,Coffee,141
+2023-02-21,Lower Manhattan,Coffee,97
+2023-02-22,Lower Manhattan,Coffee,131
+2023-02-23,Lower Manhattan,Coffee,121
+2023-02-24,Lower Manhattan,Coffee,131
+2023-02-25,Lower Manhattan,Coffee,151
+2023-02-26,Lower Manhattan,Coffee,120
+2023-02-27,Lower Manhattan,Coffee,166
+2023-02-28,Lower Manhattan,Coffee,114
+2023-03-01,Lower Manhattan,Coffee,160
+2023-03-02,Lower Manhattan,Coffee,121
+2023-03-03,Lower Manhattan,Coffee,136
+2023-03-04,Lower Manhattan,Coffee,125
+2023-03-05,Lower Manhattan,Coffee,122
+2023-03-06,Lower Manhattan,Coffee,124
+2023-03-07,Lower Manhattan,Coffee,88
+2023-03-08,Lower Manhattan,Coffee,121
+2023-03-09,Lower Manhattan,Coffee,144
+2023-03-10,Lower Manhattan,Coffee,125
+2023-03-11,Lower Manhattan,Coffee,124
+2023-03-12,Lower Manhattan,Coffee,143
+2023-03-13,Lower Manhattan,Coffee,138
+2023-03-14,Lower Manhattan,Coffee,114
+2023-03-15,Lower Manhattan,Coffee,110
+2023-03-16,Lower Manhattan,Coffee,116
+2023-03-17,Lower Manhattan,Coffee,122
+2023-03-18,Lower Manhattan,Coffee,119
+2023-03-19,Lower Manhattan,Coffee,109
+2023-03-20,Lower Manhattan,Coffee,146
+2023-03-21,Lower Manhattan,Coffee,126
+2023-03-22,Lower Manhattan,Coffee,148
+2023-03-23,Lower Manhattan,Coffee,154
+2023-03-24,Lower Manhattan,Coffee,169
+2023-03-25,Lower Manhattan,Coffee,175
+2023-03-26,Lower Manhattan,Coffee,124
+2023-03-27,Lower Manhattan,Coffee,177
+2023-03-28,Lower Manhattan,Coffee,162
+2023-03-29,Lower Manhattan,Coffee,124
+2023-03-30,Lower Manhattan,Coffee,138
+2023-03-31,Lower Manhattan,Coffee,113
+2023-04-01,Lower Manhattan,Coffee,176
+2023-04-02,Lower Manhattan,Coffee,145
+2023-04-03,Lower Manhattan,Coffee,160
+2023-04-04,Lower Manhattan,Coffee,162
+2023-04-05,Lower Manhattan,Coffee,157
+2023-04-06,Lower Manhattan,Coffee,152
+2023-04-07,Lower Manhattan,Coffee,93
+2023-04-08,Lower Manhattan,Coffee,162
+2023-04-09,Lower Manhattan,Coffee,169
+2023-04-10,Lower Manhattan,Coffee,148
+2023-04-11,Lower Manhattan,Coffee,145
+2023-04-12,Lower Manhattan,Coffee,168
+2023-04-13,Lower Manhattan,Coffee,146
+2023-04-14,Lower Manhattan,Coffee,127
+2023-04-15,Lower Manhattan,Coffee,167
+2023-04-16,Lower Manhattan,Coffee,165
+2023-04-17,Lower Manhattan,Coffee,147
+2023-04-18,Lower Manhattan,Coffee,130
+2023-04-19,Lower Manhattan,Coffee,149
+2023-04-20,Lower Manhattan,Coffee,169
+2023-04-21,Lower Manhattan,Coffee,178
+2023-04-22,Lower Manhattan,Coffee,221
+2023-04-23,Lower Manhattan,Coffee,236
+2023-04-24,Lower Manhattan,Coffee,205
+2023-04-25,Lower Manhattan,Coffee,208
+2023-04-26,Lower Manhattan,Coffee,213
+2023-04-27,Lower Manhattan,Coffee,238
+2023-04-28,Lower Manhattan,Coffee,180
+2023-04-29,Lower Manhattan,Coffee,141
+2023-04-30,Lower Manhattan,Coffee,165
+2023-05-01,Lower Manhattan,Coffee,219
+2023-05-02,Lower Manhattan,Coffee,177
+2023-05-03,Lower Manhattan,Coffee,204
+2023-05-04,Lower Manhattan,Coffee,189
+2023-05-05,Lower Manhattan,Coffee,211
+2023-05-06,Lower Manhattan,Coffee,204
+2023-05-07,Lower Manhattan,Coffee,142
+2023-05-08,Lower Manhattan,Coffee,225
+2023-05-09,Lower Manhattan,Coffee,215
+2023-05-10,Lower Manhattan,Coffee,185
+2023-05-11,Lower Manhattan,Coffee,180
+2023-05-12,Lower Manhattan,Coffee,210
+2023-05-13,Lower Manhattan,Coffee,226
+2023-05-14,Lower Manhattan,Coffee,184
+2023-05-15,Lower Manhattan,Coffee,211
+2023-05-16,Lower Manhattan,Coffee,198
+2023-05-17,Lower Manhattan,Coffee,200
+2023-05-18,Lower Manhattan,Coffee,185
+2023-05-19,Lower Manhattan,Coffee,213
+2023-05-20,Lower Manhattan,Coffee,233
+2023-05-21,Lower Manhattan,Coffee,232
+2023-05-22,Lower Manhattan,Coffee,294
+2023-05-23,Lower Manhattan,Coffee,250
+2023-05-24,Lower Manhattan,Coffee,229
+2023-05-25,Lower Manhattan,Coffee,248
+2023-05-26,Lower Manhattan,Coffee,242
+2023-05-27,Lower Manhattan,Coffee,279
+2023-05-28,Lower Manhattan,Coffee,234
+2023-05-29,Lower Manhattan,Coffee,162
+2023-05-30,Lower Manhattan,Coffee,200
+2023-05-31,Lower Manhattan,Coffee,193
+2023-06-01,Lower Manhattan,Coffee,246
+2023-06-02,Lower Manhattan,Coffee,203
+2023-06-03,Lower Manhattan,Coffee,228
+2023-06-04,Lower Manhattan,Coffee,212
+2023-06-05,Lower Manhattan,Coffee,212
+2023-06-06,Lower Manhattan,Coffee,239
+2023-06-07,Lower Manhattan,Coffee,148
+2023-06-08,Lower Manhattan,Coffee,226
+2023-06-09,Lower Manhattan,Coffee,258
+2023-06-10,Lower Manhattan,Coffee,203
+2023-06-11,Lower Manhattan,Coffee,194
+2023-06-12,Lower Manhattan,Coffee,231
+2023-06-13,Lower Manhattan,Coffee,271
+2023-06-14,Lower Manhattan,Coffee,200
+2023-06-15,Lower Manhattan,Coffee,227
+2023-06-16,Lower Manhattan,Coffee,214
+2023-06-17,Lower Manhattan,Coffee,214
+2023-06-18,Lower Manhattan,Coffee,211
+2023-06-19,Lower Manhattan,Coffee,228
+2023-06-20,Lower Manhattan,Coffee,252
+2023-06-21,Lower Manhattan,Coffee,252
+2023-06-22,Lower Manhattan,Coffee,292
+2023-06-23,Lower Manhattan,Coffee,319
+2023-06-24,Lower Manhattan,Coffee,245
+2023-06-25,Lower Manhattan,Coffee,310
+2023-06-26,Lower Manhattan,Coffee,278
+2023-06-27,Lower Manhattan,Coffee,335
+2023-06-28,Lower Manhattan,Coffee,242
+2023-06-29,Lower Manhattan,Coffee,186
+2023-06-30,Lower Manhattan,Coffee,198
+2023-01-01,Lower Manhattan,Coffee beans,0
+2023-01-02,Lower Manhattan,Coffee beans,0
+2023-01-03,Lower Manhattan,Coffee beans,0
+2023-01-04,Lower Manhattan,Coffee beans,0
+2023-01-05,Lower Manhattan,Coffee beans,0
+2023-01-06,Lower Manhattan,Coffee beans,0
+2023-01-07,Lower Manhattan,Coffee beans,9
+2023-01-08,Lower Manhattan,Coffee beans,7
+2023-01-09,Lower Manhattan,Coffee beans,4
+2023-01-10,Lower Manhattan,Coffee beans,4
+2023-01-11,Lower Manhattan,Coffee beans,3
+2023-01-12,Lower Manhattan,Coffee beans,3
+2023-01-13,Lower Manhattan,Coffee beans,3
+2023-01-14,Lower Manhattan,Coffee beans,0
+2023-01-15,Lower Manhattan,Coffee beans,1
+2023-01-16,Lower Manhattan,Coffee beans,4
+2023-01-17,Lower Manhattan,Coffee beans,2
+2023-01-18,Lower Manhattan,Coffee beans,1
+2023-01-19,Lower Manhattan,Coffee beans,2
+2023-01-20,Lower Manhattan,Coffee beans,2
+2023-01-21,Lower Manhattan,Coffee beans,6
+2023-01-22,Lower Manhattan,Coffee beans,0
+2023-01-23,Lower Manhattan,Coffee beans,1
+2023-01-24,Lower Manhattan,Coffee beans,1
+2023-01-25,Lower Manhattan,Coffee beans,5
+2023-01-26,Lower Manhattan,Coffee beans,3
+2023-01-27,Lower Manhattan,Coffee beans,3
+2023-01-28,Lower Manhattan,Coffee beans,0
+2023-01-29,Lower Manhattan,Coffee beans,0
+2023-01-30,Lower Manhattan,Coffee beans,1
+2023-01-31,Lower Manhattan,Coffee beans,5
+2023-02-01,Lower Manhattan,Coffee beans,0
+2023-02-02,Lower Manhattan,Coffee beans,0
+2023-02-03,Lower Manhattan,Coffee beans,0
+2023-02-04,Lower Manhattan,Coffee beans,0
+2023-02-05,Lower Manhattan,Coffee beans,0
+2023-02-06,Lower Manhattan,Coffee beans,0
+2023-02-07,Lower Manhattan,Coffee beans,3
+2023-02-08,Lower Manhattan,Coffee beans,3
+2023-02-09,Lower Manhattan,Coffee beans,1
+2023-02-10,Lower Manhattan,Coffee beans,3
+2023-02-11,Lower Manhattan,Coffee beans,2
+2023-02-12,Lower Manhattan,Coffee beans,5
+2023-02-13,Lower Manhattan,Coffee beans,1
+2023-02-14,Lower Manhattan,Coffee beans,1
+2023-02-15,Lower Manhattan,Coffee beans,1
+2023-02-16,Lower Manhattan,Coffee beans,3
+2023-02-17,Lower Manhattan,Coffee beans,0
+2023-02-18,Lower Manhattan,Coffee beans,5
+2023-02-19,Lower Manhattan,Coffee beans,2
+2023-02-20,Lower Manhattan,Coffee beans,2
+2023-02-21,Lower Manhattan,Coffee beans,4
+2023-02-22,Lower Manhattan,Coffee beans,4
+2023-02-23,Lower Manhattan,Coffee beans,1
+2023-02-24,Lower Manhattan,Coffee beans,3
+2023-02-25,Lower Manhattan,Coffee beans,5
+2023-02-26,Lower Manhattan,Coffee beans,5
+2023-02-27,Lower Manhattan,Coffee beans,6
+2023-02-28,Lower Manhattan,Coffee beans,0
+2023-03-01,Lower Manhattan,Coffee beans,0
+2023-03-02,Lower Manhattan,Coffee beans,0
+2023-03-03,Lower Manhattan,Coffee beans,0
+2023-03-04,Lower Manhattan,Coffee beans,0
+2023-03-05,Lower Manhattan,Coffee beans,0
+2023-03-06,Lower Manhattan,Coffee beans,0
+2023-03-07,Lower Manhattan,Coffee beans,5
+2023-03-08,Lower Manhattan,Coffee beans,7
+2023-03-09,Lower Manhattan,Coffee beans,4
+2023-03-10,Lower Manhattan,Coffee beans,3
+2023-03-11,Lower Manhattan,Coffee beans,3
+2023-03-12,Lower Manhattan,Coffee beans,3
+2023-03-13,Lower Manhattan,Coffee beans,5
+2023-03-14,Lower Manhattan,Coffee beans,2
+2023-03-15,Lower Manhattan,Coffee beans,0
+2023-03-16,Lower Manhattan,Coffee beans,6
+2023-03-17,Lower Manhattan,Coffee beans,1
+2023-03-18,Lower Manhattan,Coffee beans,3
+2023-03-19,Lower Manhattan,Coffee beans,2
+2023-03-20,Lower Manhattan,Coffee beans,0
+2023-03-21,Lower Manhattan,Coffee beans,5
+2023-03-22,Lower Manhattan,Coffee beans,3
+2023-03-23,Lower Manhattan,Coffee beans,1
+2023-03-24,Lower Manhattan,Coffee beans,4
+2023-03-25,Lower Manhattan,Coffee beans,3
+2023-03-26,Lower Manhattan,Coffee beans,2
+2023-03-27,Lower Manhattan,Coffee beans,7
+2023-03-28,Lower Manhattan,Coffee beans,0
+2023-03-29,Lower Manhattan,Coffee beans,0
+2023-03-30,Lower Manhattan,Coffee beans,0
+2023-03-31,Lower Manhattan,Coffee beans,6
+2023-04-01,Lower Manhattan,Coffee beans,0
+2023-04-02,Lower Manhattan,Coffee beans,0
+2023-04-03,Lower Manhattan,Coffee beans,0
+2023-04-04,Lower Manhattan,Coffee beans,0
+2023-04-05,Lower Manhattan,Coffee beans,0
+2023-04-06,Lower Manhattan,Coffee beans,0
+2023-04-07,Lower Manhattan,Coffee beans,10
+2023-04-08,Lower Manhattan,Coffee beans,12
+2023-04-09,Lower Manhattan,Coffee beans,5
+2023-04-10,Lower Manhattan,Coffee beans,5
+2023-04-11,Lower Manhattan,Coffee beans,2
+2023-04-12,Lower Manhattan,Coffee beans,5
+2023-04-13,Lower Manhattan,Coffee beans,3
+2023-04-14,Lower Manhattan,Coffee beans,2
+2023-04-15,Lower Manhattan,Coffee beans,1
+2023-04-16,Lower Manhattan,Coffee beans,6
+2023-04-17,Lower Manhattan,Coffee beans,2
+2023-04-18,Lower Manhattan,Coffee beans,6
+2023-04-19,Lower Manhattan,Coffee beans,2
+2023-04-20,Lower Manhattan,Coffee beans,4
+2023-04-21,Lower Manhattan,Coffee beans,4
+2023-04-22,Lower Manhattan,Coffee beans,7
+2023-04-23,Lower Manhattan,Coffee beans,2
+2023-04-24,Lower Manhattan,Coffee beans,1
+2023-04-25,Lower Manhattan,Coffee beans,5
+2023-04-26,Lower Manhattan,Coffee beans,7
+2023-04-27,Lower Manhattan,Coffee beans,1
+2023-04-28,Lower Manhattan,Coffee beans,0
+2023-04-29,Lower Manhattan,Coffee beans,0
+2023-04-30,Lower Manhattan,Coffee beans,2
+2023-05-01,Lower Manhattan,Coffee beans,0
+2023-05-02,Lower Manhattan,Coffee beans,0
+2023-05-03,Lower Manhattan,Coffee beans,0
+2023-05-04,Lower Manhattan,Coffee beans,0
+2023-05-05,Lower Manhattan,Coffee beans,0
+2023-05-06,Lower Manhattan,Coffee beans,0
+2023-05-07,Lower Manhattan,Coffee beans,6
+2023-05-08,Lower Manhattan,Coffee beans,10
+2023-05-09,Lower Manhattan,Coffee beans,4
+2023-05-10,Lower Manhattan,Coffee beans,3
+2023-05-11,Lower Manhattan,Coffee beans,4
+2023-05-12,Lower Manhattan,Coffee beans,4
+2023-05-13,Lower Manhattan,Coffee beans,5
+2023-05-14,Lower Manhattan,Coffee beans,3
+2023-05-15,Lower Manhattan,Coffee beans,2
+2023-05-16,Lower Manhattan,Coffee beans,7
+2023-05-17,Lower Manhattan,Coffee beans,5
+2023-05-18,Lower Manhattan,Coffee beans,8
+2023-05-19,Lower Manhattan,Coffee beans,2
+2023-05-20,Lower Manhattan,Coffee beans,3
+2023-05-21,Lower Manhattan,Coffee beans,4
+2023-05-22,Lower Manhattan,Coffee beans,9
+2023-05-23,Lower Manhattan,Coffee beans,2
+2023-05-24,Lower Manhattan,Coffee beans,4
+2023-05-25,Lower Manhattan,Coffee beans,6
+2023-05-26,Lower Manhattan,Coffee beans,5
+2023-05-27,Lower Manhattan,Coffee beans,7
+2023-05-28,Lower Manhattan,Coffee beans,0
+2023-05-29,Lower Manhattan,Coffee beans,0
+2023-05-30,Lower Manhattan,Coffee beans,7
+2023-05-31,Lower Manhattan,Coffee beans,4
+2023-06-01,Lower Manhattan,Coffee beans,0
+2023-06-02,Lower Manhattan,Coffee beans,0
+2023-06-03,Lower Manhattan,Coffee beans,0
+2023-06-04,Lower Manhattan,Coffee beans,0
+2023-06-05,Lower Manhattan,Coffee beans,0
+2023-06-06,Lower Manhattan,Coffee beans,0
+2023-06-07,Lower Manhattan,Coffee beans,7
+2023-06-08,Lower Manhattan,Coffee beans,12
+2023-06-09,Lower Manhattan,Coffee beans,5
+2023-06-10,Lower Manhattan,Coffee beans,7
+2023-06-11,Lower Manhattan,Coffee beans,4
+2023-06-12,Lower Manhattan,Coffee beans,6
+2023-06-13,Lower Manhattan,Coffee beans,5
+2023-06-14,Lower Manhattan,Coffee beans,2
+2023-06-15,Lower Manhattan,Coffee beans,2
+2023-06-16,Lower Manhattan,Coffee beans,5
+2023-06-17,Lower Manhattan,Coffee beans,6
+2023-06-18,Lower Manhattan,Coffee beans,9
+2023-06-19,Lower Manhattan,Coffee beans,3
+2023-06-20,Lower Manhattan,Coffee beans,4
+2023-06-21,Lower Manhattan,Coffee beans,6
+2023-06-22,Lower Manhattan,Coffee beans,7
+2023-06-23,Lower Manhattan,Coffee beans,3
+2023-06-24,Lower Manhattan,Coffee beans,3
+2023-06-25,Lower Manhattan,Coffee beans,8
+2023-06-26,Lower Manhattan,Coffee beans,5
+2023-06-27,Lower Manhattan,Coffee beans,6
+2023-06-28,Lower Manhattan,Coffee beans,0
+2023-06-29,Lower Manhattan,Coffee beans,0
+2023-06-30,Lower Manhattan,Coffee beans,8
+2023-01-01,Lower Manhattan,Drinking Chocolate,20
+2023-01-02,Lower Manhattan,Drinking Chocolate,16
+2023-01-03,Lower Manhattan,Drinking Chocolate,20
+2023-01-04,Lower Manhattan,Drinking Chocolate,12
+2023-01-05,Lower Manhattan,Drinking Chocolate,14
+2023-01-06,Lower Manhattan,Drinking Chocolate,30
+2023-01-07,Lower Manhattan,Drinking Chocolate,6
+2023-01-08,Lower Manhattan,Drinking Chocolate,15
+2023-01-09,Lower Manhattan,Drinking Chocolate,21
+2023-01-10,Lower Manhattan,Drinking Chocolate,25
+2023-01-11,Lower Manhattan,Drinking Chocolate,26
+2023-01-12,Lower Manhattan,Drinking Chocolate,27
+2023-01-13,Lower Manhattan,Drinking Chocolate,15
+2023-01-14,Lower Manhattan,Drinking Chocolate,14
+2023-01-15,Lower Manhattan,Drinking Chocolate,19
+2023-01-16,Lower Manhattan,Drinking Chocolate,14
+2023-01-17,Lower Manhattan,Drinking Chocolate,24
+2023-01-18,Lower Manhattan,Drinking Chocolate,23
+2023-01-19,Lower Manhattan,Drinking Chocolate,27
+2023-01-20,Lower Manhattan,Drinking Chocolate,12
+2023-01-21,Lower Manhattan,Drinking Chocolate,27
+2023-01-22,Lower Manhattan,Drinking Chocolate,19
+2023-01-23,Lower Manhattan,Drinking Chocolate,13
+2023-01-24,Lower Manhattan,Drinking Chocolate,30
+2023-01-25,Lower Manhattan,Drinking Chocolate,23
+2023-01-26,Lower Manhattan,Drinking Chocolate,25
+2023-01-27,Lower Manhattan,Drinking Chocolate,27
+2023-01-28,Lower Manhattan,Drinking Chocolate,10
+2023-01-29,Lower Manhattan,Drinking Chocolate,21
+2023-01-30,Lower Manhattan,Drinking Chocolate,15
+2023-01-31,Lower Manhattan,Drinking Chocolate,18
+2023-02-01,Lower Manhattan,Drinking Chocolate,20
+2023-02-02,Lower Manhattan,Drinking Chocolate,18
+2023-02-03,Lower Manhattan,Drinking Chocolate,12
+2023-02-04,Lower Manhattan,Drinking Chocolate,19
+2023-02-05,Lower Manhattan,Drinking Chocolate,14
+2023-02-06,Lower Manhattan,Drinking Chocolate,31
+2023-02-07,Lower Manhattan,Drinking Chocolate,10
+2023-02-08,Lower Manhattan,Drinking Chocolate,20
+2023-02-09,Lower Manhattan,Drinking Chocolate,27
+2023-02-10,Lower Manhattan,Drinking Chocolate,23
+2023-02-11,Lower Manhattan,Drinking Chocolate,19
+2023-02-12,Lower Manhattan,Drinking Chocolate,23
+2023-02-13,Lower Manhattan,Drinking Chocolate,20
+2023-02-14,Lower Manhattan,Drinking Chocolate,10
+2023-02-15,Lower Manhattan,Drinking Chocolate,29
+2023-02-16,Lower Manhattan,Drinking Chocolate,25
+2023-02-17,Lower Manhattan,Drinking Chocolate,22
+2023-02-18,Lower Manhattan,Drinking Chocolate,16
+2023-02-19,Lower Manhattan,Drinking Chocolate,19
+2023-02-20,Lower Manhattan,Drinking Chocolate,18
+2023-02-21,Lower Manhattan,Drinking Chocolate,22
+2023-02-22,Lower Manhattan,Drinking Chocolate,13
+2023-02-23,Lower Manhattan,Drinking Chocolate,30
+2023-02-24,Lower Manhattan,Drinking Chocolate,25
+2023-02-25,Lower Manhattan,Drinking Chocolate,27
+2023-02-26,Lower Manhattan,Drinking Chocolate,30
+2023-02-27,Lower Manhattan,Drinking Chocolate,32
+2023-02-28,Lower Manhattan,Drinking Chocolate,18
+2023-03-01,Lower Manhattan,Drinking Chocolate,21
+2023-03-02,Lower Manhattan,Drinking Chocolate,33
+2023-03-03,Lower Manhattan,Drinking Chocolate,22
+2023-03-04,Lower Manhattan,Drinking Chocolate,32
+2023-03-05,Lower Manhattan,Drinking Chocolate,30
+2023-03-06,Lower Manhattan,Drinking Chocolate,40
+2023-03-07,Lower Manhattan,Drinking Chocolate,9
+2023-03-08,Lower Manhattan,Drinking Chocolate,28
+2023-03-09,Lower Manhattan,Drinking Chocolate,24
+2023-03-10,Lower Manhattan,Drinking Chocolate,30
+2023-03-11,Lower Manhattan,Drinking Chocolate,28
+2023-03-12,Lower Manhattan,Drinking Chocolate,28
+2023-03-13,Lower Manhattan,Drinking Chocolate,45
+2023-03-14,Lower Manhattan,Drinking Chocolate,17
+2023-03-15,Lower Manhattan,Drinking Chocolate,31
+2023-03-16,Lower Manhattan,Drinking Chocolate,21
+2023-03-17,Lower Manhattan,Drinking Chocolate,21
+2023-03-18,Lower Manhattan,Drinking Chocolate,22
+2023-03-19,Lower Manhattan,Drinking Chocolate,17
+2023-03-20,Lower Manhattan,Drinking Chocolate,21
+2023-03-21,Lower Manhattan,Drinking Chocolate,25
+2023-03-22,Lower Manhattan,Drinking Chocolate,28
+2023-03-23,Lower Manhattan,Drinking Chocolate,27
+2023-03-24,Lower Manhattan,Drinking Chocolate,44
+2023-03-25,Lower Manhattan,Drinking Chocolate,41
+2023-03-26,Lower Manhattan,Drinking Chocolate,24
+2023-03-27,Lower Manhattan,Drinking Chocolate,42
+2023-03-28,Lower Manhattan,Drinking Chocolate,21
+2023-03-29,Lower Manhattan,Drinking Chocolate,24
+2023-03-30,Lower Manhattan,Drinking Chocolate,20
+2023-03-31,Lower Manhattan,Drinking Chocolate,31
+2023-04-01,Lower Manhattan,Drinking Chocolate,27
+2023-04-02,Lower Manhattan,Drinking Chocolate,25
+2023-04-03,Lower Manhattan,Drinking Chocolate,27
+2023-04-04,Lower Manhattan,Drinking Chocolate,31
+2023-04-05,Lower Manhattan,Drinking Chocolate,21
+2023-04-06,Lower Manhattan,Drinking Chocolate,36
+2023-04-07,Lower Manhattan,Drinking Chocolate,9
+2023-04-08,Lower Manhattan,Drinking Chocolate,34
+2023-04-09,Lower Manhattan,Drinking Chocolate,31
+2023-04-10,Lower Manhattan,Drinking Chocolate,32
+2023-04-11,Lower Manhattan,Drinking Chocolate,24
+2023-04-12,Lower Manhattan,Drinking Chocolate,34
+2023-04-13,Lower Manhattan,Drinking Chocolate,28
+2023-04-14,Lower Manhattan,Drinking Chocolate,21
+2023-04-15,Lower Manhattan,Drinking Chocolate,42
+2023-04-16,Lower Manhattan,Drinking Chocolate,30
+2023-04-17,Lower Manhattan,Drinking Chocolate,26
+2023-04-18,Lower Manhattan,Drinking Chocolate,13
+2023-04-19,Lower Manhattan,Drinking Chocolate,23
+2023-04-20,Lower Manhattan,Drinking Chocolate,26
+2023-04-21,Lower Manhattan,Drinking Chocolate,31
+2023-04-22,Lower Manhattan,Drinking Chocolate,36
+2023-04-23,Lower Manhattan,Drinking Chocolate,40
+2023-04-24,Lower Manhattan,Drinking Chocolate,41
+2023-04-25,Lower Manhattan,Drinking Chocolate,42
+2023-04-26,Lower Manhattan,Drinking Chocolate,49
+2023-04-27,Lower Manhattan,Drinking Chocolate,29
+2023-04-28,Lower Manhattan,Drinking Chocolate,21
+2023-04-29,Lower Manhattan,Drinking Chocolate,20
+2023-04-30,Lower Manhattan,Drinking Chocolate,24
+2023-05-01,Lower Manhattan,Drinking Chocolate,43
+2023-05-02,Lower Manhattan,Drinking Chocolate,41
+2023-05-03,Lower Manhattan,Drinking Chocolate,32
+2023-05-04,Lower Manhattan,Drinking Chocolate,40
+2023-05-05,Lower Manhattan,Drinking Chocolate,34
+2023-05-06,Lower Manhattan,Drinking Chocolate,59
+2023-05-07,Lower Manhattan,Drinking Chocolate,14
+2023-05-08,Lower Manhattan,Drinking Chocolate,36
+2023-05-09,Lower Manhattan,Drinking Chocolate,42
+2023-05-10,Lower Manhattan,Drinking Chocolate,46
+2023-05-11,Lower Manhattan,Drinking Chocolate,48
+2023-05-12,Lower Manhattan,Drinking Chocolate,28
+2023-05-13,Lower Manhattan,Drinking Chocolate,40
+2023-05-14,Lower Manhattan,Drinking Chocolate,33
+2023-05-15,Lower Manhattan,Drinking Chocolate,50
+2023-05-16,Lower Manhattan,Drinking Chocolate,40
+2023-05-17,Lower Manhattan,Drinking Chocolate,37
+2023-05-18,Lower Manhattan,Drinking Chocolate,38
+2023-05-19,Lower Manhattan,Drinking Chocolate,33
+2023-05-20,Lower Manhattan,Drinking Chocolate,30
+2023-05-21,Lower Manhattan,Drinking Chocolate,38
+2023-05-22,Lower Manhattan,Drinking Chocolate,42
+2023-05-23,Lower Manhattan,Drinking Chocolate,51
+2023-05-24,Lower Manhattan,Drinking Chocolate,57
+2023-05-25,Lower Manhattan,Drinking Chocolate,42
+2023-05-26,Lower Manhattan,Drinking Chocolate,60
+2023-05-27,Lower Manhattan,Drinking Chocolate,52
+2023-05-28,Lower Manhattan,Drinking Chocolate,39
+2023-05-29,Lower Manhattan,Drinking Chocolate,27
+2023-05-30,Lower Manhattan,Drinking Chocolate,43
+2023-05-31,Lower Manhattan,Drinking Chocolate,32
+2023-06-01,Lower Manhattan,Drinking Chocolate,49
+2023-06-02,Lower Manhattan,Drinking Chocolate,48
+2023-06-03,Lower Manhattan,Drinking Chocolate,37
+2023-06-04,Lower Manhattan,Drinking Chocolate,41
+2023-06-05,Lower Manhattan,Drinking Chocolate,33
+2023-06-06,Lower Manhattan,Drinking Chocolate,46
+2023-06-07,Lower Manhattan,Drinking Chocolate,14
+2023-06-08,Lower Manhattan,Drinking Chocolate,38
+2023-06-09,Lower Manhattan,Drinking Chocolate,55
+2023-06-10,Lower Manhattan,Drinking Chocolate,39
+2023-06-11,Lower Manhattan,Drinking Chocolate,43
+2023-06-12,Lower Manhattan,Drinking Chocolate,46
+2023-06-13,Lower Manhattan,Drinking Chocolate,52
+2023-06-14,Lower Manhattan,Drinking Chocolate,36
+2023-06-15,Lower Manhattan,Drinking Chocolate,52
+2023-06-16,Lower Manhattan,Drinking Chocolate,43
+2023-06-17,Lower Manhattan,Drinking Chocolate,31
+2023-06-18,Lower Manhattan,Drinking Chocolate,35
+2023-06-19,Lower Manhattan,Drinking Chocolate,44
+2023-06-20,Lower Manhattan,Drinking Chocolate,35
+2023-06-21,Lower Manhattan,Drinking Chocolate,39
+2023-06-22,Lower Manhattan,Drinking Chocolate,47
+2023-06-23,Lower Manhattan,Drinking Chocolate,44
+2023-06-24,Lower Manhattan,Drinking Chocolate,55
+2023-06-25,Lower Manhattan,Drinking Chocolate,48
+2023-06-26,Lower Manhattan,Drinking Chocolate,58
+2023-06-27,Lower Manhattan,Drinking Chocolate,49
+2023-06-28,Lower Manhattan,Drinking Chocolate,36
+2023-06-29,Lower Manhattan,Drinking Chocolate,30
+2023-06-30,Lower Manhattan,Drinking Chocolate,44
+2023-01-01,Lower Manhattan,Flavours,0
+2023-01-02,Lower Manhattan,Flavours,0
+2023-01-03,Lower Manhattan,Flavours,0
+2023-01-04,Lower Manhattan,Flavours,0
+2023-01-05,Lower Manhattan,Flavours,0
+2023-01-06,Lower Manhattan,Flavours,0
+2023-01-07,Lower Manhattan,Flavours,21
+2023-01-08,Lower Manhattan,Flavours,36
+2023-01-09,Lower Manhattan,Flavours,3
+2023-01-10,Lower Manhattan,Flavours,24
+2023-01-11,Lower Manhattan,Flavours,30
+2023-01-12,Lower Manhattan,Flavours,38
+2023-01-13,Lower Manhattan,Flavours,22
+2023-01-14,Lower Manhattan,Flavours,29
+2023-01-15,Lower Manhattan,Flavours,28
+2023-01-16,Lower Manhattan,Flavours,28
+2023-01-17,Lower Manhattan,Flavours,30
+2023-01-18,Lower Manhattan,Flavours,33
+2023-01-19,Lower Manhattan,Flavours,36
+2023-01-20,Lower Manhattan,Flavours,26
+2023-01-21,Lower Manhattan,Flavours,26
+2023-01-22,Lower Manhattan,Flavours,30
+2023-01-23,Lower Manhattan,Flavours,20
+2023-01-24,Lower Manhattan,Flavours,27
+2023-01-25,Lower Manhattan,Flavours,17
+2023-01-26,Lower Manhattan,Flavours,22
+2023-01-27,Lower Manhattan,Flavours,18
+2023-01-28,Lower Manhattan,Flavours,0
+2023-01-29,Lower Manhattan,Flavours,0
+2023-01-30,Lower Manhattan,Flavours,18
+2023-01-31,Lower Manhattan,Flavours,7
+2023-02-01,Lower Manhattan,Flavours,0
+2023-02-02,Lower Manhattan,Flavours,0
+2023-02-03,Lower Manhattan,Flavours,0
+2023-02-04,Lower Manhattan,Flavours,0
+2023-02-05,Lower Manhattan,Flavours,0
+2023-02-06,Lower Manhattan,Flavours,0
+2023-02-07,Lower Manhattan,Flavours,17
+2023-02-08,Lower Manhattan,Flavours,33
+2023-02-09,Lower Manhattan,Flavours,0
+2023-02-10,Lower Manhattan,Flavours,27
+2023-02-11,Lower Manhattan,Flavours,26
+2023-02-12,Lower Manhattan,Flavours,35
+2023-02-13,Lower Manhattan,Flavours,27
+2023-02-14,Lower Manhattan,Flavours,30
+2023-02-15,Lower Manhattan,Flavours,24
+2023-02-16,Lower Manhattan,Flavours,15
+2023-02-17,Lower Manhattan,Flavours,20
+2023-02-18,Lower Manhattan,Flavours,34
+2023-02-19,Lower Manhattan,Flavours,33
+2023-02-20,Lower Manhattan,Flavours,24
+2023-02-21,Lower Manhattan,Flavours,14
+2023-02-22,Lower Manhattan,Flavours,22
+2023-02-23,Lower Manhattan,Flavours,26
+2023-02-24,Lower Manhattan,Flavours,26
+2023-02-25,Lower Manhattan,Flavours,19
+2023-02-26,Lower Manhattan,Flavours,26
+2023-02-27,Lower Manhattan,Flavours,29
+2023-02-28,Lower Manhattan,Flavours,0
+2023-03-01,Lower Manhattan,Flavours,0
+2023-03-02,Lower Manhattan,Flavours,0
+2023-03-03,Lower Manhattan,Flavours,0
+2023-03-04,Lower Manhattan,Flavours,0
+2023-03-05,Lower Manhattan,Flavours,0
+2023-03-06,Lower Manhattan,Flavours,0
+2023-03-07,Lower Manhattan,Flavours,22
+2023-03-08,Lower Manhattan,Flavours,45
+2023-03-09,Lower Manhattan,Flavours,5
+2023-03-10,Lower Manhattan,Flavours,34
+2023-03-11,Lower Manhattan,Flavours,49
+2023-03-12,Lower Manhattan,Flavours,45
+2023-03-13,Lower Manhattan,Flavours,40
+2023-03-14,Lower Manhattan,Flavours,31
+2023-03-15,Lower Manhattan,Flavours,19
+2023-03-16,Lower Manhattan,Flavours,18
+2023-03-17,Lower Manhattan,Flavours,20
+2023-03-18,Lower Manhattan,Flavours,38
+2023-03-19,Lower Manhattan,Flavours,28
+2023-03-20,Lower Manhattan,Flavours,27
+2023-03-21,Lower Manhattan,Flavours,26
+2023-03-22,Lower Manhattan,Flavours,24
+2023-03-23,Lower Manhattan,Flavours,40
+2023-03-24,Lower Manhattan,Flavours,32
+2023-03-25,Lower Manhattan,Flavours,26
+2023-03-26,Lower Manhattan,Flavours,21
+2023-03-27,Lower Manhattan,Flavours,14
+2023-03-28,Lower Manhattan,Flavours,0
+2023-03-29,Lower Manhattan,Flavours,0
+2023-03-30,Lower Manhattan,Flavours,20
+2023-03-31,Lower Manhattan,Flavours,17
+2023-04-01,Lower Manhattan,Flavours,0
+2023-04-02,Lower Manhattan,Flavours,0
+2023-04-03,Lower Manhattan,Flavours,0
+2023-04-04,Lower Manhattan,Flavours,0
+2023-04-05,Lower Manhattan,Flavours,0
+2023-04-06,Lower Manhattan,Flavours,0
+2023-04-07,Lower Manhattan,Flavours,24
+2023-04-08,Lower Manhattan,Flavours,45
+2023-04-09,Lower Manhattan,Flavours,6
+2023-04-10,Lower Manhattan,Flavours,31
+2023-04-11,Lower Manhattan,Flavours,46
+2023-04-12,Lower Manhattan,Flavours,59
+2023-04-13,Lower Manhattan,Flavours,32
+2023-04-14,Lower Manhattan,Flavours,34
+2023-04-15,Lower Manhattan,Flavours,45
+2023-04-16,Lower Manhattan,Flavours,33
+2023-04-17,Lower Manhattan,Flavours,45
+2023-04-18,Lower Manhattan,Flavours,37
+2023-04-19,Lower Manhattan,Flavours,40
+2023-04-20,Lower Manhattan,Flavours,37
+2023-04-21,Lower Manhattan,Flavours,26
+2023-04-22,Lower Manhattan,Flavours,37
+2023-04-23,Lower Manhattan,Flavours,39
+2023-04-24,Lower Manhattan,Flavours,46
+2023-04-25,Lower Manhattan,Flavours,38
+2023-04-26,Lower Manhattan,Flavours,42
+2023-04-27,Lower Manhattan,Flavours,38
+2023-04-28,Lower Manhattan,Flavours,0
+2023-04-29,Lower Manhattan,Flavours,0
+2023-04-30,Lower Manhattan,Flavours,28
+2023-05-01,Lower Manhattan,Flavours,0
+2023-05-02,Lower Manhattan,Flavours,0
+2023-05-03,Lower Manhattan,Flavours,0
+2023-05-04,Lower Manhattan,Flavours,0
+2023-05-05,Lower Manhattan,Flavours,0
+2023-05-06,Lower Manhattan,Flavours,0
+2023-05-07,Lower Manhattan,Flavours,32
+2023-05-08,Lower Manhattan,Flavours,74
+2023-05-09,Lower Manhattan,Flavours,5
+2023-05-10,Lower Manhattan,Flavours,39
+2023-05-11,Lower Manhattan,Flavours,55
+2023-05-12,Lower Manhattan,Flavours,69
+2023-05-13,Lower Manhattan,Flavours,60
+2023-05-14,Lower Manhattan,Flavours,51
+2023-05-15,Lower Manhattan,Flavours,42
+2023-05-16,Lower Manhattan,Flavours,36
+2023-05-17,Lower Manhattan,Flavours,52
+2023-05-18,Lower Manhattan,Flavours,52
+2023-05-19,Lower Manhattan,Flavours,52
+2023-05-20,Lower Manhattan,Flavours,57
+2023-05-21,Lower Manhattan,Flavours,40
+2023-05-22,Lower Manhattan,Flavours,56
+2023-05-23,Lower Manhattan,Flavours,53
+2023-05-24,Lower Manhattan,Flavours,50
+2023-05-25,Lower Manhattan,Flavours,32
+2023-05-26,Lower Manhattan,Flavours,44
+2023-05-27,Lower Manhattan,Flavours,43
+2023-05-28,Lower Manhattan,Flavours,0
+2023-05-29,Lower Manhattan,Flavours,0
+2023-05-30,Lower Manhattan,Flavours,37
+2023-05-31,Lower Manhattan,Flavours,33
+2023-06-01,Lower Manhattan,Flavours,0
+2023-06-02,Lower Manhattan,Flavours,0
+2023-06-03,Lower Manhattan,Flavours,0
+2023-06-04,Lower Manhattan,Flavours,0
+2023-06-05,Lower Manhattan,Flavours,0
+2023-06-06,Lower Manhattan,Flavours,0
+2023-06-07,Lower Manhattan,Flavours,35
+2023-06-08,Lower Manhattan,Flavours,50
+2023-06-09,Lower Manhattan,Flavours,8
+2023-06-10,Lower Manhattan,Flavours,43
+2023-06-11,Lower Manhattan,Flavours,56
+2023-06-12,Lower Manhattan,Flavours,76
+2023-06-13,Lower Manhattan,Flavours,72
+2023-06-14,Lower Manhattan,Flavours,58
+2023-06-15,Lower Manhattan,Flavours,40
+2023-06-16,Lower Manhattan,Flavours,45
+2023-06-17,Lower Manhattan,Flavours,61
+2023-06-18,Lower Manhattan,Flavours,65
+2023-06-19,Lower Manhattan,Flavours,53
+2023-06-20,Lower Manhattan,Flavours,61
+2023-06-21,Lower Manhattan,Flavours,46
+2023-06-22,Lower Manhattan,Flavours,54
+2023-06-23,Lower Manhattan,Flavours,57
+2023-06-24,Lower Manhattan,Flavours,47
+2023-06-25,Lower Manhattan,Flavours,44
+2023-06-26,Lower Manhattan,Flavours,53
+2023-06-27,Lower Manhattan,Flavours,47
+2023-06-28,Lower Manhattan,Flavours,0
+2023-06-29,Lower Manhattan,Flavours,0
+2023-06-30,Lower Manhattan,Flavours,49
+2023-01-01,Lower Manhattan,Loose Tea,0
+2023-01-02,Lower Manhattan,Loose Tea,0
+2023-01-03,Lower Manhattan,Loose Tea,0
+2023-01-04,Lower Manhattan,Loose Tea,0
+2023-01-05,Lower Manhattan,Loose Tea,0
+2023-01-06,Lower Manhattan,Loose Tea,0
+2023-01-07,Lower Manhattan,Loose Tea,1
+2023-01-08,Lower Manhattan,Loose Tea,1
+2023-01-09,Lower Manhattan,Loose Tea,4
+2023-01-10,Lower Manhattan,Loose Tea,2
+2023-01-11,Lower Manhattan,Loose Tea,3
+2023-01-12,Lower Manhattan,Loose Tea,1
+2023-01-13,Lower Manhattan,Loose Tea,3
+2023-01-14,Lower Manhattan,Loose Tea,1
+2023-01-15,Lower Manhattan,Loose Tea,2
+2023-01-16,Lower Manhattan,Loose Tea,1
+2023-01-17,Lower Manhattan,Loose Tea,2
+2023-01-18,Lower Manhattan,Loose Tea,2
+2023-01-19,Lower Manhattan,Loose Tea,0
+2023-01-20,Lower Manhattan,Loose Tea,1
+2023-01-21,Lower Manhattan,Loose Tea,4
+2023-01-22,Lower Manhattan,Loose Tea,1
+2023-01-23,Lower Manhattan,Loose Tea,1
+2023-01-24,Lower Manhattan,Loose Tea,3
+2023-01-25,Lower Manhattan,Loose Tea,2
+2023-01-26,Lower Manhattan,Loose Tea,2
+2023-01-27,Lower Manhattan,Loose Tea,2
+2023-01-28,Lower Manhattan,Loose Tea,0
+2023-01-29,Lower Manhattan,Loose Tea,0
+2023-01-30,Lower Manhattan,Loose Tea,1
+2023-01-31,Lower Manhattan,Loose Tea,1
+2023-02-01,Lower Manhattan,Loose Tea,0
+2023-02-02,Lower Manhattan,Loose Tea,0
+2023-02-03,Lower Manhattan,Loose Tea,0
+2023-02-04,Lower Manhattan,Loose Tea,0
+2023-02-05,Lower Manhattan,Loose Tea,0
+2023-02-06,Lower Manhattan,Loose Tea,0
+2023-02-07,Lower Manhattan,Loose Tea,4
+2023-02-08,Lower Manhattan,Loose Tea,3
+2023-02-09,Lower Manhattan,Loose Tea,4
+2023-02-10,Lower Manhattan,Loose Tea,2
+2023-02-11,Lower Manhattan,Loose Tea,2
+2023-02-12,Lower Manhattan,Loose Tea,2
+2023-02-13,Lower Manhattan,Loose Tea,3
+2023-02-14,Lower Manhattan,Loose Tea,4
+2023-02-15,Lower Manhattan,Loose Tea,4
+2023-02-16,Lower Manhattan,Loose Tea,3
+2023-02-17,Lower Manhattan,Loose Tea,1
+2023-02-18,Lower Manhattan,Loose Tea,2
+2023-02-19,Lower Manhattan,Loose Tea,0
+2023-02-20,Lower Manhattan,Loose Tea,1
+2023-02-21,Lower Manhattan,Loose Tea,1
+2023-02-22,Lower Manhattan,Loose Tea,2
+2023-02-23,Lower Manhattan,Loose Tea,3
+2023-02-24,Lower Manhattan,Loose Tea,5
+2023-02-25,Lower Manhattan,Loose Tea,2
+2023-02-26,Lower Manhattan,Loose Tea,0
+2023-02-27,Lower Manhattan,Loose Tea,2
+2023-02-28,Lower Manhattan,Loose Tea,0
+2023-03-01,Lower Manhattan,Loose Tea,0
+2023-03-02,Lower Manhattan,Loose Tea,0
+2023-03-03,Lower Manhattan,Loose Tea,0
+2023-03-04,Lower Manhattan,Loose Tea,0
+2023-03-05,Lower Manhattan,Loose Tea,0
+2023-03-06,Lower Manhattan,Loose Tea,0
+2023-03-07,Lower Manhattan,Loose Tea,2
+2023-03-08,Lower Manhattan,Loose Tea,2
+2023-03-09,Lower Manhattan,Loose Tea,7
+2023-03-10,Lower Manhattan,Loose Tea,3
+2023-03-11,Lower Manhattan,Loose Tea,5
+2023-03-12,Lower Manhattan,Loose Tea,1
+2023-03-13,Lower Manhattan,Loose Tea,2
+2023-03-14,Lower Manhattan,Loose Tea,1
+2023-03-15,Lower Manhattan,Loose Tea,5
+2023-03-16,Lower Manhattan,Loose Tea,4
+2023-03-17,Lower Manhattan,Loose Tea,1
+2023-03-18,Lower Manhattan,Loose Tea,4
+2023-03-19,Lower Manhattan,Loose Tea,0
+2023-03-20,Lower Manhattan,Loose Tea,1
+2023-03-21,Lower Manhattan,Loose Tea,2
+2023-03-22,Lower Manhattan,Loose Tea,1
+2023-03-23,Lower Manhattan,Loose Tea,4
+2023-03-24,Lower Manhattan,Loose Tea,3
+2023-03-25,Lower Manhattan,Loose Tea,2
+2023-03-26,Lower Manhattan,Loose Tea,2
+2023-03-27,Lower Manhattan,Loose Tea,0
+2023-03-28,Lower Manhattan,Loose Tea,0
+2023-03-29,Lower Manhattan,Loose Tea,0
+2023-03-30,Lower Manhattan,Loose Tea,3
+2023-03-31,Lower Manhattan,Loose Tea,3
+2023-04-01,Lower Manhattan,Loose Tea,0
+2023-04-02,Lower Manhattan,Loose Tea,0
+2023-04-03,Lower Manhattan,Loose Tea,0
+2023-04-04,Lower Manhattan,Loose Tea,0
+2023-04-05,Lower Manhattan,Loose Tea,0
+2023-04-06,Lower Manhattan,Loose Tea,0
+2023-04-07,Lower Manhattan,Loose Tea,3
+2023-04-08,Lower Manhattan,Loose Tea,2
+2023-04-09,Lower Manhattan,Loose Tea,9
+2023-04-10,Lower Manhattan,Loose Tea,1
+2023-04-11,Lower Manhattan,Loose Tea,2
+2023-04-12,Lower Manhattan,Loose Tea,3
+2023-04-13,Lower Manhattan,Loose Tea,2
+2023-04-14,Lower Manhattan,Loose Tea,2
+2023-04-15,Lower Manhattan,Loose Tea,3
+2023-04-16,Lower Manhattan,Loose Tea,2
+2023-04-17,Lower Manhattan,Loose Tea,1
+2023-04-18,Lower Manhattan,Loose Tea,4
+2023-04-19,Lower Manhattan,Loose Tea,0
+2023-04-20,Lower Manhattan,Loose Tea,2
+2023-04-21,Lower Manhattan,Loose Tea,2
+2023-04-22,Lower Manhattan,Loose Tea,3
+2023-04-23,Lower Manhattan,Loose Tea,6
+2023-04-24,Lower Manhattan,Loose Tea,4
+2023-04-25,Lower Manhattan,Loose Tea,2
+2023-04-26,Lower Manhattan,Loose Tea,2
+2023-04-27,Lower Manhattan,Loose Tea,2
+2023-04-28,Lower Manhattan,Loose Tea,0
+2023-04-29,Lower Manhattan,Loose Tea,0
+2023-04-30,Lower Manhattan,Loose Tea,1
+2023-05-01,Lower Manhattan,Loose Tea,0
+2023-05-02,Lower Manhattan,Loose Tea,0
+2023-05-03,Lower Manhattan,Loose Tea,0
+2023-05-04,Lower Manhattan,Loose Tea,0
+2023-05-05,Lower Manhattan,Loose Tea,0
+2023-05-06,Lower Manhattan,Loose Tea,0
+2023-05-07,Lower Manhattan,Loose Tea,2
+2023-05-08,Lower Manhattan,Loose Tea,4
+2023-05-09,Lower Manhattan,Loose Tea,6
+2023-05-10,Lower Manhattan,Loose Tea,2
+2023-05-11,Lower Manhattan,Loose Tea,4
+2023-05-12,Lower Manhattan,Loose Tea,1
+2023-05-13,Lower Manhattan,Loose Tea,6
+2023-05-14,Lower Manhattan,Loose Tea,4
+2023-05-15,Lower Manhattan,Loose Tea,7
+2023-05-16,Lower Manhattan,Loose Tea,3
+2023-05-17,Lower Manhattan,Loose Tea,2
+2023-05-18,Lower Manhattan,Loose Tea,3
+2023-05-19,Lower Manhattan,Loose Tea,1
+2023-05-20,Lower Manhattan,Loose Tea,2
+2023-05-21,Lower Manhattan,Loose Tea,3
+2023-05-22,Lower Manhattan,Loose Tea,3
+2023-05-23,Lower Manhattan,Loose Tea,4
+2023-05-24,Lower Manhattan,Loose Tea,3
+2023-05-25,Lower Manhattan,Loose Tea,2
+2023-05-26,Lower Manhattan,Loose Tea,2
+2023-05-27,Lower Manhattan,Loose Tea,4
+2023-05-28,Lower Manhattan,Loose Tea,0
+2023-05-29,Lower Manhattan,Loose Tea,0
+2023-05-30,Lower Manhattan,Loose Tea,5
+2023-05-31,Lower Manhattan,Loose Tea,4
+2023-06-01,Lower Manhattan,Loose Tea,0
+2023-06-02,Lower Manhattan,Loose Tea,0
+2023-06-03,Lower Manhattan,Loose Tea,0
+2023-06-04,Lower Manhattan,Loose Tea,0
+2023-06-05,Lower Manhattan,Loose Tea,0
+2023-06-06,Lower Manhattan,Loose Tea,0
+2023-06-07,Lower Manhattan,Loose Tea,5
+2023-06-08,Lower Manhattan,Loose Tea,5
+2023-06-09,Lower Manhattan,Loose Tea,8
+2023-06-10,Lower Manhattan,Loose Tea,3
+2023-06-11,Lower Manhattan,Loose Tea,6
+2023-06-12,Lower Manhattan,Loose Tea,4
+2023-06-13,Lower Manhattan,Loose Tea,6
+2023-06-14,Lower Manhattan,Loose Tea,2
+2023-06-15,Lower Manhattan,Loose Tea,8
+2023-06-16,Lower Manhattan,Loose Tea,4
+2023-06-17,Lower Manhattan,Loose Tea,4
+2023-06-18,Lower Manhattan,Loose Tea,4
+2023-06-19,Lower Manhattan,Loose Tea,1
+2023-06-20,Lower Manhattan,Loose Tea,3
+2023-06-21,Lower Manhattan,Loose Tea,5
+2023-06-22,Lower Manhattan,Loose Tea,6
+2023-06-23,Lower Manhattan,Loose Tea,8
+2023-06-24,Lower Manhattan,Loose Tea,4
+2023-06-25,Lower Manhattan,Loose Tea,4
+2023-06-26,Lower Manhattan,Loose Tea,3
+2023-06-27,Lower Manhattan,Loose Tea,2
+2023-06-28,Lower Manhattan,Loose Tea,0
+2023-06-29,Lower Manhattan,Loose Tea,0
+2023-06-30,Lower Manhattan,Loose Tea,2
+2023-01-01,Lower Manhattan,Packaged Chocolate,0
+2023-01-02,Lower Manhattan,Packaged Chocolate,0
+2023-01-03,Lower Manhattan,Packaged Chocolate,0
+2023-01-04,Lower Manhattan,Packaged Chocolate,0
+2023-01-05,Lower Manhattan,Packaged Chocolate,0
+2023-01-06,Lower Manhattan,Packaged Chocolate,0
+2023-01-07,Lower Manhattan,Packaged Chocolate,1
+2023-01-08,Lower Manhattan,Packaged Chocolate,0
+2023-01-09,Lower Manhattan,Packaged Chocolate,2
+2023-01-10,Lower Manhattan,Packaged Chocolate,1
+2023-01-11,Lower Manhattan,Packaged Chocolate,0
+2023-01-12,Lower Manhattan,Packaged Chocolate,1
+2023-01-13,Lower Manhattan,Packaged Chocolate,0
+2023-01-14,Lower Manhattan,Packaged Chocolate,1
+2023-01-15,Lower Manhattan,Packaged Chocolate,1
+2023-01-16,Lower Manhattan,Packaged Chocolate,1
+2023-01-17,Lower Manhattan,Packaged Chocolate,1
+2023-01-18,Lower Manhattan,Packaged Chocolate,3
+2023-01-19,Lower Manhattan,Packaged Chocolate,0
+2023-01-20,Lower Manhattan,Packaged Chocolate,0
+2023-01-21,Lower Manhattan,Packaged Chocolate,0
+2023-01-22,Lower Manhattan,Packaged Chocolate,1
+2023-01-23,Lower Manhattan,Packaged Chocolate,1
+2023-01-24,Lower Manhattan,Packaged Chocolate,0
+2023-01-25,Lower Manhattan,Packaged Chocolate,1
+2023-01-26,Lower Manhattan,Packaged Chocolate,0
+2023-01-27,Lower Manhattan,Packaged Chocolate,1
+2023-01-28,Lower Manhattan,Packaged Chocolate,0
+2023-01-29,Lower Manhattan,Packaged Chocolate,0
+2023-01-30,Lower Manhattan,Packaged Chocolate,2
+2023-01-31,Lower Manhattan,Packaged Chocolate,0
+2023-02-01,Lower Manhattan,Packaged Chocolate,0
+2023-02-02,Lower Manhattan,Packaged Chocolate,0
+2023-02-03,Lower Manhattan,Packaged Chocolate,0
+2023-02-04,Lower Manhattan,Packaged Chocolate,0
+2023-02-05,Lower Manhattan,Packaged Chocolate,0
+2023-02-06,Lower Manhattan,Packaged Chocolate,0
+2023-02-07,Lower Manhattan,Packaged Chocolate,1
+2023-02-08,Lower Manhattan,Packaged Chocolate,0
+2023-02-09,Lower Manhattan,Packaged Chocolate,3
+2023-02-10,Lower Manhattan,Packaged Chocolate,2
+2023-02-11,Lower Manhattan,Packaged Chocolate,1
+2023-02-12,Lower Manhattan,Packaged Chocolate,2
+2023-02-13,Lower Manhattan,Packaged Chocolate,2
+2023-02-14,Lower Manhattan,Packaged Chocolate,2
+2023-02-15,Lower Manhattan,Packaged Chocolate,1
+2023-02-16,Lower Manhattan,Packaged Chocolate,1
+2023-02-17,Lower Manhattan,Packaged Chocolate,0
+2023-02-18,Lower Manhattan,Packaged Chocolate,2
+2023-02-19,Lower Manhattan,Packaged Chocolate,0
+2023-02-20,Lower Manhattan,Packaged Chocolate,1
+2023-02-21,Lower Manhattan,Packaged Chocolate,0
+2023-02-22,Lower Manhattan,Packaged Chocolate,0
+2023-02-23,Lower Manhattan,Packaged Chocolate,1
+2023-02-24,Lower Manhattan,Packaged Chocolate,1
+2023-02-25,Lower Manhattan,Packaged Chocolate,1
+2023-02-26,Lower Manhattan,Packaged Chocolate,1
+2023-02-27,Lower Manhattan,Packaged Chocolate,2
+2023-02-28,Lower Manhattan,Packaged Chocolate,0
+2023-03-01,Lower Manhattan,Packaged Chocolate,0
+2023-03-02,Lower Manhattan,Packaged Chocolate,0
+2023-03-03,Lower Manhattan,Packaged Chocolate,0
+2023-03-04,Lower Manhattan,Packaged Chocolate,0
+2023-03-05,Lower Manhattan,Packaged Chocolate,0
+2023-03-06,Lower Manhattan,Packaged Chocolate,0
+2023-03-07,Lower Manhattan,Packaged Chocolate,1
+2023-03-08,Lower Manhattan,Packaged Chocolate,1
+2023-03-09,Lower Manhattan,Packaged Chocolate,2
+2023-03-10,Lower Manhattan,Packaged Chocolate,0
+2023-03-11,Lower Manhattan,Packaged Chocolate,0
+2023-03-12,Lower Manhattan,Packaged Chocolate,1
+2023-03-13,Lower Manhattan,Packaged Chocolate,1
+2023-03-14,Lower Manhattan,Packaged Chocolate,3
+2023-03-15,Lower Manhattan,Packaged Chocolate,3
+2023-03-16,Lower Manhattan,Packaged Chocolate,0
+2023-03-17,Lower Manhattan,Packaged Chocolate,1
+2023-03-18,Lower Manhattan,Packaged Chocolate,3
+2023-03-19,Lower Manhattan,Packaged Chocolate,0
+2023-03-20,Lower Manhattan,Packaged Chocolate,0
+2023-03-21,Lower Manhattan,Packaged Chocolate,0
+2023-03-22,Lower Manhattan,Packaged Chocolate,3
+2023-03-23,Lower Manhattan,Packaged Chocolate,1
+2023-03-24,Lower Manhattan,Packaged Chocolate,0
+2023-03-25,Lower Manhattan,Packaged Chocolate,0
+2023-03-26,Lower Manhattan,Packaged Chocolate,0
+2023-03-27,Lower Manhattan,Packaged Chocolate,0
+2023-03-28,Lower Manhattan,Packaged Chocolate,0
+2023-03-29,Lower Manhattan,Packaged Chocolate,0
+2023-03-30,Lower Manhattan,Packaged Chocolate,1
+2023-03-31,Lower Manhattan,Packaged Chocolate,2
+2023-04-01,Lower Manhattan,Packaged Chocolate,0
+2023-04-02,Lower Manhattan,Packaged Chocolate,0
+2023-04-03,Lower Manhattan,Packaged Chocolate,0
+2023-04-04,Lower Manhattan,Packaged Chocolate,0
+2023-04-05,Lower Manhattan,Packaged Chocolate,0
+2023-04-06,Lower Manhattan,Packaged Chocolate,0
+2023-04-07,Lower Manhattan,Packaged Chocolate,0
+2023-04-08,Lower Manhattan,Packaged Chocolate,1
+2023-04-09,Lower Manhattan,Packaged Chocolate,1
+2023-04-10,Lower Manhattan,Packaged Chocolate,1
+2023-04-11,Lower Manhattan,Packaged Chocolate,1
+2023-04-12,Lower Manhattan,Packaged Chocolate,3
+2023-04-13,Lower Manhattan,Packaged Chocolate,2
+2023-04-14,Lower Manhattan,Packaged Chocolate,3
+2023-04-15,Lower Manhattan,Packaged Chocolate,2
+2023-04-16,Lower Manhattan,Packaged Chocolate,2
+2023-04-17,Lower Manhattan,Packaged Chocolate,1
+2023-04-18,Lower Manhattan,Packaged Chocolate,3
+2023-04-19,Lower Manhattan,Packaged Chocolate,0
+2023-04-20,Lower Manhattan,Packaged Chocolate,2
+2023-04-21,Lower Manhattan,Packaged Chocolate,1
+2023-04-22,Lower Manhattan,Packaged Chocolate,2
+2023-04-23,Lower Manhattan,Packaged Chocolate,3
+2023-04-24,Lower Manhattan,Packaged Chocolate,1
+2023-04-25,Lower Manhattan,Packaged Chocolate,2
+2023-04-26,Lower Manhattan,Packaged Chocolate,1
+2023-04-27,Lower Manhattan,Packaged Chocolate,2
+2023-04-28,Lower Manhattan,Packaged Chocolate,0
+2023-04-29,Lower Manhattan,Packaged Chocolate,0
+2023-04-30,Lower Manhattan,Packaged Chocolate,0
+2023-05-01,Lower Manhattan,Packaged Chocolate,0
+2023-05-02,Lower Manhattan,Packaged Chocolate,0
+2023-05-03,Lower Manhattan,Packaged Chocolate,0
+2023-05-04,Lower Manhattan,Packaged Chocolate,0
+2023-05-05,Lower Manhattan,Packaged Chocolate,0
+2023-05-06,Lower Manhattan,Packaged Chocolate,0
+2023-05-07,Lower Manhattan,Packaged Chocolate,3
+2023-05-08,Lower Manhattan,Packaged Chocolate,0
+2023-05-09,Lower Manhattan,Packaged Chocolate,4
+2023-05-10,Lower Manhattan,Packaged Chocolate,1
+2023-05-11,Lower Manhattan,Packaged Chocolate,0
+2023-05-12,Lower Manhattan,Packaged Chocolate,3
+2023-05-13,Lower Manhattan,Packaged Chocolate,2
+2023-05-14,Lower Manhattan,Packaged Chocolate,4
+2023-05-15,Lower Manhattan,Packaged Chocolate,3
+2023-05-16,Lower Manhattan,Packaged Chocolate,2
+2023-05-17,Lower Manhattan,Packaged Chocolate,0
+2023-05-18,Lower Manhattan,Packaged Chocolate,4
+2023-05-19,Lower Manhattan,Packaged Chocolate,0
+2023-05-20,Lower Manhattan,Packaged Chocolate,1
+2023-05-21,Lower Manhattan,Packaged Chocolate,1
+2023-05-22,Lower Manhattan,Packaged Chocolate,3
+2023-05-23,Lower Manhattan,Packaged Chocolate,1
+2023-05-24,Lower Manhattan,Packaged Chocolate,2
+2023-05-25,Lower Manhattan,Packaged Chocolate,1
+2023-05-26,Lower Manhattan,Packaged Chocolate,1
+2023-05-27,Lower Manhattan,Packaged Chocolate,1
+2023-05-28,Lower Manhattan,Packaged Chocolate,0
+2023-05-29,Lower Manhattan,Packaged Chocolate,0
+2023-05-30,Lower Manhattan,Packaged Chocolate,1
+2023-05-31,Lower Manhattan,Packaged Chocolate,3
+2023-06-01,Lower Manhattan,Packaged Chocolate,0
+2023-06-02,Lower Manhattan,Packaged Chocolate,0
+2023-06-03,Lower Manhattan,Packaged Chocolate,0
+2023-06-04,Lower Manhattan,Packaged Chocolate,0
+2023-06-05,Lower Manhattan,Packaged Chocolate,0
+2023-06-06,Lower Manhattan,Packaged Chocolate,0
+2023-06-07,Lower Manhattan,Packaged Chocolate,2
+2023-06-08,Lower Manhattan,Packaged Chocolate,1
+2023-06-09,Lower Manhattan,Packaged Chocolate,4
+2023-06-10,Lower Manhattan,Packaged Chocolate,2
+2023-06-11,Lower Manhattan,Packaged Chocolate,1
+2023-06-12,Lower Manhattan,Packaged Chocolate,3
+2023-06-13,Lower Manhattan,Packaged Chocolate,3
+2023-06-14,Lower Manhattan,Packaged Chocolate,2
+2023-06-15,Lower Manhattan,Packaged Chocolate,2
+2023-06-16,Lower Manhattan,Packaged Chocolate,2
+2023-06-17,Lower Manhattan,Packaged Chocolate,0
+2023-06-18,Lower Manhattan,Packaged Chocolate,4
+2023-06-19,Lower Manhattan,Packaged Chocolate,0
+2023-06-20,Lower Manhattan,Packaged Chocolate,2
+2023-06-21,Lower Manhattan,Packaged Chocolate,1
+2023-06-22,Lower Manhattan,Packaged Chocolate,1
+2023-06-23,Lower Manhattan,Packaged Chocolate,1
+2023-06-24,Lower Manhattan,Packaged Chocolate,2
+2023-06-25,Lower Manhattan,Packaged Chocolate,1
+2023-06-26,Lower Manhattan,Packaged Chocolate,1
+2023-06-27,Lower Manhattan,Packaged Chocolate,2
+2023-06-28,Lower Manhattan,Packaged Chocolate,0
+2023-06-29,Lower Manhattan,Packaged Chocolate,0
+2023-06-30,Lower Manhattan,Packaged Chocolate,3
+2023-01-01,Lower Manhattan,Tea,85
+2023-01-02,Lower Manhattan,Tea,72
+2023-01-03,Lower Manhattan,Tea,80
+2023-01-04,Lower Manhattan,Tea,79
+2023-01-05,Lower Manhattan,Tea,98
+2023-01-06,Lower Manhattan,Tea,81
+2023-01-07,Lower Manhattan,Tea,73
+2023-01-08,Lower Manhattan,Tea,92
+2023-01-09,Lower Manhattan,Tea,87
+2023-01-10,Lower Manhattan,Tea,79
+2023-01-11,Lower Manhattan,Tea,83
+2023-01-12,Lower Manhattan,Tea,87
+2023-01-13,Lower Manhattan,Tea,93
+2023-01-14,Lower Manhattan,Tea,45
+2023-01-15,Lower Manhattan,Tea,76
+2023-01-16,Lower Manhattan,Tea,74
+2023-01-17,Lower Manhattan,Tea,68
+2023-01-18,Lower Manhattan,Tea,73
+2023-01-19,Lower Manhattan,Tea,58
+2023-01-20,Lower Manhattan,Tea,80
+2023-01-21,Lower Manhattan,Tea,72
+2023-01-22,Lower Manhattan,Tea,110
+2023-01-23,Lower Manhattan,Tea,77
+2023-01-24,Lower Manhattan,Tea,117
+2023-01-25,Lower Manhattan,Tea,122
+2023-01-26,Lower Manhattan,Tea,114
+2023-01-27,Lower Manhattan,Tea,129
+2023-01-28,Lower Manhattan,Tea,63
+2023-01-29,Lower Manhattan,Tea,47
+2023-01-30,Lower Manhattan,Tea,61
+2023-01-31,Lower Manhattan,Tea,65
+2023-02-01,Lower Manhattan,Tea,82
+2023-02-02,Lower Manhattan,Tea,88
+2023-02-03,Lower Manhattan,Tea,84
+2023-02-04,Lower Manhattan,Tea,109
+2023-02-05,Lower Manhattan,Tea,91
+2023-02-06,Lower Manhattan,Tea,85
+2023-02-07,Lower Manhattan,Tea,75
+2023-02-08,Lower Manhattan,Tea,94
+2023-02-09,Lower Manhattan,Tea,78
+2023-02-10,Lower Manhattan,Tea,76
+2023-02-11,Lower Manhattan,Tea,92
+2023-02-12,Lower Manhattan,Tea,96
+2023-02-13,Lower Manhattan,Tea,100
+2023-02-14,Lower Manhattan,Tea,45
+2023-02-15,Lower Manhattan,Tea,78
+2023-02-16,Lower Manhattan,Tea,91
+2023-02-17,Lower Manhattan,Tea,71
+2023-02-18,Lower Manhattan,Tea,68
+2023-02-19,Lower Manhattan,Tea,78
+2023-02-20,Lower Manhattan,Tea,93
+2023-02-21,Lower Manhattan,Tea,99
+2023-02-22,Lower Manhattan,Tea,114
+2023-02-23,Lower Manhattan,Tea,100
+2023-02-24,Lower Manhattan,Tea,142
+2023-02-25,Lower Manhattan,Tea,127
+2023-02-26,Lower Manhattan,Tea,93
+2023-02-27,Lower Manhattan,Tea,140
+2023-02-28,Lower Manhattan,Tea,73
+2023-03-01,Lower Manhattan,Tea,89
+2023-03-02,Lower Manhattan,Tea,93
+2023-03-03,Lower Manhattan,Tea,113
+2023-03-04,Lower Manhattan,Tea,99
+2023-03-05,Lower Manhattan,Tea,101
+2023-03-06,Lower Manhattan,Tea,100
+2023-03-07,Lower Manhattan,Tea,70
+2023-03-08,Lower Manhattan,Tea,119
+2023-03-09,Lower Manhattan,Tea,106
+2023-03-10,Lower Manhattan,Tea,113
+2023-03-11,Lower Manhattan,Tea,98
+2023-03-12,Lower Manhattan,Tea,107
+2023-03-13,Lower Manhattan,Tea,123
+2023-03-14,Lower Manhattan,Tea,61
+2023-03-15,Lower Manhattan,Tea,87
+2023-03-16,Lower Manhattan,Tea,125
+2023-03-17,Lower Manhattan,Tea,93
+2023-03-18,Lower Manhattan,Tea,82
+2023-03-19,Lower Manhattan,Tea,78
+2023-03-20,Lower Manhattan,Tea,111
+2023-03-21,Lower Manhattan,Tea,93
+2023-03-22,Lower Manhattan,Tea,125
+2023-03-23,Lower Manhattan,Tea,125
+2023-03-24,Lower Manhattan,Tea,152
+2023-03-25,Lower Manhattan,Tea,131
+2023-03-26,Lower Manhattan,Tea,156
+2023-03-27,Lower Manhattan,Tea,150
+2023-03-28,Lower Manhattan,Tea,81
+2023-03-29,Lower Manhattan,Tea,83
+2023-03-30,Lower Manhattan,Tea,93
+2023-03-31,Lower Manhattan,Tea,94
+2023-04-01,Lower Manhattan,Tea,125
+2023-04-02,Lower Manhattan,Tea,119
+2023-04-03,Lower Manhattan,Tea,131
+2023-04-04,Lower Manhattan,Tea,136
+2023-04-05,Lower Manhattan,Tea,146
+2023-04-06,Lower Manhattan,Tea,124
+2023-04-07,Lower Manhattan,Tea,105
+2023-04-08,Lower Manhattan,Tea,144
+2023-04-09,Lower Manhattan,Tea,116
+2023-04-10,Lower Manhattan,Tea,171
+2023-04-11,Lower Manhattan,Tea,138
+2023-04-12,Lower Manhattan,Tea,141
+2023-04-13,Lower Manhattan,Tea,134
+2023-04-14,Lower Manhattan,Tea,58
+2023-04-15,Lower Manhattan,Tea,102
+2023-04-16,Lower Manhattan,Tea,134
+2023-04-17,Lower Manhattan,Tea,97
+2023-04-18,Lower Manhattan,Tea,117
+2023-04-19,Lower Manhattan,Tea,112
+2023-04-20,Lower Manhattan,Tea,150
+2023-04-21,Lower Manhattan,Tea,129
+2023-04-22,Lower Manhattan,Tea,158
+2023-04-23,Lower Manhattan,Tea,115
+2023-04-24,Lower Manhattan,Tea,149
+2023-04-25,Lower Manhattan,Tea,183
+2023-04-26,Lower Manhattan,Tea,152
+2023-04-27,Lower Manhattan,Tea,189
+2023-04-28,Lower Manhattan,Tea,121
+2023-04-29,Lower Manhattan,Tea,91
+2023-04-30,Lower Manhattan,Tea,121
+2023-05-01,Lower Manhattan,Tea,152
+2023-05-02,Lower Manhattan,Tea,151
+2023-05-03,Lower Manhattan,Tea,159
+2023-05-04,Lower Manhattan,Tea,188
+2023-05-05,Lower Manhattan,Tea,178
+2023-05-06,Lower Manhattan,Tea,152
+2023-05-07,Lower Manhattan,Tea,117
+2023-05-08,Lower Manhattan,Tea,181
+2023-05-09,Lower Manhattan,Tea,144
+2023-05-10,Lower Manhattan,Tea,171
+2023-05-11,Lower Manhattan,Tea,165
+2023-05-12,Lower Manhattan,Tea,159
+2023-05-13,Lower Manhattan,Tea,179
+2023-05-14,Lower Manhattan,Tea,93
+2023-05-15,Lower Manhattan,Tea,134
+2023-05-16,Lower Manhattan,Tea,150
+2023-05-17,Lower Manhattan,Tea,148
+2023-05-18,Lower Manhattan,Tea,154
+2023-05-19,Lower Manhattan,Tea,151
+2023-05-20,Lower Manhattan,Tea,192
+2023-05-21,Lower Manhattan,Tea,158
+2023-05-22,Lower Manhattan,Tea,230
+2023-05-23,Lower Manhattan,Tea,168
+2023-05-24,Lower Manhattan,Tea,224
+2023-05-25,Lower Manhattan,Tea,248
+2023-05-26,Lower Manhattan,Tea,210
+2023-05-27,Lower Manhattan,Tea,233
+2023-05-28,Lower Manhattan,Tea,140
+2023-05-29,Lower Manhattan,Tea,125
+2023-05-30,Lower Manhattan,Tea,154
+2023-05-31,Lower Manhattan,Tea,170
+2023-06-01,Lower Manhattan,Tea,161
+2023-06-02,Lower Manhattan,Tea,166
+2023-06-03,Lower Manhattan,Tea,185
+2023-06-04,Lower Manhattan,Tea,206
+2023-06-05,Lower Manhattan,Tea,177
+2023-06-06,Lower Manhattan,Tea,174
+2023-06-07,Lower Manhattan,Tea,137
+2023-06-08,Lower Manhattan,Tea,202
+2023-06-09,Lower Manhattan,Tea,144
+2023-06-10,Lower Manhattan,Tea,194
+2023-06-11,Lower Manhattan,Tea,186
+2023-06-12,Lower Manhattan,Tea,184
+2023-06-13,Lower Manhattan,Tea,192
+2023-06-14,Lower Manhattan,Tea,113
+2023-06-15,Lower Manhattan,Tea,136
+2023-06-16,Lower Manhattan,Tea,174
+2023-06-17,Lower Manhattan,Tea,153
+2023-06-18,Lower Manhattan,Tea,146
+2023-06-19,Lower Manhattan,Tea,159
+2023-06-20,Lower Manhattan,Tea,183
+2023-06-21,Lower Manhattan,Tea,162
+2023-06-22,Lower Manhattan,Tea,215
+2023-06-23,Lower Manhattan,Tea,155
+2023-06-24,Lower Manhattan,Tea,231
+2023-06-25,Lower Manhattan,Tea,223
+2023-06-26,Lower Manhattan,Tea,209
+2023-06-27,Lower Manhattan,Tea,250
+2023-06-28,Lower Manhattan,Tea,153
+2023-06-29,Lower Manhattan,Tea,131
+2023-06-30,Lower Manhattan,Tea,169

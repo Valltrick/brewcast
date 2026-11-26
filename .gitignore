@@ -1,0 +1,21 @@
+# Virtual environment & Python bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test & tool caches
+.pytest_cache/
+catboost_info/
+.ipynb_checkpoints/
+.impeccable/
+
+# Local raw transaction pickle cache (recreated automatically if needed; app uses ops_ui_fast_cache.pkl)
+data/processed/transactions.pkl
+
+# OS & Office temporary files
+.DS_Store
+Thumbs.db
+~$*

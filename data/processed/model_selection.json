@@ -1,0 +1,100 @@
+{
+  "rank1": "RandomForest",
+  "rank2": "CatBoost",
+  "rank1_wape_mean": 0.20604143889388588,
+  "rank1_wape_std": 0.02311387887732108,
+  "rank2_wape_mean": 0.2062825073494709,
+  "gap": 0.0002410684555850251,
+  "not_significant": true,
+  "best_method": "RandomForest",
+  "ranking": [
+    {
+      "method": "RandomForest",
+      "WAPE_mean": 0.20604143889388588,
+      "WAPE_std": 0.02311387887732108
+    },
+    {
+      "method": "CatBoost",
+      "WAPE_mean": 0.2062825073494709,
+      "WAPE_std": 0.020187269662314752
+    },
+    {
+      "method": "XGBoost",
+      "WAPE_mean": 0.20647445409423043,
+      "WAPE_std": 0.031758324328064795
+    },
+    {
+      "method": "ExponentialSmoothing",
+      "WAPE_mean": 0.21999912289005016,
+      "WAPE_std": 0.02209916156950817
+    },
+    {
+      "method": "SARIMA",
+      "WAPE_mean": 0.22231439854784332,
+      "WAPE_std": 0.022382402887172345
+    },
+    {
+      "method": "MovingAverage",
+      "WAPE_mean": 0.2271770079463167,
+      "WAPE_std": 0.015991339445442725
+    },
+    {
+      "method": "Naive",
+      "WAPE_mean": 0.25711884291522247,
+      "WAPE_std": 0.055171876965188
+    },
+    {
+      "method": "LinearRegression",
+      "WAPE_mean": 0.2617655030969384,
+      "WAPE_std": 0.04326775226444764
+    },
+    {
+      "method": "SeasonalNaive",
+      "WAPE_mean": 0.26738935992101937,
+      "WAPE_std": 0.020346552183947802
+    }
+  ],
+  "settings": {
+    "RandomForest": {
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 10,
+        "min_samples_leaf": 5
+      }
+    },
+    "XGBoost": {
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 5,
+        "learning_rate": 0.05
+      }
+    },
+    "CatBoost": {
+      "params": {
+        "iterations": 300,
+        "depth": 6,
+        "learning_rate": 0.1
+      }
+    },
+    "LinearRegression": {
+      "params": {}
+    },
+    "SARIMA": {
+      "order": [
+        1,
+        1,
+        1
+      ],
+      "seasonal_order": [
+        0,
+        1,
+        1,
+        7
+      ]
+    },
+    "ExponentialSmoothing": {
+      "variant": "holt"
+    }
+  },
+  "es_variant": "holt"
+}

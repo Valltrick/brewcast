@@ -1,0 +1,126 @@
+# Konfigurasi proyek Prediksi Permintaan & Rekomendasi Persediaan Coffee Shop.
+# Semua path relatif terhadap root proyek.
+
+random_state: 42
+
+paths:
+  # Catatan: README menyebut data/raw/Coffee_Shop_Sales.xlsx, tetapi file
+  # sebenarnya ada di root repo (dikonfirmasi pengguna). File ini read-only.
+  raw_data: "Coffee Shop Sales.xlsx"
+  sheet_name: "Transactions"
+  processed_dir: "data/processed"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"
+
+data:
+  start_date: "2023-01-01"
+  end_date: "2023-06-30"
+  locations: ["Astoria", "Hell's Kitchen", "Lower Manhattan"]
+  categories:
+    - Coffee
+    - Tea
+    - Bakery
+    - Drinking Chocolate
+    - Flavours
+    - Coffee beans
+    - Loose Tea
+    - Branded
+    - Packaged Chocolate
+  # Nilai yang diharapkan menurut README bagian 2 (dipakai untuk validasi data).
+  expected:
+    n_rows: 149116
+    n_days: 181
+    n_product_types: 29
+    n_product_details: 80
+    columns:
+      - transaction_id
+      - transaction_date
+      - transaction_time
+      - transaction_qty
+      - store_id
+      - store_location
+      - product_id
+      - unit_price
+      - product_category
+      - product_type
+      - product_detail
+
+cv:
+  min_train_days: 84
+  horizon: 7
+  step: 7
+
+features:
+  min_shift: 7               # batas bawah shift untuk semua fitur lag/rolling
+  lags: [7, 14]
+  rolling_windows: [7, 14]
+  rolling_shift: 7
+
+models:
+  methods:
+    - Naive
+    - SeasonalNaive
+    - MovingAverage
+    - ExponentialSmoothing
+    - LinearRegression
+    - RandomForest
+    - XGBoost
+    - CatBoost
+    - SARIMA
+  # Urutan kesederhanaan (paling sederhana di depan), dipakai saat
+  # model terbaik "tidak berbeda nyata" dengan peringkat 2.
+  complexity_order:
+    - Naive
+    - SeasonalNaive
+    - MovingAverage
+    - ExponentialSmoothing
+    - LinearRegression
+    - SARIMA
+    - RandomForest
+    - XGBoost
+    - CatBoost
+  seasonal_period: 7
+  moving_average_window: 7
+  exp_smoothing_variants: ["holt", "ses"]
+  # Grid kecil. Dievaluasi pada jendela validasi internal (7 hari terakhir
+  # dari data latih fold pertama), sehingga tidak menyentuh data uji CV.
+  grids:
+    RandomForest:
+      n_estimators: [300]
+      max_depth: [null, 10]
+      min_samples_leaf: [1, 5]
+    XGBoost:
+      n_estimators: [300]
+      max_depth: [3, 5]
+      learning_rate: [0.05, 0.1]
+    CatBoost:
+      iterations: [300]
+      depth: [4, 6]
+      learning_rate: [0.05, 0.1]
+  sarima:
+    # Grid order dipilih pada seri total per lokasi + Coffee & Tea per lokasi.
+    selection_categories: ["Coffee", "Tea"]
+    orders: [[1, 0, 1], [1, 1, 1], [0, 1, 1]]
+    seasonal_orders: [[1, 0, 1, 7], [0, 1, 1, 7]]
+
+inventory:
+  # ===== ASUMSI (data tidak memuat stok, lead time, maupun biaya) =====
+  service_level: 0.95          # z = 1.645
+  review_period_days: 1
+  lead_time_days:
+    Bakery: 1
+    Coffee: 2
+    Tea: 2
+    Drinking Chocolate: 2
+    Flavours: 2
+    Coffee beans: 7
+    Loose Tea: 7
+    Packaged Chocolate: 7
+    Branded: 7
+  shelf_life_days:
+    Bakery: 2
+  naive_policy_window_days: 28  # kebijakan A: rata-rata 28 hari terakhir
+  shortage_cost_per_unit: 3.0   # biaya relatif kekurangan per unit (asumsi)
+  excess_cost_per_unit: 1.0     # biaya relatif kelebihan per unit (asumsi)
+  prep_lead_hours: 1            # persiapan dimulai 1 jam sebelum jam puncak (asumsi)
+  n_peak_hours: 3

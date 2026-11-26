@@ -1,0 +1,190 @@
+date,store_location,product_category,forecast,sigma,lead_time_days,safety_stock,reorder_point,target_stock,shelf_life_days,capped_by_shelf_life
+2023-07-01,Astoria,Bakery,63.54,14.92,1,24.54,88.09,161.8,2.0,False
+2023-07-02,Astoria,Bakery,60.7,14.92,1,24.54,85.24,156.11,2.0,False
+2023-07-03,Astoria,Bakery,60.51,14.92,1,24.54,85.06,155.74,2.0,False
+2023-07-04,Astoria,Bakery,63.19,14.92,1,24.54,87.73,161.08,2.0,False
+2023-07-05,Astoria,Bakery,59.49,14.92,1,24.54,84.03,153.69,2.0,False
+2023-07-06,Astoria,Bakery,64.85,14.92,1,24.54,89.39,164.41,2.0,False
+2023-07-07,Astoria,Bakery,66.25,14.92,1,24.54,90.8,167.22,2.0,False
+2023-07-01,Astoria,Branded,0.03,2.16,7,9.39,9.58,10.26,,False
+2023-07-02,Astoria,Branded,0.02,2.16,7,9.39,9.55,10.22,,False
+2023-07-03,Astoria,Branded,0.02,2.16,7,9.39,9.56,10.23,,False
+2023-07-04,Astoria,Branded,0.03,2.16,7,9.39,9.59,10.27,,False
+2023-07-05,Astoria,Branded,0.02,2.16,7,9.39,9.51,10.18,,False
+2023-07-06,Astoria,Branded,0.02,2.16,7,9.39,9.56,10.24,,False
+2023-07-07,Astoria,Branded,0.79,2.16,7,9.39,14.94,16.38,,False
+2023-07-01,Astoria,Coffee,300.95,40.79,2,94.88,696.78,1019.05,,False
+2023-07-02,Astoria,Coffee,274.89,40.79,2,94.88,644.66,940.88,,False
+2023-07-03,Astoria,Coffee,291.64,40.79,2,94.88,678.15,991.12,,False
+2023-07-04,Astoria,Coffee,271.55,40.79,2,94.88,637.98,930.86,,False
+2023-07-05,Astoria,Coffee,255.85,40.79,2,94.88,606.58,883.76,,False
+2023-07-06,Astoria,Coffee,225.98,40.79,2,94.88,546.85,794.16,,False
+2023-07-07,Astoria,Coffee,228.2,40.79,2,94.88,551.29,800.82,,False
+2023-07-01,Astoria,Coffee beans,0.09,3.66,7,15.94,16.54,17.73,,False
+2023-07-02,Astoria,Coffee beans,0.05,3.66,7,15.94,16.32,17.47,,False
+2023-07-03,Astoria,Coffee beans,0.04,3.66,7,15.94,16.24,17.39,,False
+2023-07-04,Astoria,Coffee beans,0.03,3.66,7,15.94,16.16,17.29,,False
+2023-07-05,Astoria,Coffee beans,0.02,3.66,7,15.94,16.08,17.2,,False
+2023-07-06,Astoria,Coffee beans,0.1,3.66,7,15.94,16.6,17.8,,False
+2023-07-07,Astoria,Coffee beans,1.19,3.66,7,15.94,24.26,26.55,,False
+2023-07-01,Astoria,Drinking Chocolate,54.43,10.71,2,24.91,133.76,193.79,,False
+2023-07-02,Astoria,Drinking Chocolate,54.62,10.71,2,24.91,134.14,194.36,,False
+2023-07-03,Astoria,Drinking Chocolate,55.23,10.71,2,24.91,135.38,196.21,,False
+2023-07-04,Astoria,Drinking Chocolate,53.51,10.71,2,24.91,131.93,191.04,,False
+2023-07-05,Astoria,Drinking Chocolate,50.11,10.71,2,24.91,125.14,180.85,,False
+2023-07-06,Astoria,Drinking Chocolate,51.16,10.71,2,24.91,127.23,183.98,,False
+2023-07-07,Astoria,Drinking Chocolate,47.85,10.71,2,24.91,120.6,174.05,,False
+2023-07-01,Astoria,Flavours,0.22,11.53,2,26.82,27.26,33.51,,False
+2023-07-02,Astoria,Flavours,0.09,11.53,2,26.82,26.99,33.11,,False
+2023-07-03,Astoria,Flavours,0.07,11.53,2,26.82,26.95,33.05,,False
+2023-07-04,Astoria,Flavours,0.07,11.53,2,26.82,26.95,33.05,,False
+2023-07-05,Astoria,Flavours,0.04,11.53,2,26.82,26.9,32.97,,False
+2023-07-06,Astoria,Flavours,0.07,11.53,2,26.82,26.96,33.06,,False
+2023-07-07,Astoria,Flavours,1.66,11.53,2,26.82,30.15,37.84,,False
+2023-07-01,Astoria,Loose Tea,0.04,2.21,7,9.63,9.92,10.63,,False
+2023-07-02,Astoria,Loose Tea,0.03,2.21,7,9.63,9.84,10.54,,False
+2023-07-03,Astoria,Loose Tea,0.03,2.21,7,9.63,9.86,10.56,,False
+2023-07-04,Astoria,Loose Tea,0.02,2.21,7,9.63,9.77,10.46,,False
+2023-07-05,Astoria,Loose Tea,0.02,2.21,7,9.63,9.74,10.42,,False
+2023-07-06,Astoria,Loose Tea,0.05,2.21,7,9.63,10.01,10.73,,False
+2023-07-07,Astoria,Loose Tea,1.15,2.21,7,9.63,17.71,19.52,,False
+2023-07-01,Astoria,Packaged Chocolate,0.01,0.89,7,3.88,3.95,4.23,,False
+2023-07-02,Astoria,Packaged Chocolate,0.01,0.89,7,3.88,3.94,4.21,,False
+2023-07-03,Astoria,Packaged Chocolate,0.01,0.89,7,3.88,3.92,4.19,,False
+2023-07-04,Astoria,Packaged Chocolate,0.01,0.89,7,3.88,3.93,4.2,,False
+2023-07-05,Astoria,Packaged Chocolate,0.01,0.89,7,3.88,3.92,4.19,,False
+2023-07-06,Astoria,Packaged Chocolate,0.01,0.89,7,3.88,3.94,4.22,,False
+2023-07-07,Astoria,Packaged Chocolate,0.3,0.89,7,3.88,5.99,6.56,,False
+2023-07-01,Astoria,Tea,232.22,31.65,2,73.62,538.06,786.83,,False
+2023-07-02,Astoria,Tea,234.34,31.65,2,73.62,542.29,793.18,,False
+2023-07-03,Astoria,Tea,247.15,31.65,2,73.62,567.92,831.61,,False
+2023-07-04,Astoria,Tea,219.19,31.65,2,73.62,512.01,747.74,,False
+2023-07-05,Astoria,Tea,210.57,31.65,2,73.62,494.76,721.88,,False
+2023-07-06,Astoria,Tea,196.61,31.65,2,73.62,466.84,680.0,,False
+2023-07-07,Astoria,Tea,180.6,31.65,2,73.62,434.82,631.97,,False
+2023-07-01,Hell's Kitchen,Bakery,56.55,11.8,1,19.4,75.95,140.54,2.0,False
+2023-07-02,Hell's Kitchen,Bakery,60.28,11.8,1,19.4,79.68,148.0,2.0,False
+2023-07-03,Hell's Kitchen,Bakery,62.01,11.8,1,19.4,81.42,151.47,2.0,False
+2023-07-04,Hell's Kitchen,Bakery,55.63,11.8,1,19.4,75.04,138.71,2.0,False
+2023-07-05,Hell's Kitchen,Bakery,58.94,11.8,1,19.4,78.35,145.33,2.0,False
+2023-07-06,Hell's Kitchen,Bakery,58.25,11.8,1,19.4,77.65,143.93,2.0,False
+2023-07-07,Hell's Kitchen,Bakery,71.72,11.8,1,19.4,91.12,170.87,2.0,False
+2023-07-01,Hell's Kitchen,Branded,0.01,1.18,7,5.13,5.19,5.56,,False
+2023-07-02,Hell's Kitchen,Branded,0.01,1.18,7,5.13,5.22,5.59,,False
+2023-07-03,Hell's Kitchen,Branded,0.01,1.18,7,5.13,5.18,5.55,,False
+2023-07-04,Hell's Kitchen,Branded,0.01,1.18,7,5.13,5.2,5.56,,False
+2023-07-05,Hell's Kitchen,Branded,0.01,1.18,7,5.13,5.18,5.54,,False
+2023-07-06,Hell's Kitchen,Branded,0.01,1.18,7,5.13,5.18,5.54,,False
+2023-07-07,Hell's Kitchen,Branded,0.22,1.18,7,5.13,6.67,7.24,,False
+2023-07-01,Hell's Kitchen,Coffee,265.13,32.3,2,75.14,605.39,887.41,,False
+2023-07-02,Hell's Kitchen,Coffee,263.91,32.3,2,75.14,602.95,883.75,,False
+2023-07-03,Hell's Kitchen,Coffee,259.99,32.3,2,75.14,595.11,871.98,,False
+2023-07-04,Hell's Kitchen,Coffee,268.59,32.3,2,75.14,612.31,897.79,,False
+2023-07-05,Hell's Kitchen,Coffee,272.11,32.3,2,75.14,619.36,908.35,,False
+2023-07-06,Hell's Kitchen,Coffee,267.52,32.3,2,75.14,610.17,894.58,,False
+2023-07-07,Hell's Kitchen,Coffee,266.88,32.3,2,75.14,608.9,892.67,,False
+2023-07-01,Hell's Kitchen,Coffee beans,0.16,4.67,7,20.32,21.45,23.02,,False
+2023-07-02,Hell's Kitchen,Coffee beans,0.14,4.67,7,20.32,21.28,22.82,,False
+2023-07-03,Hell's Kitchen,Coffee beans,0.09,4.67,7,20.32,20.97,22.47,,False
+2023-07-04,Hell's Kitchen,Coffee beans,0.11,4.67,7,20.32,21.1,22.62,,False
+2023-07-05,Hell's Kitchen,Coffee beans,0.25,4.67,7,20.32,22.03,23.68,,False
+2023-07-06,Hell's Kitchen,Coffee beans,0.49,4.67,7,20.32,23.76,25.65,,False
+2023-07-07,Hell's Kitchen,Coffee beans,5.16,4.67,7,20.32,56.46,63.02,,False
+2023-07-01,Hell's Kitchen,Drinking Chocolate,45.76,10.98,2,25.53,117.05,168.54,,False
+2023-07-02,Hell's Kitchen,Drinking Chocolate,47.34,10.98,2,25.53,120.21,173.29,,False
+2023-07-03,Hell's Kitchen,Drinking Chocolate,46.56,10.98,2,25.53,118.65,170.94,,False
+2023-07-04,Hell's Kitchen,Drinking Chocolate,49.66,10.98,2,25.53,124.85,180.25,,False
+2023-07-05,Hell's Kitchen,Drinking Chocolate,51.76,10.98,2,25.53,129.05,186.55,,False
+2023-07-06,Hell's Kitchen,Drinking Chocolate,48.98,10.98,2,25.53,123.5,178.22,,False
+2023-07-07,Hell's Kitchen,Drinking Chocolate,48.27,10.98,2,25.53,122.07,176.08,,False
+2023-07-01,Hell's Kitchen,Flavours,0.68,19.15,2,44.53,45.9,56.59,,False
+2023-07-02,Hell's Kitchen,Flavours,0.47,19.15,2,44.53,45.47,55.94,,False
+2023-07-03,Hell's Kitchen,Flavours,0.28,19.15,2,44.53,45.1,55.39,,False
+2023-07-04,Hell's Kitchen,Flavours,1.18,19.15,2,44.53,46.89,58.08,,False
+2023-07-05,Hell's Kitchen,Flavours,6.63,19.15,2,44.53,57.79,74.43,,False
+2023-07-06,Hell's Kitchen,Flavours,7.79,19.15,2,44.53,60.12,77.92,,False
+2023-07-07,Hell's Kitchen,Flavours,43.52,19.15,2,44.53,131.58,185.1,,False
+2023-07-01,Hell's Kitchen,Loose Tea,0.07,2.52,7,10.97,11.46,12.29,,False
+2023-07-02,Hell's Kitchen,Loose Tea,0.09,2.52,7,10.97,11.58,12.43,,False
+2023-07-03,Hell's Kitchen,Loose Tea,0.1,2.52,7,10.97,11.67,12.52,,False
+2023-07-04,Hell's Kitchen,Loose Tea,0.12,2.52,7,10.97,11.79,12.67,,False
+2023-07-05,Hell's Kitchen,Loose Tea,0.16,2.52,7,10.97,12.11,13.03,,False
+2023-07-06,Hell's Kitchen,Loose Tea,0.21,2.52,7,10.97,12.45,13.42,,False
+2023-07-07,Hell's Kitchen,Loose Tea,4.48,2.52,7,10.97,42.34,47.58,,False
+2023-07-01,Hell's Kitchen,Packaged Chocolate,0.02,1.16,7,5.07,5.17,5.54,,False
+2023-07-02,Hell's Kitchen,Packaged Chocolate,0.01,1.16,7,5.07,5.15,5.52,,False
+2023-07-03,Hell's Kitchen,Packaged Chocolate,0.01,1.16,7,5.07,5.16,5.52,,False
+2023-07-04,Hell's Kitchen,Packaged Chocolate,0.02,1.16,7,5.07,5.18,5.54,,False
+2023-07-05,Hell's Kitchen,Packaged Chocolate,0.02,1.16,7,5.07,5.22,5.59,,False
+2023-07-06,Hell's Kitchen,Packaged Chocolate,0.02,1.16,7,5.07,5.19,5.56,,False
+2023-07-07,Hell's Kitchen,Packaged Chocolate,1.65,1.16,7,5.07,16.65,18.65,,False
+2023-07-01,Hell's Kitchen,Tea,198.58,25.28,2,58.81,455.96,667.76,,False
+2023-07-02,Hell's Kitchen,Tea,201.93,25.28,2,58.81,462.66,677.8,,False
+2023-07-03,Hell's Kitchen,Tea,201.67,25.28,2,58.81,462.14,677.03,,False
+2023-07-04,Hell's Kitchen,Tea,208.18,25.28,2,58.81,475.16,696.55,,False
+2023-07-05,Hell's Kitchen,Tea,210.22,25.28,2,58.81,479.24,702.67,,False
+2023-07-06,Hell's Kitchen,Tea,201.6,25.28,2,58.81,462.01,676.83,,False
+2023-07-07,Hell's Kitchen,Tea,209.43,25.28,2,58.81,477.67,700.32,,False
+2023-07-01,Lower Manhattan,Bakery,62.06,10.42,1,17.14,79.2,148.36,2.0,False
+2023-07-02,Lower Manhattan,Bakery,61.89,10.42,1,17.14,79.03,148.03,2.0,False
+2023-07-03,Lower Manhattan,Bakery,61.96,10.42,1,17.14,79.1,148.15,2.0,False
+2023-07-04,Lower Manhattan,Bakery,64.57,10.42,1,17.14,81.7,153.37,2.0,False
+2023-07-05,Lower Manhattan,Bakery,63.39,10.42,1,17.14,80.53,151.01,2.0,False
+2023-07-06,Lower Manhattan,Bakery,65.24,10.42,1,17.14,82.38,154.72,2.0,False
+2023-07-07,Lower Manhattan,Bakery,61.63,10.42,1,17.14,78.77,147.51,2.0,False
+2023-07-01,Lower Manhattan,Branded,0.06,3.16,7,13.74,14.19,15.2,,False
+2023-07-02,Lower Manhattan,Branded,0.06,3.16,7,13.74,14.17,15.19,,False
+2023-07-03,Lower Manhattan,Branded,0.06,3.16,7,13.74,14.17,15.18,,False
+2023-07-04,Lower Manhattan,Branded,0.08,3.16,7,13.74,14.28,15.3,,False
+2023-07-05,Lower Manhattan,Branded,0.06,3.16,7,13.74,14.16,15.17,,False
+2023-07-06,Lower Manhattan,Branded,0.06,3.16,7,13.74,14.15,15.16,,False
+2023-07-07,Lower Manhattan,Branded,6.57,3.16,7,13.74,59.76,67.28,,False
+2023-07-01,Lower Manhattan,Coffee,226.9,31.19,2,72.55,526.35,769.56,,False
+2023-07-02,Lower Manhattan,Coffee,235.69,31.19,2,72.55,543.93,795.93,,False
+2023-07-03,Lower Manhattan,Coffee,221.39,31.19,2,72.55,515.34,753.03,,False
+2023-07-04,Lower Manhattan,Coffee,239.72,31.19,2,72.55,552.0,808.03,,False
+2023-07-05,Lower Manhattan,Coffee,239.15,31.19,2,72.55,550.86,806.32,,False
+2023-07-06,Lower Manhattan,Coffee,233.23,31.19,2,72.55,539.01,788.55,,False
+2023-07-07,Lower Manhattan,Coffee,237.96,31.19,2,72.55,548.47,802.74,,False
+2023-07-01,Lower Manhattan,Coffee beans,0.08,2.63,7,11.43,11.96,12.82,,False
+2023-07-02,Lower Manhattan,Coffee beans,0.09,2.63,7,11.43,12.03,12.9,,False
+2023-07-03,Lower Manhattan,Coffee beans,0.09,2.63,7,11.43,12.04,12.92,,False
+2023-07-04,Lower Manhattan,Coffee beans,0.11,2.63,7,11.43,12.17,13.06,,False
+2023-07-05,Lower Manhattan,Coffee beans,0.26,2.63,7,11.43,13.23,14.27,,False
+2023-07-06,Lower Manhattan,Coffee beans,0.19,2.63,7,11.43,12.76,13.74,,False
+2023-07-07,Lower Manhattan,Coffee beans,5.06,2.63,7,11.43,46.84,52.69,,False
+2023-07-01,Lower Manhattan,Drinking Chocolate,46.9,9.61,2,22.35,116.16,168.09,,False
+2023-07-02,Lower Manhattan,Drinking Chocolate,46.92,9.61,2,22.35,116.2,168.14,,False
+2023-07-03,Lower Manhattan,Drinking Chocolate,47.86,9.61,2,22.35,118.06,170.95,,False
+2023-07-04,Lower Manhattan,Drinking Chocolate,46.84,9.61,2,22.35,116.02,167.88,,False
+2023-07-05,Lower Manhattan,Drinking Chocolate,41.42,9.61,2,22.35,105.2,151.64,,False
+2023-07-06,Lower Manhattan,Drinking Chocolate,42.68,9.61,2,22.35,107.7,155.4,,False
+2023-07-07,Lower Manhattan,Drinking Chocolate,43.64,9.61,2,22.35,109.63,158.3,,False
+2023-07-01,Lower Manhattan,Flavours,1.1,19.2,2,44.66,46.85,57.98,,False
+2023-07-02,Lower Manhattan,Flavours,1.02,19.2,2,44.66,46.69,57.74,,False
+2023-07-03,Lower Manhattan,Flavours,1.25,19.2,2,44.66,47.16,58.45,,False
+2023-07-04,Lower Manhattan,Flavours,1.72,19.2,2,44.66,48.1,59.85,,False
+2023-07-05,Lower Manhattan,Flavours,13.67,19.2,2,44.66,72.0,95.7,,False
+2023-07-06,Lower Manhattan,Flavours,9.23,19.2,2,44.66,63.12,82.38,,False
+2023-07-07,Lower Manhattan,Flavours,17.67,19.2,2,44.66,80.0,107.7,,False
+2023-07-01,Lower Manhattan,Loose Tea,0.06,1.73,7,7.53,7.98,8.56,,False
+2023-07-02,Lower Manhattan,Loose Tea,0.07,1.73,7,7.53,7.99,8.58,,False
+2023-07-03,Lower Manhattan,Loose Tea,0.09,1.73,7,7.53,8.14,8.74,,False
+2023-07-04,Lower Manhattan,Loose Tea,0.08,1.73,7,7.53,8.12,8.72,,False
+2023-07-05,Lower Manhattan,Loose Tea,0.13,1.73,7,7.53,8.41,9.06,,False
+2023-07-06,Lower Manhattan,Loose Tea,0.09,1.73,7,7.53,8.17,8.78,,False
+2023-07-07,Lower Manhattan,Loose Tea,3.39,1.73,7,7.53,31.26,35.17,,False
+2023-07-01,Lower Manhattan,Packaged Chocolate,0.01,1.07,7,4.64,4.71,5.05,,False
+2023-07-02,Lower Manhattan,Packaged Chocolate,0.01,1.07,7,4.64,4.7,5.03,,False
+2023-07-03,Lower Manhattan,Packaged Chocolate,0.01,1.07,7,4.64,4.7,5.03,,False
+2023-07-04,Lower Manhattan,Packaged Chocolate,0.01,1.07,7,4.64,4.72,5.05,,False
+2023-07-05,Lower Manhattan,Packaged Chocolate,0.02,1.07,7,4.64,4.75,5.09,,False
+2023-07-06,Lower Manhattan,Packaged Chocolate,0.02,1.07,7,4.64,4.76,5.09,,False
+2023-07-07,Lower Manhattan,Packaged Chocolate,1.74,1.07,7,4.64,16.79,18.84,,False
+2023-07-01,Lower Manhattan,Tea,198.81,31.74,2,73.84,471.46,686.86,,False
+2023-07-02,Lower Manhattan,Tea,198.17,31.74,2,73.84,470.18,684.95,,False
+2023-07-03,Lower Manhattan,Tea,206.76,31.74,2,73.84,487.36,710.71,,False
+2023-07-04,Lower Manhattan,Tea,209.3,31.74,2,73.84,492.43,718.32,,False
+2023-07-05,Lower Manhattan,Tea,212.95,31.74,2,73.84,499.73,729.27,,False
+2023-07-06,Lower Manhattan,Tea,181.19,31.74,2,73.84,436.21,633.99,,False
+2023-07-07,Lower Manhattan,Tea,184.4,31.74,2,73.84,442.64,643.63,,False
