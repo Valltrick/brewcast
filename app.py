@@ -1183,9 +1183,9 @@ def render_header_with_selectors(
     categories: list[str] | None = None,
 ) -> None:
     if categories is not None:
-        c_title, c_loc, c_cat = st.columns([3.1, 1.05, 0.95], gap="small")
+        c_title, c_loc, c_cat = st.columns([2.35, 1.25, 1.05], gap="small")
     else:
-        c_title, c_loc = st.columns([3.8, 1.2], gap="small")
+        c_title, c_loc = st.columns([3.2, 1.3], gap="small")
         c_cat = None
 
     with c_title:
