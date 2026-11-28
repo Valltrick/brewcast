@@ -4,7 +4,7 @@
 
 ## 1. Ringkasan Produk
 
-**BrewCast** adalah *Decision Support System* (DSS) berbasis web untuk jaringan coffee shop dengan 3 cabang (Astoria, Hell's Kitchen, Lower Manhattan). Aplikasi mengubah hasil prediksi permintaan model `Ensemble_Detrend_Poisson` menjadi keputusan operasional harian: berapa stok yang harus dipesan, kapan dapur mulai persiapan, dan menu apa yang diprioritaskan.
+**BrewCast Ops** adalah *Decision Support System* (DSS) berbasis web untuk jaringan coffee shop dengan 3 cabang (Astoria, Hell's Kitchen, Lower Manhattan). Aplikasi mengubah hasil prediksi permintaan model juara gabungan kelompok `Segmented_Regime_Hybrid` (WAPE CV 18,35%) menjadi keputusan operasional harian: pencatatan kasir (POS), stok gudang real-time, berapa stok yang harus dipesan (PO), dan kapan barista mulai persiapan.
 
 **Satu kalimat:** manajer cabang membuka aplikasi, memilih cabang dan kategori, lalu langsung melihat rekomendasi stok 7 hari ke depan tanpa membuka notebook.
 
@@ -28,7 +28,7 @@
 
 | Kategori | Metrik | Target | Sumber |
 | --- | --- | --- | --- |
-| Model | WAPE rolling-origin CV | < 20% (hasil saat ini 18,73%) | `reports/comparison_all_group_models.csv` |
+| Model | WAPE rolling-origin CV | < 20% (hasil saat ini 18,35%) | `reports/comparison_all_group_models.csv` |
 | Model | Bias | Mendekati 0 (hasil saat ini −0,48 unit) | CV |
 | Bisnis (simulasi) | Fill rate Kebijakan B > Kebijakan A | Selisih positif | `backtest_simulasi.csv` |
 | Bisnis (simulasi) | Waste rate Bakery Kebijakan B < Kebijakan A | Selisih negatif | `backtest_simulasi.csv` |
@@ -143,7 +143,7 @@
 ### Aturan Model
 
 - Fitur wajib bebas *leakage*: semua lag dan rolling memakai `shift >= 7` (strategi *direct*, horizon 7 hari).
-- Aplikasi hanya memakai model juara (`Ensemble_Detrend_Poisson`). Model alternatif cepat (`Detrended_XGBoost`) disimpan sebagai cadangan.
+- Aplikasi memakai model juara #1 hasil penggabungan eksperimen 3 anggota kelompok (`Segmented_Regime_Hybrid`), dengan `Ensemble_Detrend_Poisson` dan `Detrended_XGBoost` tersedia di menu Pengaturan.
 - Prediksi negatif dipotong ke 0 sebelum dipakai untuk stok.
 
 ### Rumus yang Diimplementasikan

@@ -21,9 +21,10 @@ Menggabungkan **27 fitur bebas kebocoran (*shift >= 7*) dengan *Target Detrendin
 - **Simulasi *What-If*:** Manajer menguji tingkat layanan (*Service Level* 85%–99%, default 95% / $z=1,645$), memilih mesin model (*Primary* vs *Fast*), dan memasukkan stok gudang saat ini untuk mengunduh draf *Purchase Order* (CSV).
 
 ## Capabilities and Constraints
-- **Dua Mesin Inferensi Terlatih (`models/best_deployment_model.joblib`):**
-  1. `Ensemble_Detrend_Poisson` (Model Produksi Utama — rata-rata `Detrended_XGBoost`, `Detrended_RF`, dan `HistGB_Poisson`, WAPE **18,73% ± 1,36%**, $R^2 = 0,9438$, MAE 9,92).
-  2. `Detrended_XGBoost` (Mode Cepat — WAPE **19,17% ± 1,13%**, waktu komputasi 13-fold hanya **3,45 detik**).
+- **Tiga Mesin Inferensi Terlatih (`models/brewcast_ops_v2_bundle.joblib`):**
+  1. `Segmented_Regime_Hybrid` (Model Produksi Utama — gabungan 4 model: *Detrended XGBoost*, *Detrended RF*, dan *HistGB Poisson* pada 4 kategori padat + *HistGB Poisson* & *XGBoost Tweedie* pada 5 kategori *intermittent*, WAPE **18,35% ± 2,05%**, MAE **9,72**).
+  2. `Ensemble_Detrend_Poisson` (Alternatif Global — WAPE **18,80% ± 1,44%**).
+  3. `Detrended_XGBoost` (Mode Cepat — WAPE **19,22% ± 1,21%**).
 - **Rumus Persediaan (`src/inventory.py` & `config.yaml`):**
   - $\text{Safety Stock (SS)} = z \cdot \sigma \cdot \sqrt{L}$
   - $\text{Reorder Point (ROP)} = \hat{d} \cdot L + \text{SS}$

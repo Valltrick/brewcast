@@ -58,7 +58,7 @@ try:
 except ImportError:
     HAS_LIGHTGBM = False
 
-INTERMITTENT_CATS = {"Bakery", "Flavours", "Loose Tea", "Packaged Chocolate"}
+INTERMITTENT_CATS = {"Flavours", "Coffee beans", "Loose Tea", "Branded", "Packaged Chocolate"}
 
 RICH_NUM_COLS = [
     "t", "month", "dayofweek", "is_weekend", "day_of_month", "sin_dow", "cos_dow",
@@ -295,15 +295,15 @@ def main() -> None:
 
             if kind == "poisson":
                 m_obj = HistGradientBoostingRegressor(
-                    loss="poisson", max_iter=350, learning_rate=0.05, max_depth=6, min_samples_leaf=10, random_state=42
+                    loss="poisson", max_iter=300, learning_rate=0.05, max_depth=6, min_samples_leaf=10, random_state=42
                 )
                 m_obj.fit(X_tr, np.clip(y_tr, 0.0, None))
                 preds = np.clip(m_obj.predict(X_te), 0.0, None)
             elif kind == "tweedie":
                 m_obj = XGBRegressor(
-                    objective="reg:tweedie", tweedie_variance_power=1.35,
-                    n_estimators=350, max_depth=5, learning_rate=0.05,
-                    subsample=0.85, colsample_bytree=0.85, random_state=42, n_jobs=-1, verbosity=0
+                    objective="reg:tweedie", tweedie_variance_power=1.3,
+                    n_estimators=300, max_depth=4, learning_rate=0.04,
+                    subsample=0.85, colsample_bytree=0.85, tree_method="hist", random_state=42, n_jobs=-1, verbosity=0
                 )
                 m_obj.fit(X_tr, np.clip(y_tr, 0.0, None))
                 preds = np.clip(m_obj.predict(X_te), 0.0, None)
@@ -315,9 +315,9 @@ def main() -> None:
             else:  # detrend_xgb
                 y_res = y_tr - tr_clean["ewm_7_s7"].to_numpy(float)
                 m_obj = XGBRegressor(
-                    n_estimators=350, max_depth=4, learning_rate=0.05,
-                    subsample=0.85, colsample_bytree=0.85, reg_lambda=2.0,
-                    random_state=42, n_jobs=-1, verbosity=0
+                    n_estimators=250, max_depth=4, learning_rate=0.04,
+                    subsample=0.8, colsample_bytree=0.8, reg_alpha=1.0, reg_lambda=2.0,
+                    objective="reg:squarederror", tree_method="hist", random_state=42, n_jobs=-1, verbosity=0
                 )
                 m_obj.fit(X_tr, y_res)
                 preds = np.clip(te["ewm_7_s7"].to_numpy(float) + m_obj.predict(X_te), 0.0, None)
@@ -428,10 +428,10 @@ def main() -> None:
     y_res_full = y_full - train_full["ewm_7_s7"].to_numpy(float)
     X_fut = make_design(future_df, locations, categories)
 
-    m_dxgb = XGBRegressor(n_estimators=350, max_depth=4, learning_rate=0.05, subsample=0.85, colsample_bytree=0.85, reg_lambda=2.0, random_state=42, n_jobs=-1, verbosity=0).fit(X_full, y_res_full)
+    m_dxgb = XGBRegressor(n_estimators=250, max_depth=4, learning_rate=0.04, subsample=0.8, colsample_bytree=0.8, reg_alpha=1.0, reg_lambda=2.0, objective="reg:squarederror", tree_method="hist", random_state=42, n_jobs=-1, verbosity=0).fit(X_full, y_res_full)
     m_drf = RandomForestRegressor(n_estimators=300, max_depth=8, min_samples_leaf=5, random_state=42, n_jobs=-1).fit(X_full, y_res_full)
-    m_pois = HistGradientBoostingRegressor(loss="poisson", max_iter=350, learning_rate=0.05, max_depth=6, min_samples_leaf=10, random_state=42).fit(X_full, np.clip(y_full, 0.0, None))
-    m_twee = XGBRegressor(objective="reg:tweedie", tweedie_variance_power=1.35, n_estimators=350, max_depth=5, learning_rate=0.05, subsample=0.85, colsample_bytree=0.85, random_state=42, n_jobs=-1, verbosity=0).fit(X_full, np.clip(y_full, 0.0, None))
+    m_pois = HistGradientBoostingRegressor(loss="poisson", max_iter=300, learning_rate=0.05, max_depth=6, min_samples_leaf=10, random_state=42).fit(X_full, np.clip(y_full, 0.0, None))
+    m_twee = XGBRegressor(objective="reg:tweedie", tweedie_variance_power=1.3, n_estimators=300, max_depth=4, learning_rate=0.04, subsample=0.85, colsample_bytree=0.85, tree_method="hist", random_state=42, n_jobs=-1, verbosity=0).fit(X_full, np.clip(y_full, 0.0, None))
 
     p_dxgb = np.clip(future_df["ewm_7_s7"].to_numpy(float) + m_dxgb.predict(X_fut), 0.0, None)
     p_drf = np.clip(future_df["ewm_7_s7"].to_numpy(float) + m_drf.predict(X_fut), 0.0, None)
