@@ -1554,6 +1554,38 @@ def parse_and_append_upload(
 
 
 # =============================================================================
+# SINKRONISASI DROPDOWN CABANG & KATEGORI LINTAS SIDEBAR DAN SEMUA MENU
+# =============================================================================
+def sync_branch_state(new_branch: str) -> None:
+    """Sinkronkan pilihan cabang di sidebar, header tiap menu, dan halaman Pengaturan."""
+    st.session_state["selected_branch"] = new_branch
+    st.session_state["sb_global_branch_picker"] = new_branch
+    for k in list(st.session_state.keys()):
+        if k.startswith("hdr_loc_"):
+            st.session_state[k] = new_branch
+
+
+def sync_category_state(new_cat: str) -> None:
+    """Sinkronkan pilihan kategori di header lintas menu."""
+    st.session_state["selected_category"] = new_cat
+    for k in list(st.session_state.keys()):
+        if k.startswith("hdr_cat_"):
+            st.session_state[k] = new_cat
+
+
+def _on_branch_widget_change(widget_key: str) -> None:
+    val = st.session_state.get(widget_key)
+    if val:
+        sync_branch_state(str(val))
+
+
+def _on_category_widget_change(widget_key: str) -> None:
+    val = st.session_state.get(widget_key)
+    if val:
+        sync_category_state(str(val))
+
+
+# =============================================================================
 # HEADER FILTER INLINE (KANAN ATAS: CABANG & KATEGORI)
 # =============================================================================
 def render_header_with_selectors(
@@ -1579,20 +1611,30 @@ def render_header_with_selectors(
 
     with c_loc:
         cur_loc = st.session_state["selected_branch"]
-        loc_idx = locations.index(cur_loc) if cur_loc in locations else 0
-        picked_loc = st.selectbox("Cabang", options=locations, index=loc_idx, key=f"hdr_loc_{title}")
-        if picked_loc != cur_loc:
-            st.session_state["selected_branch"] = picked_loc
-            st.rerun()
+        loc_key = f"hdr_loc_{title}"
+        if st.session_state.get(loc_key) != cur_loc:
+            st.session_state[loc_key] = cur_loc
+        st.selectbox(
+            "Cabang",
+            options=locations,
+            key=loc_key,
+            on_change=_on_branch_widget_change,
+            args=(loc_key,),
+        )
 
     if c_cat is not None and categories is not None:
         with c_cat:
             cur_cat = st.session_state["selected_category"]
-            cat_idx = categories.index(cur_cat) if cur_cat in categories else 0
-            picked_cat = st.selectbox("Kategori", options=categories, index=cat_idx, key=f"hdr_cat_{title}")
-            if picked_cat != cur_cat:
-                st.session_state["selected_category"] = picked_cat
-                st.rerun()
+            cat_key = f"hdr_cat_{title}"
+            if st.session_state.get(cat_key) != cur_cat:
+                st.session_state[cat_key] = cur_cat
+            st.selectbox(
+                "Kategori",
+                options=categories,
+                key=cat_key,
+                on_change=_on_category_widget_change,
+                args=(cat_key,),
+            )
 
 
 # =============================================================================
@@ -3084,7 +3126,7 @@ def page_peringatan(bundle: dict, reco_all: pd.DataFrame) -> None:
                         width="stretch",
                         key=f"btn_al_{idx}_{al['category']}",
                     ):
-                        st.session_state["selected_category"] = al["category"]
+                        sync_category_state(al["category"])
                         st.session_state["nav_page"] = "Rekomendasi PO"
                         st.rerun()
 
@@ -3524,7 +3566,7 @@ def page_pengaturan(cfg: dict, bundle: dict) -> None:
             s1, s2 = st.columns(2, gap="small")
             with s1:
                 if st.button("Simpan pengaturan", type="primary", width="stretch"):
-                    st.session_state["selected_branch"] = new_branch
+                    sync_branch_state(new_branch)
                     st.session_state["settings"] = {
                         **settings,
                         "model_mode": new_model,
@@ -3609,15 +3651,15 @@ def main() -> None:
         )
         locs = bundle["locations"]
         cur_b = st.session_state["selected_branch"]
-        sb_loc = st.selectbox(
+        if st.session_state.get("sb_global_branch_picker") != cur_b:
+            st.session_state["sb_global_branch_picker"] = cur_b
+        st.selectbox(
             "Cabang aktif",
             options=locs,
-            index=locs.index(cur_b) if cur_b in locs else 0,
             key="sb_global_branch_picker",
+            on_change=_on_branch_widget_change,
+            args=("sb_global_branch_picker",),
         )
-        if sb_loc != cur_b:
-            st.session_state["selected_branch"] = sb_loc
-            st.rerun()
 
         st.markdown('<div class="ops-sidebar-divider"></div>', unsafe_allow_html=True)
 
