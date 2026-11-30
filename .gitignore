@@ -19,3 +19,11 @@ data/processed/transactions.pkl
 .DS_Store
 Thumbs.db
 ~$*
+
+# Dokumen laporan, slide, & catatan desain internal (cukup di lokal)
+*.docx
+*.pptx
+*.pdf
+DESIGN.md
+PRODUCT.md
+PRD & Rencana Deployment*
