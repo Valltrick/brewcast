@@ -1028,6 +1028,138 @@ def inject_brewcast_ops_styles() -> None:
             margin-bottom: 2px;
         }
 
+        /* Tombol Lonceng Notifikasi (Popover) di Pojok Kanan Atas Setiap Halaman */
+        .stMain [data-testid="stPopover"] > div > button,
+        .stMain [data-testid="stPopoverButton"] {
+            border-radius: 10px !important;
+            min-height: 40px !important;
+            padding: 0.42rem 0.85rem !important;
+            font-size: 0.84rem !important;
+            font-weight: 600 !important;
+            box-shadow: 0 1px 2px rgba(30, 22, 17, 0.04) !important;
+            transition: background-color 0.16s ease-out, border-color 0.16s ease-out, transform 0.16s ease-out !important;
+        }
+        .stMain .stVerticalBlock:has(> .stElementContainer .ops-bell-crit) [data-testid="stPopover"] button,
+        .stMain [data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .ops-bell-crit) [data-testid="stPopover"] button {
+            background-color: #FBEAE3 !important;
+            border: 1px solid #E5B29D !important;
+            color: #8B2618 !important;
+        }
+        .stMain .stVerticalBlock:has(> .stElementContainer .ops-bell-crit) [data-testid="stPopover"] button *,
+        .stMain [data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .ops-bell-crit) [data-testid="stPopover"] button * {
+            color: #8B2618 !important;
+            font-weight: 600 !important;
+        }
+        .stMain .stVerticalBlock:has(> .stElementContainer .ops-bell-crit) [data-testid="stPopover"] button:hover,
+        .stMain [data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .ops-bell-crit) [data-testid="stPopover"] button:hover {
+            background-color: #F7DDD2 !important;
+            border-color: #D4957C !important;
+        }
+
+        .stMain .stVerticalBlock:has(> .stElementContainer .ops-bell-warn) [data-testid="stPopover"] button,
+        .stMain [data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .ops-bell-warn) [data-testid="stPopover"] button {
+            background-color: #FBF0D1 !important;
+            border: 1px solid #E2C887 !important;
+            color: #7D5817 !important;
+        }
+        .stMain .stVerticalBlock:has(> .stElementContainer .ops-bell-warn) [data-testid="stPopover"] button *,
+        .stMain [data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .ops-bell-warn) [data-testid="stPopover"] button * {
+            color: #7D5817 !important;
+            font-weight: 600 !important;
+        }
+
+        .stMain .stVerticalBlock:has(> .stElementContainer .ops-bell-safe) [data-testid="stPopover"] button,
+        .stMain [data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .ops-bell-safe) [data-testid="stPopover"] button {
+            background-color: #FFFFFF !important;
+            border: 1px solid #C5E0D9 !important;
+            color: #1B5E55 !important;
+        }
+        .stMain .stVerticalBlock:has(> .stElementContainer .ops-bell-safe) [data-testid="stPopover"] button *,
+        .stMain [data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .ops-bell-safe) [data-testid="stPopover"] button * {
+            color: #1B5E55 !important;
+            font-weight: 600 !important;
+        }
+        .stMain .stVerticalBlock:has(> .stElementContainer .ops-bell-safe) [data-testid="stPopover"] button:hover,
+        .stMain [data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .ops-bell-safe) [data-testid="stPopover"] button:hover {
+            background-color: #F2FAF8 !important;
+            border-color: #9ECAC0 !important;
+        }
+
+        /* Kotak Popover Melayang saat Lonceng Peringatan Diklik */
+        [data-testid="stPopoverBody"] {
+            background-color: #FFFFFF !important;
+            border: 1px solid #E2D5C5 !important;
+            border-radius: 14px !important;
+            box-shadow: 0 16px 36px -8px rgba(30, 22, 17, 0.24) !important;
+            min-width: 365px !important;
+            max-width: 415px !important;
+            padding: 14px 16px !important;
+        }
+        [data-testid="stPopoverBody"] .stButton > button[kind="primary"] {
+            background-color: var(--brand-espresso) !important;
+            color: #FFFFFF !important;
+            border: 1px solid var(--brand-espresso) !important;
+            border-radius: 9px !important;
+            font-weight: 600 !important;
+            font-size: 0.84rem !important;
+            min-height: 38px !important;
+            box-shadow: none !important;
+        }
+        [data-testid="stPopoverBody"] .stButton > button[kind="primary"] * {
+            color: #FFFFFF !important;
+        }
+        [data-testid="stPopoverBody"] .stButton > button[kind="primary"]:hover {
+            background-color: var(--brand-espresso-hover) !important;
+        }
+        .ops-pop-hdr {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #EFE7DC;
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: #1E1611;
+        }
+        .ops-pop-item {
+            background-color: #FCF9F5;
+            border: 1px solid #EDE3D6;
+            border-radius: 10px;
+            padding: 10px 12px;
+            margin-bottom: 8px;
+        }
+        .ops-pop-item-title {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #1E1611;
+            margin: 4px 0 3px 0;
+        }
+        .ops-pop-item-desc {
+            font-size: 0.79rem;
+            color: #5C4F43;
+            line-height: 1.45;
+        }
+        .ops-pop-empty {
+            background-color: #F3FAF8;
+            border: 1px solid #CDE5DF;
+            border-radius: 10px;
+            padding: 12px 14px;
+            font-size: 0.82rem;
+            color: #1B5E55;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+        .ops-pop-foot {
+            margin-top: 10px;
+            padding-top: 9px;
+            border-top: 1px solid #EFE7DC;
+            font-size: 0.75rem;
+            color: #7A6D60;
+            line-height: 1.45;
+        }
+
         /* Baris tabel: sorotan halus saat kursor lewat */
         .ops-table tbody tr {
             transition: background-color 0.14s ease-out;
@@ -1586,8 +1718,95 @@ def _on_category_widget_change(widget_key: str) -> None:
 
 
 # =============================================================================
-# HEADER FILTER INLINE (KANAN ATAS: CABANG & KATEGORI)
+# HEADER HALAMAN + LONCENG NOTIFIKASI POPOVER DI POJOK KANAN ATAS
 # =============================================================================
+def render_alert_bell_popover(page_tag: str, align_with_select: bool = False) -> None:
+    """Tampilkan tombol lonceng peringatan stok di pojok kanan atas beserta popup detailnya."""
+    branch = st.session_state["selected_branch"]
+    alerts: list[dict] = st.session_state.get("_current_branch_alerts", [])
+    shelf_b = st.session_state["settings"]["shelf_life_bakery"]
+    n_al = len(alerts)
+    has_crit = any(a["severity"] == "Kritis" for a in alerts)
+
+    if has_crit:
+        bell_cls = "ops-bell-crit"
+        bell_lbl = f"{n_al} Peringatan"
+        bell_icon = ":material/notifications_active:"
+        hdr_pill = f'<span class="ops-pill ops-pill-coral">{n_al} perlu tindakan</span>'
+    elif n_al > 0:
+        bell_cls = "ops-bell-warn"
+        bell_lbl = f"{n_al} Peringatan"
+        bell_icon = ":material/notifications_active:"
+        hdr_pill = f'<span class="ops-pill ops-pill-amber">{n_al} mulai tipis</span>'
+    else:
+        bell_cls = "ops-bell-safe"
+        bell_lbl = "Stok aman"
+        bell_icon = ":material/notifications:"
+        hdr_pill = '<span class="ops-pill ops-pill-teal">Semua aman</span>'
+
+    spacer_px = 22 if align_with_select else 2
+    st.markdown(
+        f'<div class="{bell_cls}" style="height:{spacer_px}px;"></div>',
+        unsafe_allow_html=True,
+    )
+    with st.popover(bell_lbl, icon=bell_icon, width="stretch"):
+        st.markdown(
+            f'<div class="ops-pop-hdr"><span>Peringatan stok · {html.escape(branch)}</span>{hdr_pill}</div>',
+            unsafe_allow_html=True,
+        )
+        if not alerts:
+            st.markdown(
+                f'<div class="ops-pop-empty"><b>Semua 9 kategori produk aman</b><br>'
+                f'Belum ada barang di cabang {html.escape(branch)} yang turun melewati batas aman stok saat ini.</div>',
+                unsafe_allow_html=True,
+            )
+        else:
+            for idx, al in enumerate(alerts):
+                pill_cls = "ops-pill-coral" if al["severity"] == "Kritis" else "ops-pill-amber"
+                st.markdown(
+                    f"""
+                    <div class="ops-pop-item">
+                        <span class="ops-pill {pill_cls}">{html.escape(al['severity'])}</span>
+                        <div class="ops-pop-item-title">{html.escape(al['title'])}</div>
+                        <div class="ops-pop-item-desc">{html.escape(al['desc'])}</div>
+                    </div>
+                    """,
+                    unsafe_allow_html=True,
+                )
+                if st.button(
+                    f"Pesan {al['category']} sekarang →",
+                    type="primary",
+                    width="stretch",
+                    key=f"pop_al_{page_tag}_{idx}_{al['category']}",
+                ):
+                    sync_category_state(al["category"])
+                    st.session_state["nav_page"] = "Rekomendasi PO"
+                    st.rerun()
+
+        st.markdown(
+            f'<div class="ops-pop-foot">'
+            f'<b>Catatan penjagaan:</b> Roti <i>Bakery</i> dibatasi maks. {shelf_b} hari jualan agar selalu segar · '
+            f'5 barang kemasan sebaiknya dicek fisik di rak sebelum pesan banyak.'
+            f"</div>",
+            unsafe_allow_html=True,
+        )
+
+
+def render_page_header(title: str, subtitle: str) -> None:
+    """Header halaman dengan judul di kiri dan lonceng peringatan di pojok kanan atas."""
+    c_title, c_bell = st.columns([3.85, 0.95], gap="small")
+    with c_title:
+        st.markdown(
+            f"""
+            <div class="ops-page-title">{html.escape(title)}</div>
+            <div class="ops-page-sub">{html.escape(subtitle)}</div>
+            """,
+            unsafe_allow_html=True,
+        )
+    with c_bell:
+        render_alert_bell_popover(page_tag=title, align_with_select=False)
+
+
 def render_header_with_selectors(
     title: str,
     subtitle: str,
@@ -1595,9 +1814,9 @@ def render_header_with_selectors(
     categories: list[str] | None = None,
 ) -> None:
     if categories is not None:
-        c_title, c_loc, c_cat = st.columns([2.35, 1.25, 1.05], gap="small")
+        c_title, c_loc, c_cat, c_bell = st.columns([2.10, 1.08, 0.96, 0.88], gap="small")
     else:
-        c_title, c_loc = st.columns([3.2, 1.3], gap="small")
+        c_title, c_loc, c_bell = st.columns([2.65, 1.15, 0.92], gap="small")
         c_cat = None
 
     with c_title:
@@ -1636,6 +1855,9 @@ def render_header_with_selectors(
                 args=(cat_key,),
             )
 
+    with c_bell:
+        render_alert_bell_popover(page_tag=title, align_with_select=True)
+
 
 # =============================================================================
 # HALAMAN BARU: KASIR (POS) — TRANSAKSI HARIAN -> POTONG STOK -> LIVE ML
@@ -1673,12 +1895,9 @@ def page_kasir_pos(cfg: dict, bundle: dict, reco_all: pd.DataFrame) -> None:
     d_min = pd.Timestamp(reco_all["date"].min())
     d_max = pd.Timestamp(reco_all["date"].max())
 
-    st.markdown(
-        f"""
-        <div class="ops-page-title">Kasir cabang (Point of Sale)</div>
-        <div class="ops-page-sub">Tanggal jualan {fmt_full_day_date(pos_date)} · {html.escape(branch)} · Otomatis memotong stok gudang &amp; memperbarui saran belanja</div>
-        """,
-        unsafe_allow_html=True,
+    render_page_header(
+        "Kasir cabang (Point of Sale)",
+        f"Tanggal jualan {fmt_full_day_date(pos_date)} · {branch} · Otomatis memotong stok gudang & memperbarui saran belanja",
     )
 
     branch_receipts = [r for r in st.session_state["pos_receipts"] if r["branch"] == branch and r["date"] == str(pos_date.date())]
@@ -2036,12 +2255,9 @@ HUMAN_INSIGHT_ICON = (
 # HALAMAN 1: UNGGAH DATA PENJUALAN
 # =============================================================================
 def page_unggah_data(cfg: dict, bundle: dict, reco_all: pd.DataFrame) -> None:
-    st.markdown(
-        """
-        <div class="ops-page-title">Unggah catatan penjualan</div>
-        <div class="ops-page-sub">Tambahkan file penjualan terbaru (Excel atau CSV) supaya sistem otomatis memperbarui perkiraan stok 7 hari ke depan</div>
-        """,
-        unsafe_allow_html=True,
+    render_page_header(
+        "Unggah catatan penjualan",
+        "Tambahkan file penjualan terbaru (Excel atau CSV) supaya sistem otomatis memperbarui perkiraan stok 7 hari ke depan",
     )
 
     grid: pd.DataFrame = st.session_state["active_grid"]
@@ -3151,12 +3367,9 @@ def page_peringatan(bundle: dict, reco_all: pd.DataFrame) -> None:
 # HALAMAN 6: RINGKASAN AREA DAN KINERJA MODEL (RAMAH PEMULA & MANAJEMEN PUSAT)
 # =============================================================================
 def page_ringkasan_area(bundle: dict, reco_all: pd.DataFrame) -> None:
-    st.markdown(
-        """
-        <div class="ops-page-title">Ringkasan seluruh cabang (Pusat / HQ)</div>
-        <div class="ops-page-sub">Pantauan stok 3 cabang saat ini &amp; bukti perbandingan cara tebak manual vs sistem otomatis BrewCast</div>
-        """,
-        unsafe_allow_html=True,
+    render_page_header(
+        "Ringkasan seluruh cabang (Pusat / HQ)",
+        "Pantauan stok 3 cabang saat ini & bukti perbandingan cara tebak manual vs sistem otomatis BrewCast",
     )
 
     # Tabel Pantauan Operasional Live 3 Cabang (HQ Multi-Store View)
@@ -3473,12 +3686,9 @@ def page_ringkasan_area(bundle: dict, reco_all: pd.DataFrame) -> None:
 # HALAMAN 7: PENGATURAN OPERASIONAL & PARAMETER ASUMSI
 # =============================================================================
 def page_pengaturan(cfg: dict, bundle: dict) -> None:
-    st.markdown(
-        """
-        <div class="ops-page-title">Pengaturan toko</div>
-        <div class="ops-page-sub">Atur target ketersediaan stok untuk pelanggan, kecepatan pelayanan barista, nama pemasok, dan lama pengiriman barang</div>
-        """,
-        unsafe_allow_html=True,
+    render_page_header(
+        "Pengaturan toko",
+        "Atur target ketersediaan stok untuk pelanggan, kecepatan pelayanan barista, nama pemasok, dan lama pengiriman barang",
     )
 
     settings = st.session_state["settings"]
@@ -3615,17 +3825,16 @@ def main() -> None:
         st.session_state["settings"],
         st.session_state["opening_stock"],
     )
-    n_alerts = len(branch_alerts)
+    st.session_state["_current_branch_alerts"] = branch_alerts
 
     # =========================================================================
-    # SIDEBAR NAVIGASI MULTI-CABANG BREWCAST OPS (8 HALAMAN + SWITCHER TOKO)
+    # SIDEBAR NAVIGASI MULTI-CABANG BREWCAST OPS (7 MENU UTAMA + SWITCHER TOKO)
     # =========================================================================
     nav_items = [
         ("Kasir (POS)", "Kasir (POS)", ":material/point_of_sale:"),
         ("Stok & gudang", "Stok & gudang", ":material/inventory_2:"),
         ("Persiapan harian", "Persiapan harian", ":material/schedule:"),
         ("Rekomendasi PO", "Rekomendasi PO", ":material/local_shipping:"),
-        ("Peringatan", f"Peringatan ({n_alerts})" if n_alerts > 0 else "Peringatan", ":material/notifications:"),
         ("Unggah data", "Unggah data", ":material/upload_file:"),
         ("Ringkasan area", "Ringkasan area (HQ)", ":material/monitoring:"),
         ("Pengaturan", "Pengaturan", ":material/settings:"),
@@ -3695,10 +3904,8 @@ def main() -> None:
         page_persiapan_harian(bundle, base_data, reco_all)
     elif active_page == "Stok & gudang":
         page_stok_pembuka(bundle, reco_all)
-    elif active_page == "Rekomendasi PO":
+    elif active_page in ("Rekomendasi PO", "Peringatan"):
         page_rekomendasi_po(bundle, reco_all)
-    elif active_page == "Peringatan":
-        page_peringatan(bundle, reco_all)
     elif active_page == "Ringkasan area":
         page_ringkasan_area(bundle, reco_all)
     else:
