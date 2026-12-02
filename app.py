@@ -877,155 +877,10 @@ def inject_brewcast_ops_styles() -> None:
             box-shadow: 0 8px 20px -8px rgba(60, 38, 22, 0.45);
         }
 
-        /* Kartu aksen PO: aksen lingkaran halus tanpa overflow hidden agar tooltip ? tampil utuh */
+        /* Kartu aksen PO: aksen lingkaran halus */
         .ops-kpi-card-accent {
             position: relative;
             background-image: radial-gradient(circle at 104% 112%, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.08) 44px, transparent 45px);
-        }
-
-        /* Ikon bantuan (?) ramah pemula dengan balon penjelasan bahasa sehari-hari */
-        .ops-tip {
-            position: relative;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 16px;
-            height: 16px;
-            border-radius: 999px;
-            border: 1px solid #C6B6A4;
-            background-color: #FAF6F0;
-            color: #6B5848;
-            font-size: 0.68rem;
-            font-weight: 700;
-            line-height: 1;
-            margin-left: 5px;
-            cursor: help;
-            vertical-align: middle;
-            outline: none;
-        }
-        .ops-kpi-card-accent .ops-tip {
-            border-color: rgba(255, 255, 255, 0.42);
-            background-color: rgba(255, 255, 255, 0.12);
-            color: #FAF6F0;
-        }
-        .ops-tip::after {
-            content: attr(data-tip);
-            position: absolute;
-            bottom: calc(100% + 8px);
-            left: 50%;
-            transform: translateX(-50%) translateY(4px);
-            width: 245px;
-            padding: 9px 12px;
-            border-radius: 10px;
-            background-color: #231812;
-            color: #FAF6F0;
-            font-size: 0.75rem;
-            font-weight: 400;
-            line-height: 1.45;
-            text-align: left;
-            white-space: normal;
-            box-shadow: 0 10px 24px -6px rgba(30, 22, 17, 0.34);
-            opacity: 0;
-            visibility: hidden;
-            pointer-events: none;
-            transition: opacity 0.16s ease-out, transform 0.16s ease-out;
-            z-index: 250;
-        }
-        .ops-tip:hover::after,
-        .ops-tip:focus-visible::after {
-            opacity: 1;
-            visibility: visible;
-            transform: translateX(-50%) translateY(0);
-        }
-
-        /* Petunjuk arah metrik seperti (↓ makin kecil makin bagus) */
-        .ops-dir-cue {
-            display: block;
-            font-size: 0.72rem;
-            font-weight: 500;
-            color: #7A6D60;
-            margin-top: 2px;
-        }
-        .ops-kpi-card-accent .ops-dir-cue {
-            color: #E2D1C0;
-        }
-
-        /* Kotak Kesimpulan Bahasa Manusia (tanpa border samping sepihak, sesuai palet kopi hangat) */
-        .ops-human-summary {
-            background-color: #FAF5ED;
-            border: 1px solid #E2D4C1;
-            border-radius: 12px;
-            padding: 13px 18px;
-            display: flex;
-            align-items: flex-start;
-            gap: 13px;
-            margin-bottom: 16px;
-        }
-        .ops-human-icon {
-            width: 30px;
-            height: 30px;
-            border-radius: 9px;
-            background-color: #EFE4D4;
-            color: #5E3A22;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            margin-top: 1px;
-        }
-        .ops-human-body {
-            font-size: 0.85rem;
-            color: #2C221C;
-            line-height: 1.55;
-        }
-        .ops-human-body b {
-            color: #1E1611;
-        }
-
-        /* Menu lipat (expander) Panduan Pemula selaras kartu BrewCast */
-        .stMain [data-testid="stExpander"] {
-            background-color: #FFFFFF !important;
-            border: 1px solid var(--border-card) !important;
-            border-radius: 12px !important;
-            margin-top: 10px !important;
-            overflow: hidden !important;
-        }
-        .stMain [data-testid="stExpander"] details {
-            border: none !important;
-        }
-        .stMain [data-testid="stExpander"] summary {
-            padding: 12px 18px !important;
-            font-weight: 600 !important;
-            color: #3A2416 !important;
-            background-color: #FDFBF8 !important;
-            border-bottom: none !important;
-        }
-        .stMain [data-testid="stExpander"] details[open] > summary {
-            border-bottom: 1px solid #EDE5DA !important;
-        }
-        .stMain [data-testid="stExpander"] summary p {
-            font-size: 0.88rem !important;
-            font-weight: 600 !important;
-            color: #3A2416 !important;
-        }
-        .ops-glossary-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 12px 20px;
-            padding: 4px 2px 6px 2px;
-            font-size: 0.84rem;
-            color: #2C221C;
-            line-height: 1.55;
-        }
-        @media (max-width: 768px) {
-            .ops-glossary-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-        .ops-glossary-item > b:first-child {
-            color: #5E3A22;
-            display: block;
-            margin-bottom: 2px;
         }
 
         /* Tombol Lonceng Notifikasi (Popover) di Pojok Kanan Atas Setiap Halaman */
@@ -1724,7 +1579,6 @@ def render_alert_bell_popover(page_tag: str, align_with_select: bool = False) ->
     """Tampilkan tombol lonceng peringatan stok di pojok kanan atas beserta popup detailnya."""
     branch = st.session_state["selected_branch"]
     alerts: list[dict] = st.session_state.get("_current_branch_alerts", [])
-    shelf_b = st.session_state["settings"]["shelf_life_bakery"]
     n_al = len(alerts)
     has_crit = any(a["severity"] == "Kritis" for a in alerts)
 
@@ -1751,13 +1605,13 @@ def render_alert_bell_popover(page_tag: str, align_with_select: bool = False) ->
     )
     with st.popover(bell_lbl, icon=bell_icon, width="stretch"):
         st.markdown(
-            f'<div class="ops-pop-hdr"><span>Peringatan stok · {html.escape(branch)}</span>{hdr_pill}</div>',
+            f'<div class="ops-pop-hdr"><span>Notifikasi stok · {html.escape(branch)}</span>{hdr_pill}</div>',
             unsafe_allow_html=True,
         )
         if not alerts:
             st.markdown(
-                f'<div class="ops-pop-empty"><b>Semua 9 kategori produk aman</b><br>'
-                f'Belum ada barang di cabang {html.escape(branch)} yang turun melewati batas aman stok saat ini.</div>',
+                f'<div class="ops-pop-empty"><b>Seluruh 9 kategori produk aman</b><br>'
+                f'Tidak ada stok di cabang {html.escape(branch)} yang berada di bawah Reorder Point saat ini.</div>',
                 unsafe_allow_html=True,
             )
         else:
@@ -1774,7 +1628,7 @@ def render_alert_bell_popover(page_tag: str, align_with_select: bool = False) ->
                     unsafe_allow_html=True,
                 )
                 if st.button(
-                    f"Pesan {al['category']} sekarang →",
+                    f"Buat PO {al['category']} →",
                     type="primary",
                     width="stretch",
                     key=f"pop_al_{page_tag}_{idx}_{al['category']}",
@@ -1782,14 +1636,6 @@ def render_alert_bell_popover(page_tag: str, align_with_select: bool = False) ->
                     sync_category_state(al["category"])
                     st.session_state["nav_page"] = "Rekomendasi PO"
                     st.rerun()
-
-        st.markdown(
-            f'<div class="ops-pop-foot">'
-            f'<b>Catatan penjagaan:</b> Roti <i>Bakery</i> dibatasi maks. {shelf_b} hari jualan agar selalu segar · '
-            f'5 barang kemasan sebaiknya dicek fisik di rak sebelum pesan banyak.'
-            f"</div>",
-            unsafe_allow_html=True,
-        )
 
 
 def render_page_header(title: str, subtitle: str) -> None:
@@ -1930,7 +1776,7 @@ def page_kasir_pos(cfg: dict, bundle: dict, reco_all: pd.DataFrame) -> None:
                 <div class="ops-kpi-sub">Sesuai daftar harga menu asli toko</div>
             </div>
             <div class="ops-kpi-card-accent">
-                <div class="ops-kpi-lbl">Periode perkiraan stok <span class="ops-tip" tabindex="0" data-tip="Rentang 7 hari ke depan yang sedang dihitung kebutuhan stoknya oleh sistem.">?</span></div>
+                <div class="ops-kpi-lbl">Periode proyeksi stok</div>
                 <div class="ops-kpi-val" style="font-size:1.42rem;">{fmt_window_range(d_min, d_max)}</div>
                 <div class="ops-kpi-sub">{ml_badge_sub}</div>
             </div>
@@ -2241,23 +2087,13 @@ def page_kasir_pos(cfg: dict, bundle: dict, reco_all: pd.DataFrame) -> None:
                 st.rerun()
 
 
-HUMAN_INSIGHT_ICON = (
-    '<div class="ops-human-icon" aria-hidden="true">'
-    '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
-    'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
-    '<path d="M9 18h6"/><path d="M10 22h4"/>'
-    '<path d="M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.4 1 2.3h6c0-.9.3-1.7 1-2.3A7 7 0 0 0 12 2z"/>'
-    "</svg></div>"
-)
-
-
 # =============================================================================
 # HALAMAN 1: UNGGAH DATA PENJUALAN
 # =============================================================================
 def page_unggah_data(cfg: dict, bundle: dict, reco_all: pd.DataFrame) -> None:
     render_page_header(
-        "Unggah catatan penjualan",
-        "Tambahkan file penjualan terbaru (Excel atau CSV) supaya sistem otomatis memperbarui perkiraan stok 7 hari ke depan",
+        "Impor data transaksi",
+        "Sinkronisasi berkas transaksi harian (Excel / CSV) untuk memperbarui proyeksi kebutuhan stok 7 hari",
     )
 
     grid: pd.DataFrame = st.session_state["active_grid"]
@@ -2269,11 +2105,11 @@ def page_unggah_data(cfg: dict, bundle: dict, reco_all: pd.DataFrame) -> None:
     pred_min = pd.Timestamp(reco_all["date"].min())
     pred_max = pd.Timestamp(reco_all["date"].max())
 
-    col_left, col_right = st.columns([1.85, 1.0], gap="medium")
+    col_left, col_right = st.columns([1.65, 1.0], gap="medium")
 
     with col_left:
         with st.container(border=True):
-            st.markdown('<div class="ops-card-title">File catatan transaksi toko</div>', unsafe_allow_html=True)
+            st.markdown('<div class="ops-card-title">Unggah berkas transaksi</div>', unsafe_allow_html=True)
             uploaded = st.file_uploader(
                 "Unggah CSV/Excel",
                 type=["csv", "xlsx", "xls"],
@@ -2282,7 +2118,7 @@ def page_unggah_data(cfg: dict, bundle: dict, reco_all: pd.DataFrame) -> None:
             )
             if uploaded is not None and st.session_state.get("last_uploaded_name") != uploaded.name:
                 try:
-                    with st.spinner("Memeriksa isi file transaksi & memperbarui perkiraan 7 hari..."):
+                    with st.spinner("Memvalidasi data transaksi & memperbarui proyeksi 7 hari..."):
                         new_grid, new_meta = parse_and_append_upload(
                             uploaded.getvalue(), uploaded.name, cfg, grid
                         )
@@ -2310,39 +2146,39 @@ def page_unggah_data(cfg: dict, bundle: dict, reco_all: pd.DataFrame) -> None:
                     st.error(str(exc))
 
             st.markdown(
-                '<div class="ops-footnote">Data baru langsung disambungkan ke riwayat lama tanpa menghapus catatan sebelumnya. Nota yang tercatat ganda otomatis diabaikan.</div>',
+                '<div class="ops-footnote">Transaksi baru digabungkan ke riwayat yang ada secara otomatis. ID transaksi duplikat diabaikan.</div>',
                 unsafe_allow_html=True,
             )
 
         with st.container(border=True):
-            st.markdown('<div class="ops-card-title">Pengecekan kelengkapan file</div>', unsafe_allow_html=True)
+            st.markdown('<div class="ops-card-title">Status validasi dataset</div>', unsafe_allow_html=True)
             chk_cols_ok = meta["n_cols"] >= 4
             chk_days_ok = n_days >= 28
             chk_gap_ok = not meta["has_gap"]
             checks = [
                 (
-                    f"Kolom wajib lengkap ({meta['n_cols']} kolom terbaca)",
-                    "Aman" if chk_cols_ok else "Periksa",
+                    f"Skema kolom wajib ({meta['n_cols']} kolom terdeteksi)",
+                    "Valid" if chk_cols_ok else "Periksa",
                     "ops-pill-teal" if chk_cols_ok else "ops-pill-amber",
                 ),
                 (
-                    f"Tidak ada nomor struk ganda ({fmt_int(meta['n_dups'])} duplikat)",
-                    "Aman",
+                    f"Pemeriksaan duplikasi ID transaksi ({fmt_int(meta['n_dups'])} duplikat)",
+                    "Valid",
                     "ops-pill-teal",
                 ),
                 (
-                    f"Panjang riwayat cukup ({fmt_int(n_days)} hari, minimal 28 hari)",
-                    "Aman" if chk_days_ok else "Kurang",
+                    f"Cakupan riwayat historis ({fmt_int(n_days)} hari, min. 28 hari)",
+                    "Valid" if chk_days_ok else "Kurang",
                     "ops-pill-teal" if chk_days_ok else "ops-pill-coral",
                 ),
                 (
-                    f"Tanggal berurutan sampai {fmt_med_date(last_hist_date)}",
-                    "Aman" if chk_gap_ok else "Ada tanggal kosong",
+                    f"Kontinuitas tanggal s.d. {fmt_med_date(last_hist_date)}",
+                    "Lengkap" if chk_gap_ok else "Terdapat celah",
                     "ops-pill-teal" if chk_gap_ok else "ops-pill-amber",
                 ),
                 (
-                    f"Rekap 3 cabang × 9 kategori produk tersusun rapi ({fmt_int(n_grid)} baris harian)",
-                    "Aman",
+                    f"Agregasi panel 3 cabang × 9 kategori ({fmt_int(n_grid)} baris)",
+                    "Siap",
                     "ops-pill-teal",
                 ),
             ]
@@ -2353,42 +2189,20 @@ def page_unggah_data(cfg: dict, bundle: dict, reco_all: pd.DataFrame) -> None:
             )
             st.markdown(rows_html, unsafe_allow_html=True)
 
-        with st.container(border=True):
-            st.markdown('<div class="ops-card-title">Tahapan hitung otomatis di balik layar</div>', unsafe_allow_html=True)
-            steps = [
-                ("1.", "Merapikan rekap penjualan harian tiap cabang dan kategori produk", "Selesai", "ops-pill-teal"),
-                ("2.", "Membaca pola hari ramai, akhir pekan, dan tren mingguan", "Selesai", "ops-pill-teal"),
-                ("3.", "Mempelajari kebiasaan beli pelanggan dari data terbaru", "Selesai", "ops-pill-teal"),
-                ("4.", "Menghitung perkiraan laku 7 hari ke depan", "Selesai", "ops-pill-teal"),
-                ("5.", "Menyiapkan batas aman stok dan saran jumlah belanja (PO)", "Selesai", "ops-pill-teal"),
-            ]
-            steps_html = "".join(
-                f'<div class="ops-list-row"><span><b>{num}</b> {txt}</span>'
-                f'<span class="ops-pill {cls}">{st_lbl}</span></div>'
-                for num, txt, st_lbl, cls in steps
-            )
-            st.markdown(steps_html, unsafe_allow_html=True)
-
     with col_right:
         with st.container(border=True):
-            st.markdown('<div class="ops-card-title" style="margin-bottom:8px;">Periode perkiraan aktif</div>', unsafe_allow_html=True)
+            st.markdown('<div class="ops-card-title" style="margin-bottom:8px;">Jendela proyeksi aktif</div>', unsafe_allow_html=True)
             st.markdown(
                 f"""
-                <div class="ops-kv-row"><span class="ops-kv-label">Catatan jualan terakhir</span><span class="ops-kv-val">{fmt_med_date(last_hist_date)}</span></div>
-                <div class="ops-kv-row"><span class="ops-kv-label">Perkiraan 7 hari</span><span class="ops-kv-val">{fmt_window_range(pred_min, pred_max)}</span></div>
-                <div class="ops-kv-row"><span class="ops-kv-label">Cakupan hitung</span><span class="ops-kv-val">3 cabang × 9 kategori</span></div>
-                <div class="ops-footnote">Setiap kali data baru masuk, perkiraan otomatis bergeser 7 hari ke depan dari tanggal terakhir.</div>
+                <div class="ops-kv-row"><span class="ops-kv-label">Data aktual terakhir</span><span class="ops-kv-val">{fmt_med_date(last_hist_date)}</span></div>
+                <div class="ops-kv-row"><span class="ops-kv-label">Horizon proyeksi</span><span class="ops-kv-val">{fmt_window_range(pred_min, pred_max)}</span></div>
+                <div class="ops-kv-row"><span class="ops-kv-label">Cakupan seri</span><span class="ops-kv-val">3 cabang × 9 kategori</span></div>
                 """,
                 unsafe_allow_html=True,
             )
 
         with st.container(border=True):
             model_name = st.session_state["settings"]["model_mode"]
-            human_model_labels = {
-                "Segmented Regime Hybrid": "Gabungan produk laris & jarang",
-                "Ensemble Detrend Poisson": "Gabungan tren mingguan",
-                "Detrended XGBoost": "Fokus tren utama",
-            }
             wape_map = {
                 "Segmented Regime Hybrid": 18.35,
                 "Ensemble Detrend Poisson": 18.80,
@@ -2396,21 +2210,18 @@ def page_unggah_data(cfg: dict, bundle: dict, reco_all: pd.DataFrame) -> None:
             }
             wape_val = wape_map.get(model_name, 18.35)
             acc_est = 100.0 - wape_val
-            st.markdown('<div class="ops-card-title" style="margin-bottom:8px;">Tingkat ketepatan sistem</div>', unsafe_allow_html=True)
+            st.markdown('<div class="ops-card-title" style="margin-bottom:8px;">Mesin peramalan aktif</div>', unsafe_allow_html=True)
             st.markdown(
                 f"""
-                <div class="ops-kv-row"><span class="ops-kv-label">Cara hitung</span><span class="ops-kv-val">{html.escape(human_model_labels.get(model_name, model_name))}</span></div>
-                <div class="ops-kv-row"><span class="ops-kv-label">Rata-rata selisih tebakan <span class="ops-tip" tabindex="0" data-tip="Dalam istilah statistik disebut WAPE CV ({html.escape(model_name)}). Makin kecil persennya makin akurat; di bawah 20% berarti sudah baik untuk perencanaan stok toko.">?</span></span><span class="ops-kv-val">{fmt_dec(wape_val, 2)}%</span></div>
-                <div class="ops-kv-row"><span class="ops-kv-label">Perkiraan ketepatan</span><span class="ops-kv-val">± {fmt_dec(acc_est, 1)}%</span></div>
-                <div class="ops-footnote" style="margin-bottom:12px;">Selisih tebakan makin kecil artinya makin bagus. Sistem juga otomatis menyiapkan stok cadangan kalau pembeli mendadak ramai.</div>
+                <div class="ops-kv-row"><span class="ops-kv-label">Model aktif</span><span class="ops-kv-val">{html.escape(model_name)}</span></div>
+                <div class="ops-kv-row"><span class="ops-kv-label">WAPE validasi</span><span class="ops-kv-val">{fmt_dec(wape_val, 2)}%</span></div>
+                <div class="ops-kv-row"><span class="ops-kv-label">Akurasi volume</span><span class="ops-kv-val">{fmt_dec(acc_est, 1)}%</span></div>
                 """,
                 unsafe_allow_html=True,
             )
-            if st.button("Cek ulang ketepatan sistem", type="secondary", width="stretch", key="btn_rerun_cv"):
-                st.toast(f"Uji ketepatan 13 minggu selesai: rata-rata selisih hanya {fmt_dec(wape_val, 2)}% (ketepatan ±{fmt_dec(acc_est, 1)}%).")
 
         with st.container(border=True):
-            st.markdown('<div class="ops-card-title">Riwayat unggahan</div>', unsafe_allow_html=True)
+            st.markdown('<div class="ops-card-title">Riwayat sinkronisasi</div>', unsafe_allow_html=True)
             hist_rows = ""
             for h_item in st.session_state["upload_history"][:5]:
                 pill_cls = "ops-pill-teal" if h_item["status"] == "Selesai" else "ops-pill-amber"
@@ -2487,19 +2298,19 @@ def page_persiapan_harian(bundle: dict, base_data: dict, reco_all: pd.DataFrame)
         f"""
         <div class="ops-kpi-grid-3">
             <div class="ops-kpi-card">
-                <div class="ops-kpi-lbl">Perkiraan Coffee hari ini <span class="ops-tip" tabindex="0" data-tip="Angka besar adalah perkiraan utama hari ini. Kisaran wajar menunjukkan batas kalau toko sedang agak sepi sampai ramai.">?</span></div>
+                <div class="ops-kpi-lbl">Proyeksi Coffee hari ini</div>
                 <div class="ops-kpi-val">{fmt_int(coffee_u)} unit</div>
-                <div class="ops-kpi-sub">Kisaran wajar {fmt_int(lo_80)}–{fmt_int(hi_80)} · jam ramai {peaks_coffee_str}</div>
+                <div class="ops-kpi-sub">Rentang {fmt_int(lo_80)}–{fmt_int(hi_80)} unit · puncak {peaks_coffee_str}</div>
             </div>
             <div class="ops-kpi-card">
-                <div class="ops-kpi-lbl">Perkiraan Tea hari ini</div>
+                <div class="ops-kpi-lbl">Proyeksi Tea hari ini</div>
                 <div class="ops-kpi-val">{fmt_int(tea_u)} unit</div>
-                <div class="ops-kpi-sub">Kiriman pemasok ± {lt_tea} hari</div>
+                <div class="ops-kpi-sub">Lead time pemasok {lt_tea} hari</div>
             </div>
             <div class="ops-kpi-card">
-                <div class="ops-kpi-lbl">Perkiraan Bakery hari ini</div>
+                <div class="ops-kpi-lbl">Proyeksi Bakery hari ini</div>
                 <div class="ops-kpi-val">{fmt_int(bakery_u)} unit</div>
-                <div class="ops-kpi-sub">Kiriman {lt_bak} hari · tahan simpan maks. {sl_bak} hari</div>
+                <div class="ops-kpi-sub">Lead time {lt_bak} hari · umur simpan maks. {sl_bak} hari</div>
             </div>
         </div>
         """,
@@ -2519,23 +2330,6 @@ def page_persiapan_harian(bundle: dict, base_data: dict, reco_all: pd.DataFrame)
     top3_sel = set(h_prof.nlargest(3, "avg_units_per_day")["hour"].astype(int).tolist())
     prep_hour = max(6, min(top3_sel) - 1) if top3_sel else 6
     peaks_sel_str = ", ".join(f"{h:02d}.00" for h in sorted(top3_sel))
-    cap_preview = max(1, int(settings["barista_capacity"]))
-    peak_u_sel = int(h_prof["units"].max()) if not h_prof.empty else 0
-    peak_barista_sel = max(1, int(peak_u_sel // cap_preview) + 1) if peak_u_sel > 0 else 1
-
-    st.markdown(
-        f"""
-        <div class="ops-human-summary">
-            {HUMAN_INSIGHT_ICON}
-            <div class="ops-human-body">
-                <b>Panduan singkat pagi ini:</b> Untuk kategori <b>{html.escape(cat)}</b> di cabang <b>{html.escape(branch)}</b>,
-                mulai siapkan bahan pukul <b>{prep_hour:02d}.00</b> sebelum antrean ramai pukul <b>{peaks_sel_str}</b>.
-                Pada jam tersibuk (sekitar {fmt_int(peak_u_sel)} pesanan/jam), siapkan minimal <b>{peak_barista_sel} barista</b> agar pelayanan tetap cepat.
-            </div>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
 
     col_chart, col_sched = st.columns([1.06, 1.0], gap="medium")
 
@@ -2543,8 +2337,8 @@ def page_persiapan_harian(bundle: dict, base_data: dict, reco_all: pd.DataFrame)
         with st.container(border=True):
             st.markdown(
                 f"""
-                <div class="ops-card-title">Perkiraan ramai pesanan {html.escape(cat)} per jam</div>
-                <div class="ops-card-sub">Batang cokelat tua = jam paling ramai di {html.escape(branch)} · mulai siapkan bahan jam {prep_hour:02d}.00</div>
+                <div class="ops-card-title">Distribusi permintaan {html.escape(cat)} per jam</div>
+                <div class="ops-card-sub">Jam puncak {peaks_sel_str} · mulai persiapan pukul {prep_hour:02d}.00</div>
                 """,
                 unsafe_allow_html=True,
             )
@@ -2708,9 +2502,9 @@ def page_stok_pembuka(bundle: dict, reco_all: pd.DataFrame) -> None:
                 <div class="ops-kpi-sub">Perlu segera pesan ke pemasok</div>
             </div>
             <div class="ops-kpi-card">
-                <div class="ops-kpi-lbl">Kategori dengan stok aman <span class="ops-tip" tabindex="0" data-tip="Kategori yang sisa barangnya masih di atas batas aman stok sehingga belum wajib belanja hari ini.">?</span></div>
+                <div class="ops-kpi-lbl">Kategori stok aman</div>
                 <div class="ops-kpi-val">{9 - n_kritis - n_below_rop} dari 9</div>
-                <div class="ops-kpi-sub">{n_below_rop} kategori mulai menipis</div>
+                <div class="ops-kpi-sub">{n_below_rop} kategori di bawah ROP</div>
             </div>
         </div>
         """,
@@ -2883,20 +2677,20 @@ def page_rekomendasi_po(bundle: dict, reco_all: pd.DataFrame) -> None:
     ]
     cat_wape_pct = float(cat_eval["WAPE_mean"].iloc[0] * 100.0) if not cat_eval.empty else 18.35
 
-    # Satu Banner Kesimpulan & Status Kontekstual Bahasa Manusia (Tanpa Redundansi)
+    # Banner peringatan operasional (hanya tampil bila stok kritis / di bawah ROP / batas simpan aktif)
     if cur_stock < m["d_mean_round"] * lt and m["d_mean_round"] > 0:
         st.markdown(
             f"""
             <div class="ops-alert-critical">
                 <div>
-                    <div class="ops-alert-critical-title">Intinya: Stok {html.escape(cat)} hampir habis sebelum kiriman pemasok sampai</div>
+                    <div class="ops-alert-critical-title">Stok {html.escape(cat)} kritis — di bawah kebutuhan masa kirim</div>
                     <div class="ops-alert-critical-desc">
-                        Rata-rata terjual <b>± {fmt_int(m['d_mean_round'])} unit/hari</b>, sedangkan sisa gudang tinggal <b>{fmt_int(cur_stock)} unit</b>
-                        (cuma cukup ± {fmt_dec(m['days_cover'], 1)} hari) dan pengiriman butuh <b>{lt} hari</b>.
-                        Segera pesan <b>{fmt_int(m['po_rec'])} unit</b> hari ini agar tiba {fmt_med_date(arrival_preview)} (bila perlu minta kirim kilat).
+                        Pemakaian rata-rata <b>{fmt_int(m['d_mean_round'])} unit/hari</b> dengan sisa stok <b>{fmt_int(cur_stock)} unit</b>
+                        (± {fmt_dec(m['days_cover'], 1)} hari) dan lead time <b>{lt} hari</b>.
+                        Rekomendasi pesanan: <b>{fmt_int(m['po_rec'])} unit</b> (estimasi tiba {fmt_med_date(arrival_preview)}).
                     </div>
                 </div>
-                <div class="ops-alert-critical-tag">Kritis · Segera pesan</div>
+                <div class="ops-alert-critical-tag">Kritis</div>
             </div>
             """,
             unsafe_allow_html=True,
@@ -2906,13 +2700,13 @@ def page_rekomendasi_po(bundle: dict, reco_all: pd.DataFrame) -> None:
             f"""
             <div class="ops-alert-amber">
                 <div>
-                    <div class="ops-alert-critical-title" style="color:#7D5817;">Intinya: Stok {html.escape(cat)} sudah mulai menipis, waktunya belanja ulang</div>
+                    <div class="ops-alert-critical-title" style="color:#7D5817;">Stok {html.escape(cat)} berada di bawah Reorder Point</div>
                     <div class="ops-alert-critical-desc" style="color:#6E4E16;">
-                        Sisa gudang <b>{fmt_int(cur_stock)} unit</b> sudah turun melewati batas aman (<b>{fmt_int(m['rop_u'])} unit</b>) untuk pemakaian ± {fmt_int(m['d_mean_round'])} unit/hari.
-                        Disarankan pesan <b>{fmt_int(m['po_rec'])} unit</b> hari ini supaya stok cadangan tetap aman sampai {fmt_med_date(arrival_preview)}.
+                        Sisa stok <b>{fmt_int(cur_stock)} unit</b> telah melewati batas ROP (<b>{fmt_int(m['rop_u'])} unit</b>).
+                        Disarankan menerbitkan PO sebesar <b>{fmt_int(m['po_rec'])} unit</b> (estimasi tiba {fmt_med_date(arrival_preview)}).
                     </div>
                 </div>
-                <div class="ops-alert-critical-tag" style="color:#7D5817;">Waktunya pesan</div>
+                <div class="ops-alert-critical-tag" style="color:#7D5817;">Perlu PO</div>
             </div>
             """,
             unsafe_allow_html=True,
@@ -2922,71 +2716,51 @@ def page_rekomendasi_po(bundle: dict, reco_all: pd.DataFrame) -> None:
             f"""
             <div class="ops-alert-amber">
                 <div>
-                    <div class="ops-alert-critical-title" style="color:#7D5817;">Intinya: Pesanan Bakery otomatis dibatasi maksimal {settings['shelf_life_bakery']} hari jualan supaya selalu segar</div>
+                    <div class="ops-alert-critical-title" style="color:#7D5817;">Batas umur simpan Bakery aktif (maks. {settings['shelf_life_bakery']} hari)</div>
                     <div class="ops-alert-critical-desc" style="color:#6E4E16;">
-                        Penjualan rata-rata ± {fmt_int(m['d_mean_round'])} unit/hari dan sisa gudang {fmt_int(cur_stock)} unit.
-                        Karena roti cepat basi, stok ideal sengaja ditahan di <b>{fmt_int(m['target_u'])} unit</b> (saran belanja hari ini: <b>{fmt_int(m['po_rec'])} unit</b>).
+                        Target stok dibatasi pada <b>{fmt_int(m['target_u'])} unit</b> menyesuaikan masa simpan produk segar (rekomendasi PO: <b>{fmt_int(m['po_rec'])} unit</b>).
                     </div>
                 </div>
-                <div class="ops-alert-critical-tag" style="color:#7D5817;">Produk segar</div>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
-    else:
-        po_sentence = (
-            f"Anda cukup menambah <b>{fmt_int(m['po_rec'])} unit</b> jika ingin mengisi gudang kembali ke level ideal ({fmt_int(m['target_u'])} unit)."
-            if m["po_rec"] > 0
-            else "Belum perlu belanja tambahan hari ini."
-        )
-        st.markdown(
-            f"""
-            <div class="ops-human-summary">
-                {HUMAN_INSIGHT_ICON}
-                <div class="ops-human-body">
-                    <b>Kesimpulan singkat:</b> Penjualan <b>{html.escape(cat)}</b> di <b>{html.escape(branch)}</b> diperkirakan sekitar
-                    <b>{fmt_int(m['d_mean_round'])} unit/hari</b>, dan sisa gudang saat ini (<b>{fmt_int(cur_stock)} unit</b>, cukup ± {fmt_dec(m['days_cover'], 1)} hari)
-                    masih aman di atas batas pengingat belanja ({fmt_int(m['rop_u'])} unit). {po_sentence}
-                </div>
+                <div class="ops-alert-critical-tag" style="color:#7D5817;">Shelf-life cap</div>
             </div>
             """,
             unsafe_allow_html=True,
         )
 
-    # 4 Kartu KPI Utama (Kartu ke-4 berwarna Coklat Espresso Gelap)
+    # 4 Kartu KPI Utama
     rop_sub = (
-        f"Sisa gudang {fmt_int(cur_stock)} (di bawah batas aman)"
+        f"Stok saat ini {fmt_int(cur_stock)} (di bawah ROP)"
         if cur_stock < m["rop_u"]
-        else f"Sisa gudang {fmt_int(cur_stock)} (masih di atas batas)"
+        else f"Stok saat ini {fmt_int(cur_stock)} (di atas ROP)"
     )
     tgt_sub = (
-        f"Target {sl_pct}% terpenuhi · maks. {settings['shelf_life_bakery']} hari"
+        f"Service level {sl_pct}% · batas {settings['shelf_life_bakery']} hari"
         if m["capped"]
-        else f"Target {sl_pct}% pesanan pelanggan terpenuhi"
+        else f"Service level {sl_pct}%"
     )
 
     st.markdown(
         f"""
         <div class="ops-kpi-grid-4">
             <div class="ops-kpi-card">
-                <div class="ops-kpi-lbl">Perkiraan laku 7 hari <span class="ops-tip" tabindex="0" data-tip="Perkiraan total barang yang akan terjual selama 7 hari ke depan berdasarkan riwayat transaksi cabang ini.">?</span></div>
+                <div class="ops-kpi-lbl">Proyeksi 7 hari</div>
                 <div class="ops-kpi-val">{fmt_int(m['pred_7d'])} unit</div>
-                <div class="ops-kpi-sub">Rata-rata ± {fmt_int(m['d_mean_round'])} unit per hari</div>
+                <div class="ops-kpi-sub">Rata-rata {fmt_int(m['d_mean_round'])} unit/hari</div>
             </div>
             <div class="ops-kpi-card">
-                <div class="ops-kpi-lbl">Batas aman stok (ROP) <span class="ops-tip" tabindex="0" data-tip="Titik pengingat belanja (Reorder Point). Kalau sisa gudang turun di bawah angka ini, segera pesan barang supaya tidak kehabisan saat menunggu pengiriman.">?</span></div>
+                <div class="ops-kpi-lbl">Reorder point (ROP)</div>
                 <div class="ops-kpi-val">{fmt_int(m['rop_u'])} unit</div>
                 <div class="ops-kpi-sub">{rop_sub}</div>
             </div>
             <div class="ops-kpi-card">
-                <div class="ops-kpi-lbl">Stok ideal di gudang <span class="ops-tip" tabindex="0" data-tip="Jumlah isi gudang yang aman dijaga (sudah termasuk stok cadangan jaga-jaga bila pembeli membludak).">?</span></div>
+                <div class="ops-kpi-lbl">Target stok gudang</div>
                 <div class="ops-kpi-val">{fmt_int(m['target_u'])} unit</div>
                 <div class="ops-kpi-sub">{tgt_sub}</div>
             </div>
             <div class="ops-kpi-card-accent">
-                <div class="ops-kpi-lbl">Saran jumlah belanja (PO) <span class="ops-tip" tabindex="0" data-tip="Jumlah yang disarankan dipesan ke pemasok hari ini. Hitungannya sederhana: Stok ideal gudang dikurangi sisa stok sekarang.">?</span></div>
+                <div class="ops-kpi-lbl">Rekomendasi PO</div>
                 <div class="ops-kpi-val">{fmt_int(m['po_rec'])} unit</div>
-                <div class="ops-kpi-sub">Stok ideal {fmt_int(m['target_u'])} − sisa {fmt_int(cur_stock)}</div>
+                <div class="ops-kpi-sub">Target {fmt_int(m['target_u'])} − sisa {fmt_int(cur_stock)}</div>
             </div>
         </div>
         """,
@@ -3121,27 +2895,26 @@ def page_rekomendasi_po(bundle: dict, reco_all: pd.DataFrame) -> None:
         with st.container(border=True):
             st.markdown(
                 f"""
-                <div class="ops-card-title" style="margin-bottom:8px;">Patokan hitung yang dipakai</div>
-                <div class="ops-kv-row"><span class="ops-kv-label">Target pembeli terlayani</span><span class="ops-kv-val">{sl_pct}%</span></div>
-                <div class="ops-kv-row"><span class="ops-kv-label">Lama kirim pemasok</span><span class="ops-kv-val">{lt} hari</span></div>
-                <div class="ops-kv-row"><span class="ops-kv-label">Sisa stok gudang</span><span class="ops-kv-val">{fmt_int(cur_stock)} unit</span></div>
-                <div class="ops-footnote" style="margin-bottom:12px;">Untuk memesan produk lain, ganti pilihan Kategori di pojok kanan atas.</div>
+                <div class="ops-card-title" style="margin-bottom:8px;">Parameter kalkulasi</div>
+                <div class="ops-kv-row"><span class="ops-kv-label">Service level</span><span class="ops-kv-val">{sl_pct}%</span></div>
+                <div class="ops-kv-row"><span class="ops-kv-label">Lead time pemasok</span><span class="ops-kv-val">{lt} hari</span></div>
+                <div class="ops-kv-row" style="margin-bottom:10px;"><span class="ops-kv-label">Stok fisik saat ini</span><span class="ops-kv-val">{fmt_int(cur_stock)} unit</span></div>
                 """,
                 unsafe_allow_html=True,
             )
-            if st.button("Ubah patokan di Pengaturan", type="secondary", width="stretch", key="btn_go_settings"):
+            if st.button("Buka Pengaturan", type="secondary", width="stretch", key="btn_go_settings"):
                 st.session_state["nav_page"] = "Pengaturan"
                 st.rerun()
 
     with col_left:
-        # KARTU 1: Grafik Prediksi Permintaan Harian + Kisaran Sepi-Ramai
+        # KARTU 1: Grafik Prediksi Permintaan Harian
         with st.container(border=True):
             whisker = 1.28 * m["sigma"]
             whisker_round = int(round(whisker))
             st.markdown(
                 f"""
-                <div class="ops-card-title">Perkiraan jumlah {html.escape(cat)} terjual tiap hari</div>
-                <div class="ops-card-sub">Batang cokelat = perkiraan utama · garis hitam vertikal = kisaran sepi s.d. ramai wajar (±{fmt_int(whisker_round)} unit) · rata-rata meleset historis {fmt_dec(cat_wape_pct, 1)}% (↓ makin kecil makin akurat)</div>
+                <div class="ops-card-title">Proyeksi permintaan harian · {html.escape(cat)}</div>
+                <div class="ops-card-sub">Rentang deviasi ±{fmt_int(whisker_round)} unit · WAPE kategori {fmt_dec(cat_wape_pct, 1)}%</div>
                 """,
                 unsafe_allow_html=True,
             )
@@ -3226,10 +2999,10 @@ def page_rekomendasi_po(bundle: dict, reco_all: pd.DataFrame) -> None:
             )
             st.markdown(
                 f"""
-                <div class="ops-card-title">Simulasi nasib stok 7 hari ke depan</div>
-                <div class="ops-risk-label">Kalau <b>tidak pesan</b> barang hari ini:</div>
+                <div class="ops-card-title">Proyeksi kecukupan stok 7 hari</div>
+                <div class="ops-risk-label">Tanpa PO baru:</div>
                 <div class="ops-risk-grid">{no_po_html}</div>
-                <div class="ops-risk-label">Kalau <b>pesan {fmt_int(final_po_qty)} unit</b> hari ini (barang tiba {fmt_short_date(arrival_date)}, stok cukup untuk ± {safe_days} hari):</div>
+                <div class="ops-risk-label">Dengan PO <b>{fmt_int(final_po_qty)} unit</b> (tiba {fmt_short_date(arrival_date)}, cakupan ± {safe_days} hari):</div>
                 <div class="ops-risk-grid" style="margin-bottom:2px;">{with_po_html}</div>
                 """,
                 unsafe_allow_html=True,
@@ -3249,127 +3022,30 @@ def page_rekomendasi_po(bundle: dict, reco_all: pd.DataFrame) -> None:
                 )
             st.markdown(
                 f"""
-                <div class="ops-card-title">Tabel angka harian {html.escape(cat)} (unit)</div>
+                <div class="ops-card-title">Rincian proyeksi harian · {html.escape(cat)} (unit)</div>
                 <table class="ops-table">
                     <thead>
                         <tr>
                             <th>Tanggal</th>
-                            <th class="num">Perkiraan laku</th>
-                            <th class="num">Batas aman stok</th>
-                            <th class="num">Stok ideal gudang</th>
+                            <th class="num">Proyeksi Harian</th>
+                            <th class="num">Reorder Point</th>
+                            <th class="num">Target Stok</th>
                         </tr>
                     </thead>
                     <tbody>{daily_rows_html}</tbody>
                 </table>
-                <div class="ops-footnote">Catatan: Stok ideal gudang adalah batas isi gudang yang ingin dijaga, bukan jumlah yang dibeli berulang tiap hari. Jumlah belanja hari ini cukup = Stok ideal dikurangi sisa stok sekarang.</div>
                 """,
                 unsafe_allow_html=True,
             )
 
-    with st.expander("Panduan Singkat Istilah di Halaman Ini (Untuk Pemula)"):
-        st.markdown(
-            """
-            <div class="ops-glossary-grid">
-                <div class="ops-glossary-item">
-                    <b>Apa itu PO (Purchase Order)?</b>
-                    Daftar pesanan belanja barang dari toko kita ke pemasok/suplier supaya stok di gudang terisi kembali.
-                </div>
-                <div class="ops-glossary-item">
-                    <b>Apa itu Batas aman stok (ROP)?</b>
-                    Ibarat lampu indikator bensin menyala kuning: barangnya belum nol, tapi harus pesan sekarang karena pemasok butuh waktu kirim beberapa hari.
-                </div>
-                <div class="ops-glossary-item">
-                    <b>Bedanya Stok ideal vs Saran jumlah belanja?</b>
-                    Kalau kulkas idealnya terisi 100 kotak susu dan sekarang masih sisa 30 kotak, maka kita cukup belanja <b>70 kotak</b> (bukan 100).
-                </div>
-                <div class="ops-glossary-item">
-                    <b>Arti garis hitam vertikal di atas batang grafik?</b>
-                    Penjualan harian pasti naik-turun. Garis hitam menunjukkan kisaran wajar saat toko agak sepi sampai mendadak ramai—selisih inilah yang dijaga oleh stok cadangan.
-                </div>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
-
 
 # =============================================================================
-# HALAMAN 5: PERINGATAN OPERASIONAL
-# =============================================================================
-def page_peringatan(bundle: dict, reco_all: pd.DataFrame) -> None:
-    locations = bundle["locations"]
-    branch = st.session_state["selected_branch"]
-    settings = st.session_state["settings"]
-    opening_stock = st.session_state["opening_stock"]
-
-    render_header_with_selectors(
-        "Peringatan stok cabang",
-        f"Daftar produk yang stoknya kritis atau mulai menipis di cabang {branch}",
-        locations,
-        None,
-    )
-    branch = st.session_state["selected_branch"]
-    alerts = collect_branch_alerts(reco_all, branch, settings, opening_stock)
-
-    if not alerts:
-        with st.container(border=True):
-            st.markdown(
-                f"""
-                <div class="ops-card-title">Semua stok produk di cabang ini masih aman</div>
-                <div class="ops-card-sub" style="margin-bottom:0;">Belum ada kategori di cabang {html.escape(branch)} yang turun melewati batas aman stok saat ini.</div>
-                """,
-                unsafe_allow_html=True,
-            )
-    else:
-        for idx, al in enumerate(alerts):
-            pill_cls = "ops-pill-coral" if al["severity"] == "Kritis" else "ops-pill-amber"
-            with st.container(border=True):
-                c_txt, c_act = st.columns([3.4, 1.0], gap="medium")
-                with c_txt:
-                    st.markdown(
-                        f"""
-                        <div style="display:flex; align-items:center; gap:10px; margin-bottom:4px;">
-                            <span class="ops-pill {pill_cls}">{al['severity']}</span>
-                            <span class="ops-card-title" style="margin:0;">{html.escape(al['title'])}</span>
-                        </div>
-                        <div class="ops-card-sub" style="margin:0;">{html.escape(al['desc'])}</div>
-                        """,
-                        unsafe_allow_html=True,
-                    )
-                with c_act:
-                    if st.button(
-                        f"Pesan {al['category']}",
-                        type="primary",
-                        width="stretch",
-                        key=f"btn_al_{idx}_{al['category']}",
-                    ):
-                        sync_category_state(al["category"])
-                        st.session_state["nav_page"] = "Rekomendasi PO"
-                        st.rerun()
-
-    with st.container(border=True):
-        st.markdown(
-            f"""
-            <div class="ops-card-title">Aturan khusus penjagaan produk</div>
-            <div class="ops-list-row">
-                <span><b>Bakery (roti &amp; kue segar):</b> Stok otomatis dibatasi maksimal untuk {settings['shelf_life_bakery']} hari jualan supaya produk selalu segar dan tidak terbuang karena basi.</span>
-                <span class="ops-pill ops-pill-teal">Aktif</span>
-            </div>
-            <div class="ops-list-row">
-                <span><b>5 barang kemasan &amp; suvenir (Flavours, Coffee beans, Loose Tea, Branded, Packaged Chocolate):</b> Tidak selalu terjual setiap hari (kadang sehari kosong lalu besok dibeli banyak sekaligus). Sebaiknya cek sisa barang langsung di rak sebelum memesan jumlah besar.</span>
-                <span class="ops-pill ops-pill-sand">Cek rak dulu</span>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
-
-
-# =============================================================================
-# HALAMAN 6: RINGKASAN AREA DAN KINERJA MODEL (RAMAH PEMULA & MANAJEMEN PUSAT)
+# HALAMAN 6: RINGKASAN OPERASIONAL CABANG (HQ)
 # =============================================================================
 def page_ringkasan_area(bundle: dict, reco_all: pd.DataFrame) -> None:
     render_page_header(
-        "Ringkasan seluruh cabang (Pusat / HQ)",
-        "Pantauan stok 3 cabang saat ini & bukti perbandingan cara tebak manual vs sistem otomatis BrewCast",
+        "Ringkasan operasional cabang (HQ)",
+        "Status persediaan real-time 3 cabang, rekap kebutuhan PO lintas toko, dan kinerja pemenuhan stok",
     )
 
     # Tabel Pantauan Operasional Live 3 Cabang (HQ Multi-Store View)
@@ -3461,55 +3137,24 @@ def page_ringkasan_area(bundle: dict, reco_all: pd.DataFrame) -> None:
 
     st.markdown(
         f"""
-        <div class="ops-human-summary">
-            {HUMAN_INSIGHT_ICON}
-            <div class="ops-human-body">
-                <b>Kesimpulan hasil uji coba sistem:</b> Dibandingkan cara lama (hanya meniru penjualan minggu lalu),
-                sistem BrewCast meningkatkan <b>pelanggan yang terlayani dari {fmt_dec(fr_a, 1)}% menjadi {fmt_dec(fr_b, 1)}%</b> dan memangkas
-                kejadian <b>kehabisan barang hingga turun {drop_pct}%</b> ({fmt_int(so_a)} → {fmt_int(so_b)} kejadian di 3 cabang).
-                Kuncinya, sistem menyisakan cadangan aman sekitar <b>{fmt_dec(ex_b, 0)} unit per kategori</b> di gudang supaya toko siap saat pembeli tiba-tiba ramai.
-            </div>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-
-    st.markdown(
-        f"""
         <div class="ops-kpi-grid-4">
             <div class="ops-kpi-card">
-                <div class="ops-kpi-lbl">
-                    Rata-rata selisih tebakan
-                    <span class="ops-tip" tabindex="0" data-tip="Disebut juga WAPE CV. Mengukur seberapa jauh perkiraan sistem meleset dari penjualan asli pada 13 minggu pengujian. Angka 18,35% artinya ketepatan sekitar 81,65%.">?</span>
-                    <span class="ops-dir-cue">(↓ makin kecil makin akurat)</span>
-                </div>
+                <div class="ops-kpi-lbl">WAPE model (CV)</div>
                 <div class="ops-kpi-val">{fmt_dec(wape_agg, 2)}%</div>
-                <div class="ops-kpi-sub">Ketepatan ± {fmt_dec(acc_agg, 1)}% · lulus target &lt; 20%</div>
+                <div class="ops-kpi-sub">Akurasi ± {fmt_dec(acc_agg, 1)}% · target &lt; 20%</div>
             </div>
             <div class="ops-kpi-card">
-                <div class="ops-kpi-lbl">
-                    Pelanggan kebagian barang
-                    <span class="ops-tip" tabindex="0" data-tip="Disebut juga Fill Rate. Persentase pembeli yang langsung bisa dilayani tanpa kecewa karena stok habis.">?</span>
-                    <span class="ops-dir-cue">(↑ makin tinggi makin bagus)</span>
-                </div>
+                <div class="ops-kpi-lbl">Fill rate pemenuhan</div>
                 <div class="ops-kpi-val">{fmt_dec(fr_a, 1)}% → {fmt_dec(fr_b, 1)}%</div>
-                <div class="ops-kpi-sub">Cara lama → Sistem BrewCast</div>
+                <div class="ops-kpi-sub">Baseline → BrewCast Ops</div>
             </div>
             <div class="ops-kpi-card">
-                <div class="ops-kpi-lbl">
-                    Kejadian kehabisan stok
-                    <span class="ops-tip" tabindex="0" data-tip="Berapa kali suatu kategori produk di cabang sempat kosong selama masa uji coba 13 minggu.">?</span>
-                    <span class="ops-dir-cue">(↓ makin sedikit makin bagus)</span>
-                </div>
+                <div class="ops-kpi-lbl">Kejadian stockout</div>
                 <div class="ops-kpi-val">{fmt_int(so_a)} → {fmt_int(so_b)}</div>
-                <div class="ops-kpi-sub">Turun drastis ± {drop_pct}%</div>
+                <div class="ops-kpi-sub">Turun {drop_pct}% (backtest 13 minggu)</div>
             </div>
             <div class="ops-kpi-card">
-                <div class="ops-kpi-lbl">
-                    Cadangan sisa di gudang
-                    <span class="ops-tip" tabindex="0" data-tip="Rata-rata sisa stok penjaga di gudang pada malam hari per kategori. Sengaja disiapkan agar besok pagi tidak kehabisan, sementara roti tetap dibatasi maks. 2 hari.">?</span>
-                    <span class="ops-dir-cue">(stok pengaman jaga-jaga)</span>
-                </div>
+                <div class="ops-kpi-lbl">Rata-rata safety buffer</div>
                 <div class="ops-kpi-val">{fmt_dec(ex_a, 1)} → {fmt_dec(ex_b, 1)}</div>
                 <div class="ops-kpi-sub">Unit per kategori per hari</div>
             </div>
@@ -3526,9 +3171,9 @@ def page_ringkasan_area(bundle: dict, reco_all: pd.DataFrame) -> None:
         row_a = bt_loc_df[(bt_loc_df["store_location"] == store) & (bt_loc_df["policy"] == "A")].iloc[0]
         row_b = bt_loc_df[(bt_loc_df["store_location"] == store) & (bt_loc_df["policy"] == "B")].iloc[0]
         badge = (
-            '<span class="ops-pill ops-pill-teal">Akurat (&lt;20%)</span>'
+            '<span class="ops-pill ops-pill-teal">&lt; 20%</span>'
             if w_loc < 20.0
-            else '<span class="ops-pill ops-pill-amber">Meleset &gt;20%</span>'
+            else '<span class="ops-pill ops-pill-amber">&gt; 20%</span>'
         )
         store_rows_html += (
             f"<tr>"
@@ -3536,7 +3181,7 @@ def page_ringkasan_area(bundle: dict, reco_all: pd.DataFrame) -> None:
             f"<td>{badge}</td>"
             f"<td class='num'>{fmt_dec(w_loc, 1)}%</td>"
             f"<td class='num'>{fmt_dec(row_a['fill_rate']*100, 1)}% → <b>{fmt_dec(row_b['fill_rate']*100, 1)}%</b></td>"
-            f"<td class='num'>{fmt_int(row_a['stockout_days'])} → <b>{fmt_int(row_b['stockout_days'])} kali</b></td>"
+            f"<td class='num'>{fmt_int(row_a['stockout_days'])} → <b>{fmt_int(row_b['stockout_days'])}</b></td>"
             f"<td class='num'>{fmt_dec(row_a['avg_excess_units'], 1)} → <b>{fmt_dec(row_b['avg_excess_units'], 1)} unit</b></td>"
             f"</tr>"
         )
@@ -3544,16 +3189,16 @@ def page_ringkasan_area(bundle: dict, reco_all: pd.DataFrame) -> None:
     with st.container(border=True):
         st.markdown(
             f"""
-            <div class="ops-card-title">Perbandingan hasil uji coba per cabang (Cara lama vs Sistem BrewCast)</div>
+            <div class="ops-card-title">Evaluasi kinerja kebijakan stok per cabang</div>
             <table class="ops-table">
                 <thead>
                     <tr>
                         <th>Cabang</th>
-                        <th>Ketepatan</th>
-                        <th class="num">Selisih Tebakan (↓)</th>
-                        <th class="num">Pembeli Terlayani (↑)</th>
-                        <th class="num">Kejadian Stok Habis (↓)</th>
-                        <th class="num">Cadangan Sisa Harian</th>
+                        <th>Target</th>
+                        <th class="num">WAPE</th>
+                        <th class="num">Fill Rate</th>
+                        <th class="num">Kejadian Stockout</th>
+                        <th class="num">Safety Buffer Harian</th>
                     </tr>
                 </thead>
                 <tbody>{store_rows_html}</tbody>
@@ -3563,14 +3208,14 @@ def page_ringkasan_area(bundle: dict, reco_all: pd.DataFrame) -> None:
         )
 
     st.markdown("<div style='height:10px;'></div>", unsafe_allow_html=True)
-    col_wape, col_note = st.columns([1.15, 1.0], gap="medium")
+    col_wape, col_po_hq = st.columns([1.08, 1.0], gap="medium")
 
     with col_wape:
         with st.container(border=True):
             st.markdown(
                 """
-                <div class="ops-card-title">Seberapa akurat tebakan sistem per jenis produk? (↓ makin pendek makin akurat)</div>
-                <div class="ops-card-sub">Hijau = sangat akurat (selisih di bawah 20%) · Merah bata = sulit ditebak persis karena jarang dibeli harian</div>
+                <div class="ops-card-title">Akurasi peramalan per kategori produk (WAPE)</div>
+                <div class="ops-card-sub">Hijau: WAPE &lt; 20% (produk harian) · Merah bata: produk intermittent (volume rendah)</div>
                 """,
                 unsafe_allow_html=True,
             )
@@ -3603,7 +3248,7 @@ def page_ringkasan_area(bundle: dict, reco_all: pd.DataFrame) -> None:
                     textposition="outside",
                     textfont=dict(size=11, color="#1E1611", family="Plus Jakarta Sans, sans-serif"),
                     cliponaxis=False,
-                    hovertemplate="<b>%{y}</b><br>Rata-rata selisih tebakan: %{x:.1f}%<extra></extra>",
+                    hovertemplate="<b>%{y}</b><br>WAPE: %{x:.1f}%<extra></extra>",
                 )
             )
             fig_c.add_vline(
@@ -3614,7 +3259,7 @@ def page_ringkasan_area(bundle: dict, reco_all: pd.DataFrame) -> None:
                 layer="below",
             )
             fig_c.update_layout(
-                height=310,
+                height=320,
                 dragmode=False,
                 margin=dict(l=4, r=52, t=6, b=28),
                 paper_bgcolor="rgba(0,0,0,0)",
@@ -3624,7 +3269,7 @@ def page_ringkasan_area(bundle: dict, reco_all: pd.DataFrame) -> None:
                     range=[0, max(vals) * 1.18],
                     showgrid=False,
                     showticklabels=False,
-                    title=dict(text="Garis putus-putus = batas target meleset maks. 20%", font=dict(size=10.5, color="#7A6D60")),
+                    title=dict(text="Batas target WAPE 20%", font=dict(size=10.5, color="#7A6D60")),
                 ),
                 yaxis=dict(
                     showgrid=False,
@@ -3633,53 +3278,60 @@ def page_ringkasan_area(bundle: dict, reco_all: pd.DataFrame) -> None:
             )
             st.plotly_chart(fig_c, width="stretch", config={"displayModeBar": False, "scrollZoom": False})
 
-    with col_note:
+    with col_po_hq:
         with st.container(border=True):
+            hq_cat_rows = ""
+            for cat_name in bundle["categories"]:
+                tot_stk_c = 0
+                tot_pred_c = 0
+                tot_po_c = 0
+                lt_c = int(settings["lead_times"][cat_name])
+                sl_b = settings["shelf_life_bakery"] if cat_name == "Bakery" else None
+                for loc_name in bundle["locations"]:
+                    sub_g = reco_all[
+                        (reco_all["store_location"] == loc_name)
+                        & (reco_all["product_category"] == cat_name)
+                    ]
+                    cur_c = int(opening_stock.get((loc_name, cat_name), 0))
+                    m_c = compute_series_po_metrics(
+                        sub_g,
+                        cur_c,
+                        int(settings["service_level_pct"]),
+                        lt_c,
+                        int(settings["review_period_days"]),
+                        sl_b,
+                    )
+                    tot_stk_c += cur_c
+                    tot_pred_c += int(m_c["pred_7d"])
+                    tot_po_c += int(m_c["po_rec"])
+
+                hq_cat_rows += (
+                    f"<tr>"
+                    f"<td><b>{html.escape(cat_name)}</b></td>"
+                    f"<td class='num'>{fmt_int(tot_stk_c)}</td>"
+                    f"<td class='num'>{fmt_int(tot_pred_c)}</td>"
+                    f"<td class='num'><b>{fmt_int(tot_po_c)}</b></td>"
+                    f"</tr>"
+                )
+
             st.markdown(
                 f"""
-                <div class="ops-card-title" style="margin-bottom:10px;">Penjelasan mudah untuk orang awam</div>
-                <p style="font-size:0.86rem; color:#2C221C; line-height:1.6; margin:0 0 12px 0;">
-                    <b>1. Kenapa cadangan sisa di gudang naik dari {fmt_dec(ex_a, 1)} ke {fmt_dec(ex_b, 1)} unit?</b><br>
-                    Cara lama terlalu mepet menyimpan stok sehingga cabang kehabisan barang sampai <b>{fmt_int(so_a)} kali</b>.
-                    Sistem baru sengaja menyisakan bantalan aman sekitar <b>{fmt_dec(ex_b, 0)} unit</b> supaya pembeli hampir tidak pernah ditolak
-                    (<b>{fmt_dec(fr_b, 1)}% terlayani</b>), sedangkan roti <i>Bakery</i> tetap dibatasi maksimal 2 hari agar tidak basi.
-                </p>
-                <p style="font-size:0.86rem; color:#2C221C; line-height:1.6; margin:0 0 12px 0;">
-                    <b>2. Kenapa produk harian jauh lebih akurat daripada barang kemasan?</b><br>
-                    Menu harian utama (<i>Coffee, Tea, Bakery</i>) laku ratusan porsi tiap hari sehingga polanya sangat teratur di zona hijau (<b>hanya meleset 14%–18%</b>),
-                    disusul <i>Drinking Chocolate</i> yang tipis di kisaran <b>21,7%</b>. Sebaliknya, 5 barang kemasan/suvenir jarang dibeli tiap hari (meleset 64%–84%)—jadi gunakan saran sistem sebagai patokan awal lalu cek rak sebelum kulakan besar.
-                </p>
-                <div class="ops-footnote">
-                    Diuji langsung pada 13 minggu riwayat transaksi asli di 3 cabang (Astoria, Hell's Kitchen, dan Lower Manhattan).
-                </div>
+                <div class="ops-card-title">Rekap kebutuhan PO 7 hari lintas cabang (unit)</div>
+                <div class="ops-card-sub">Agregasi stok fisik dan rekomendasi pesanan seluruh 3 cabang</div>
+                <table class="ops-table">
+                    <thead>
+                        <tr>
+                            <th>Kategori</th>
+                            <th class="num">Stok 3 Cabang</th>
+                            <th class="num">Proyeksi 7 Hari</th>
+                            <th class="num">Total PO</th>
+                        </tr>
+                    </thead>
+                    <tbody>{hq_cat_rows}</tbody>
+                </table>
                 """,
                 unsafe_allow_html=True,
             )
-
-    with st.expander("Kamus Singkat Istilah Sehari-hari vs Istilah Data Science (Untuk Pemula & Penguji)"):
-        st.markdown(
-            """
-            <div class="ops-glossary-grid">
-                <div class="ops-glossary-item">
-                    <b>Rata-rata selisih tebakan (WAPE CV)</b>
-                    Seberapa besar persentase melesetnya tebakan sistem dibandingkan penjualan nyata pada 13 putaran uji silang (<i>13-Fold Rolling-Origin CV</i>). Semakin kecil semakin akurat.
-                </div>
-                <div class="ops-glossary-item">
-                    <b>Pelanggan kebagian barang (Fill Rate)</b>
-                    Persentase permintaan pembeli yang berhasil dipenuhi langsung dari stok gudang tanpa kehabisan barang. Semakin mendekati 100% semakin bagus.
-                </div>
-                <div class="ops-glossary-item">
-                    <b>Cara lama vs Sistem BrewCast</b>
-                    <i>Cara lama</i> memakai patokan naif penjualan 7 hari lalu tanpa stok pengaman dinamis; <i>Sistem BrewCast</i> memakai model terbaik dari 25 model yang diuji (<i>Segmented Regime Hybrid</i>).
-                </div>
-                <div class="ops-glossary-item">
-                    <b>Cadangan sisa di gudang (Safety Buffer / Excess Stock)</b>
-                    Sisa barang penjaga di akhir hari agar keesokan paginya kasir tidak kehabisan stok saat terjadi lonjakan pembeli mendadak.
-                </div>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
 
 
 # =============================================================================
@@ -3699,52 +3351,48 @@ def page_pengaturan(cfg: dict, bundle: dict) -> None:
 
     with col_a:
         with st.container(border=True):
-            st.markdown('<div class="ops-card-title" style="margin-bottom:10px;">Aturan layanan &amp; operasional toko</div>', unsafe_allow_html=True)
+            st.markdown('<div class="ops-card-title" style="margin-bottom:10px;">Parameter operasional cabang</div>', unsafe_allow_html=True)
             cur_loc = st.session_state["selected_branch"]
             new_branch = st.selectbox(
-                "Cabang yang sedang dikelola",
+                "Cabang aktif",
                 options=locations,
                 index=locations.index(cur_loc) if cur_loc in locations else 0,
             )
             model_opts = ["Segmented Regime Hybrid", "Ensemble Detrend Poisson", "Detrended XGBoost"]
-            model_human_names = {
-                "Segmented Regime Hybrid": "Gabungan produk laris & jarang (Terbaik — Disarankan)",
-                "Ensemble Detrend Poisson": "Gabungan tren mingguan",
-                "Detrended XGBoost": "Fokus tren utama",
+            model_labels = {
+                "Segmented Regime Hybrid": "Segmented Regime Hybrid (Default)",
+                "Ensemble Detrend Poisson": "Ensemble Detrend Poisson",
+                "Detrended XGBoost": "Detrended XGBoost",
             }
             new_model = st.selectbox(
-                "Metode hitung perkiraan penjualan",
+                "Model peramalan permintaan",
                 options=model_opts,
                 index=model_opts.index(settings["model_mode"]),
-                format_func=lambda m_key: model_human_names.get(m_key, m_key),
+                format_func=lambda m_key: model_labels.get(m_key, m_key),
             )
             new_sl = st.slider(
-                "Target pesanan pelanggan terpenuhi / tidak kehabisan stok (%)",
+                "Target service level (%)",
                 min_value=85,
                 max_value=99,
                 value=int(settings["service_level_pct"]),
                 step=1,
             )
-            st.markdown(
-                '<div class="ops-footnote" style="margin-top:-6px; margin-bottom:10px;">Makin tinggi persennya (misal 95%–99%), makin besar stok cadangan di gudang agar pelanggan hampir tidak pernah kehabisan barang.</div>',
-                unsafe_allow_html=True,
-            )
             new_cap = st.number_input(
-                "Rata-rata pesanan yang selesai per 1 barista per jam",
+                "Kapasitas barista (pesanan/jam)",
                 min_value=5,
                 max_value=60,
                 value=int(settings["barista_capacity"]),
                 step=1,
             )
             new_shelf = st.number_input(
-                "Batas aman simpan roti / Bakery sebelum basi (hari)",
+                "Batas umur simpan Bakery (hari)",
                 min_value=1,
                 max_value=7,
                 value=int(settings["shelf_life_bakery"]),
                 step=1,
             )
             new_supplier = st.text_input(
-                "Nama pemasok (suplier) pada surat pesanan PO",
+                "Nama pemasok pada dokumen PO",
                 value=str(settings["supplier_name"]),
             )
 
@@ -3752,8 +3400,8 @@ def page_pengaturan(cfg: dict, bundle: dict) -> None:
         with st.container(border=True):
             st.markdown(
                 """
-                <div class="ops-card-title" style="margin-bottom:4px;">Lama pengiriman barang dari pemasok (hari)</div>
-                <div class="ops-card-sub">Berapa hari waktu tunggu sejak barang dipesan sampai tiba di gudang cabang.</div>
+                <div class="ops-card-title" style="margin-bottom:4px;">Lead time pengiriman pemasok (hari)</div>
+                <div class="ops-card-sub">Estimasi waktu pengiriman sejak PO diterbitkan hingga barang tiba di gudang cabang.</div>
                 """,
                 unsafe_allow_html=True,
             )
