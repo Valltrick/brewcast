@@ -157,34 +157,11 @@ def inject_brewcast_ops_styles() -> None:
         .stMain {
             height: auto !important;
             min-height: 100vh !important;
-            overflow: visible !important;
-            margin-left: 252px !important;
-            width: calc(100% - 252px) !important;
-            transition: margin-left 0.24s cubic-bezier(0.16, 1, 0.3, 1), width 0.24s cubic-bezier(0.16, 1, 0.3, 1) !important;
-        }
-
-        [data-testid="stAppViewContainer"]:has([data-testid="stSidebar"][aria-expanded="false"]) [data-testid="stMain"],
-        [data-testid="stAppViewContainer"]:has([data-testid="stSidebar"][aria-expanded="false"]) main.stMain {
-            margin-left: 0 !important;
-            width: 100% !important;
-        }
-
-        [data-testid="stAppViewContainer"]:has([data-testid="stSidebar"][aria-expanded="false"]) [data-testid="stMainBlockContainer"],
-        [data-testid="stAppViewContainer"]:has([data-testid="stSidebar"][aria-expanded="false"]) .stMain .block-container {
-            padding-left: 4.75rem !important;
-        }
-
-        @media (max-width: 768px) {
-            [data-testid="stMain"],
-            main.stMain,
-            .stMain {
-                margin-left: 0 !important;
-                width: 100% !important;
-            }
-            [data-testid="stMainBlockContainer"],
-            .stMain .block-container {
-                padding-left: 4.25rem !important;
-            }
+            overflow-x: hidden !important;
+            overflow-y: visible !important;
+            margin-left: 248px !important;
+            width: calc(100% - 248px) !important;
+            box-sizing: border-box !important;
         }
 
         /* Scrollbar tipis bernuansa krem hangat di tepi paling kanan jendela browser */
@@ -203,75 +180,22 @@ def inject_brewcast_ops_styles() -> None:
             background: #9E8B76;
         }
 
-        /* Sembunyikan tombol Deploy & menu kanan Streamlit, namun biarkan tombol buka sidebar tetap aktif */
+        /* Sembunyikan penuh header bawaan Streamlit, tombol collapse, & drag-resize agar sidebar permanen & bersih */
+        header[data-testid="stHeader"],
+        [data-testid="stToolbar"],
         [data-testid="stAppDeployButton"],
         [data-testid="stMainMenu"],
         [data-testid="stDecoration"],
         [data-testid="stStatusWidget"],
         [data-testid="stToolbarActions"],
+        [data-testid="stSidebarHeader"],
+        [data-testid="stSidebarCollapseButton"],
+        [data-testid="stExpandSidebarButton"],
+        [data-testid="collapsedControl"],
+        [data-testid="stSidebarResizeHandle"],
         .stDeployButton {
             display: none !important;
-        }
-
-        header[data-testid="stHeader"],
-        [data-testid="stToolbar"] {
-            background: transparent !important;
-            border: none !important;
-            box-shadow: none !important;
-            height: 0 !important;
-            min-height: 0 !important;
-            padding: 0 !important;
             pointer-events: none !important;
-            z-index: 220 !important;
-        }
-
-        /* Nonaktifkan drag-resize pinggir sidebar agar tidak hilang tak sengaja saat digeser */
-        [data-testid="stSidebarResizeHandle"] {
-            display: none !important;
-            pointer-events: none !important;
-        }
-
-        /* Tombol garis 3 (hamburger) untuk BUKA sidebar saat tertutup */
-        button[data-testid="stExpandSidebarButton"],
-        [data-testid="collapsedControl"] button {
-            pointer-events: auto !important;
-            position: fixed !important;
-            top: 22px !important;
-            left: 18px !important;
-            z-index: 230 !important;
-            width: 38px !important;
-            height: 38px !important;
-            min-height: 38px !important;
-            padding: 0 !important;
-            border-radius: 9px !important;
-            background-color: var(--bg-sidebar) !important;
-            border: 1px solid #4A301D !important;
-            box-shadow: 0 4px 12px -4px rgba(30, 22, 17, 0.28) !important;
-            display: inline-flex !important;
-            align-items: center !important;
-            justify-content: center !important;
-            cursor: pointer !important;
-            transition: background-color 0.16s ease-out, border-color 0.16s ease-out, transform 0.16s ease-out !important;
-        }
-        button[data-testid="stExpandSidebarButton"]:hover,
-        [data-testid="collapsedControl"] button:hover {
-            background-color: var(--bg-sidebar-active) !important;
-            border-color: var(--brand-espresso) !important;
-        }
-        button[data-testid="stExpandSidebarButton"] > *,
-        [data-testid="collapsedControl"] button > * {
-            display: none !important;
-        }
-        button[data-testid="stExpandSidebarButton"]::before,
-        [data-testid="collapsedControl"] button::before {
-            content: "" !important;
-            display: block !important;
-            width: 18px !important;
-            height: 18px !important;
-            background-repeat: no-repeat !important;
-            background-position: center !important;
-            background-size: 18px 18px !important;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23FAF6F0' stroke-width='2.2' stroke-linecap='round'%3E%3Cline x1='4' y1='6' x2='20' y2='6'/%3E%3Cline x1='4' y1='12' x2='20' y2='12'/%3E%3Cline x1='4' y1='18' x2='20' y2='18'/%3E%3C/svg%3E") !important;
         }
 
         [data-testid="stMainBlockContainer"],
@@ -281,18 +205,20 @@ def inject_brewcast_ops_styles() -> None:
             padding-left: 2.2rem !important;
             padding-right: 2.2rem !important;
             max-width: 1380px !important;
-            transition: padding-left 0.24s cubic-bezier(0.16, 1, 0.3, 1) !important;
+            box-sizing: border-box !important;
         }
 
         /* =================================================================
-           SIDEBAR ESPRESSO GELAP (#211712) STICKY PENUH + TOMBOL GARIS 3 TUTUP
+           SIDEBAR ESPRESSO GELAP (#211712) PERMANEN + RESPONSIF FLEKSIBEL
            ================================================================= */
-        [data-testid="stSidebar"] {
+        [data-testid="stSidebar"],
+        [data-testid="stSidebar"][aria-expanded="false"],
+        [data-testid="stSidebar"][aria-expanded="true"] {
             background-color: var(--bg-sidebar) !important;
             border-right: 1px solid #2D2019 !important;
-            width: 252px !important;
-            min-width: 252px !important;
-            max-width: 252px !important;
+            width: 248px !important;
+            min-width: 248px !important;
+            max-width: 248px !important;
             position: fixed !important;
             top: 0 !important;
             left: 0 !important;
@@ -302,65 +228,83 @@ def inject_brewcast_ops_styles() -> None:
             overflow-y: auto !important;
             overflow-x: hidden !important;
             z-index: 100 !important;
-            transform: translateX(0) !important;
-            transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1) !important;
-        }
-
-        [data-testid="stSidebar"][aria-expanded="false"] {
-            transform: translateX(-256px) !important;
-            min-width: 0 !important;
-            pointer-events: none !important;
-        }
-
-        /* Tombol garis 3 (hamburger) selalu tampil di kanan atas sidebar untuk TUTUP sidebar */
-        [data-testid="stSidebarHeader"] {
-            position: absolute !important;
-            top: 16px !important;
-            right: 14px !important;
-            padding: 0 !important;
-            margin: 0 !important;
-            height: auto !important;
-            min-height: 0 !important;
-            z-index: 15 !important;
-            background: transparent !important;
-        }
-        [data-testid="stSidebar"] [data-testid="stSidebarHeader"] [data-testid="stSidebarCollapseButton"] {
-            opacity: 1 !important;
+            transform: none !important;
             visibility: visible !important;
-            display: flex !important;
+            opacity: 1 !important;
+            pointer-events: auto !important;
         }
-        [data-testid="stSidebar"] [data-testid="stSidebarHeader"] [data-testid="stSidebarCollapseButton"] button {
-            width: 34px !important;
-            height: 34px !important;
-            min-width: 34px !important;
-            min-height: 34px !important;
-            padding: 0 !important;
-            border-radius: 9px !important;
-            background-color: var(--bg-sidebar-active) !important;
-            border: 1px solid var(--brand-espresso) !important;
-            display: inline-flex !important;
-            align-items: center !important;
-            justify-content: center !important;
-            cursor: pointer !important;
-            box-shadow: none !important;
-            transition: background-color 0.16s ease-out, border-color 0.16s ease-out !important;
+
+        /* Layar menengah / split-screen (640px – 1099px): rampingkan sidebar & cegah tumpang-tindih */
+        @media (max-width: 1099px) and (min-width: 640px) {
+            [data-testid="stSidebar"],
+            [data-testid="stSidebar"][aria-expanded="false"],
+            [data-testid="stSidebar"][aria-expanded="true"] {
+                width: 206px !important;
+                min-width: 206px !important;
+                max-width: 206px !important;
+            }
+            [data-testid="stMain"],
+            main.stMain,
+            .stMain {
+                margin-left: 206px !important;
+                width: calc(100% - 206px) !important;
+            }
+            [data-testid="stMainBlockContainer"],
+            .stMain .block-container {
+                padding-top: 1.15rem !important;
+                padding-left: 1.2rem !important;
+                padding-right: 1.2rem !important;
+                padding-bottom: 3.0rem !important;
+            }
+            [data-testid="stSidebarContent"] {
+                padding-left: 0.7rem !important;
+                padding-right: 0.7rem !important;
+            }
         }
-        [data-testid="stSidebar"] [data-testid="stSidebarHeader"] [data-testid="stSidebarCollapseButton"] button:hover {
-            background-color: var(--brand-espresso) !important;
-            border-color: var(--bar-tan) !important;
+
+        /* Kolom Streamlit otomatis turun ke bawah (wrap) saat jendela diperkecil agar input & tombol tidak gepeng */
+        @media (max-width: 1080px) {
+            .stMain [data-testid="stHorizontalBlock"] {
+                flex-wrap: wrap !important;
+                gap: 0.75rem !important;
+            }
+            .stMain [data-testid="stColumn"] {
+                min-width: min(100%, 220px) !important;
+                flex: 1 1 220px !important;
+            }
         }
-        [data-testid="stSidebar"] [data-testid="stSidebarHeader"] [data-testid="stSidebarCollapseButton"] button > * {
-            display: none !important;
-        }
-        [data-testid="stSidebar"] [data-testid="stSidebarHeader"] [data-testid="stSidebarCollapseButton"] button::before {
-            content: "" !important;
-            display: block !important;
-            width: 17px !important;
-            height: 17px !important;
-            background-repeat: no-repeat !important;
-            background-position: center !important;
-            background-size: 17px 17px !important;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23FAF6F0' stroke-width='2.2' stroke-linecap='round'%3E%3Cline x1='4' y1='6' x2='20' y2='6'/%3E%3Cline x1='4' y1='12' x2='20' y2='12'/%3E%3Cline x1='4' y1='18' x2='20' y2='18'/%3E%3C/svg%3E") !important;
+
+        /* Layar sempit / HP (< 640px): tumpuk sidebar di atas konten utama secara utuh tanpa saling menutupi */
+        @media (max-width: 639px) {
+            [data-testid="stAppViewContainer"] {
+                display: flex !important;
+                flex-direction: column !important;
+            }
+            [data-testid="stSidebar"],
+            [data-testid="stSidebar"][aria-expanded="false"],
+            [data-testid="stSidebar"][aria-expanded="true"] {
+                position: relative !important;
+                width: 100% !important;
+                min-width: 100% !important;
+                max-width: 100% !important;
+                height: auto !important;
+                max-height: none !important;
+                border-right: none !important;
+                border-bottom: 1px solid #2D2019 !important;
+            }
+            [data-testid="stSidebar"] > div:first-child {
+                min-height: auto !important;
+            }
+            [data-testid="stMain"],
+            main.stMain,
+            .stMain {
+                margin-left: 0 !important;
+                width: 100% !important;
+            }
+            [data-testid="stMainBlockContainer"],
+            .stMain .block-container {
+                padding: 1.0rem 1.0rem 2.5rem 1.0rem !important;
+            }
         }
 
         [data-testid="stSidebar"] > div:first-child {
@@ -511,6 +455,14 @@ def inject_brewcast_ops_styles() -> None:
         /* =================================================================
            TOMBOL DI AREA UTAMA (PRIMARY COKLAT GELAP & SECONDARY OUTLINED)
            ================================================================= */
+        .stMain .stButton > button,
+        .stMain [data-testid="stDownloadButton"] > button {
+            white-space: normal !important;
+            height: auto !important;
+            line-height: 1.3 !important;
+            padding: 0.5rem 0.9rem !important;
+        }
+
         .stMain .stButton > button[kind="primary"],
         .stMain [data-testid="stDownloadButton"] > button[kind="primary"] {
             background-color: var(--brand-espresso) !important;
@@ -652,7 +604,7 @@ def inject_brewcast_ops_styles() -> None:
            KOMPONEN TIPOGRAFI, KARTU KPI, PILL STATUS, DAN TABEL BERSIH
            ================================================================= */
         .ops-page-title {
-            font-size: 1.65rem;
+            font-size: clamp(1.25rem, 2.2vw, 1.65rem);
             font-weight: 700;
             color: var(--ink-primary);
             letter-spacing: -0.025em;
@@ -725,23 +677,18 @@ def inject_brewcast_ops_styles() -> None:
             margin-bottom: 16px;
         }
 
-        /* Grid KPI 4 & 3 Kolom */
+        /* Grid KPI 4 & 3 Kolom — Otomatis fleksibel mengikuti lebar area utama */
         .ops-kpi-grid-4 {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
             gap: 14px;
             margin-bottom: 16px;
         }
         .ops-kpi-grid-3 {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
             gap: 14px;
             margin-bottom: 16px;
-        }
-        @media (max-width: 960px) {
-            .ops-kpi-grid-4, .ops-kpi-grid-3 {
-                grid-template-columns: repeat(2, 1fr);
-            }
         }
         .ops-kpi-card {
             background-color: #FFFFFF;
@@ -851,14 +798,9 @@ def inject_brewcast_ops_styles() -> None:
         }
         .ops-risk-grid {
             display: grid;
-            grid-template-columns: repeat(7, 1fr);
+            grid-template-columns: repeat(auto-fit, minmax(78px, 1fr));
             gap: 8px;
             margin-bottom: 10px;
-        }
-        @media (max-width: 768px) {
-            .ops-risk-grid {
-                grid-template-columns: repeat(4, 1fr);
-            }
         }
         .ops-risk-tile {
             border-radius: 9px;
@@ -929,17 +871,28 @@ def inject_brewcast_ops_styles() -> None:
         .ops-table tr:last-child td {
             border-bottom: none !important;
         }
+        @media (max-width: 960px) {
+            .stMain [data-testid="stVerticalBlockBorderWrapper"] {
+                padding: 16px !important;
+                overflow-x: auto !important;
+            }
+            .ops-table th,
+            .ops-table td {
+                padding: 8px 6px 8px 4px !important;
+                font-size: 0.82rem;
+            }
+        }
 
         /* =================================================================
            SENTUHAN DESAIN TAMBAHAN (VISUAL SAJA — TIDAK MENGUBAH LOGIKA)
            ================================================================= */
 
-        /* Logo biji kopi di samping nama aplikasi (beri ruang kanan untuk tombol garis 3) */
+        /* Logo biji kopi di samping nama aplikasi */
         .ops-brand-wrap {
             display: flex;
             align-items: center;
             gap: 10px;
-            padding: 0 2.6rem 1.05rem 0.55rem;
+            padding: 0 0.55rem 1.05rem 0.55rem;
         }
         .ops-brand-wrap .ops-brand-title {
             padding: 0 !important;
