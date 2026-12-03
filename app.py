@@ -160,6 +160,18 @@ def inject_brewcast_ops_styles() -> None:
             overflow: visible !important;
             margin-left: 252px !important;
             width: calc(100% - 252px) !important;
+            transition: margin-left 0.24s cubic-bezier(0.16, 1, 0.3, 1), width 0.24s cubic-bezier(0.16, 1, 0.3, 1) !important;
+        }
+
+        [data-testid="stAppViewContainer"]:has([data-testid="stSidebar"][aria-expanded="false"]) [data-testid="stMain"],
+        [data-testid="stAppViewContainer"]:has([data-testid="stSidebar"][aria-expanded="false"]) main.stMain {
+            margin-left: 0 !important;
+            width: 100% !important;
+        }
+
+        [data-testid="stAppViewContainer"]:has([data-testid="stSidebar"][aria-expanded="false"]) [data-testid="stMainBlockContainer"],
+        [data-testid="stAppViewContainer"]:has([data-testid="stSidebar"][aria-expanded="false"]) .stMain .block-container {
+            padding-left: 4.75rem !important;
         }
 
         @media (max-width: 768px) {
@@ -168,6 +180,10 @@ def inject_brewcast_ops_styles() -> None:
             .stMain {
                 margin-left: 0 !important;
                 width: 100% !important;
+            }
+            [data-testid="stMainBlockContainer"],
+            .stMain .block-container {
+                padding-left: 4.25rem !important;
             }
         }
 
@@ -187,14 +203,75 @@ def inject_brewcast_ops_styles() -> None:
             background: #9E8B76;
         }
 
-        /* Sembunyikan penuh header bawaan Streamlit (Deploy & menu titik tiga) agar tidak menimpa saat scroll */
-        header[data-testid="stHeader"],
+        /* Sembunyikan tombol Deploy & menu kanan Streamlit, namun biarkan tombol buka sidebar tetap aktif */
         [data-testid="stAppDeployButton"],
         [data-testid="stMainMenu"],
         [data-testid="stDecoration"],
-        [data-testid="stToolbar"],
+        [data-testid="stStatusWidget"],
+        [data-testid="stToolbarActions"],
         .stDeployButton {
             display: none !important;
+        }
+
+        header[data-testid="stHeader"],
+        [data-testid="stToolbar"] {
+            background: transparent !important;
+            border: none !important;
+            box-shadow: none !important;
+            height: 0 !important;
+            min-height: 0 !important;
+            padding: 0 !important;
+            pointer-events: none !important;
+            z-index: 220 !important;
+        }
+
+        /* Nonaktifkan drag-resize pinggir sidebar agar tidak hilang tak sengaja saat digeser */
+        [data-testid="stSidebarResizeHandle"] {
+            display: none !important;
+            pointer-events: none !important;
+        }
+
+        /* Tombol garis 3 (hamburger) untuk BUKA sidebar saat tertutup */
+        button[data-testid="stExpandSidebarButton"],
+        [data-testid="collapsedControl"] button {
+            pointer-events: auto !important;
+            position: fixed !important;
+            top: 22px !important;
+            left: 18px !important;
+            z-index: 230 !important;
+            width: 38px !important;
+            height: 38px !important;
+            min-height: 38px !important;
+            padding: 0 !important;
+            border-radius: 9px !important;
+            background-color: var(--bg-sidebar) !important;
+            border: 1px solid #4A301D !important;
+            box-shadow: 0 4px 12px -4px rgba(30, 22, 17, 0.28) !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            cursor: pointer !important;
+            transition: background-color 0.16s ease-out, border-color 0.16s ease-out, transform 0.16s ease-out !important;
+        }
+        button[data-testid="stExpandSidebarButton"]:hover,
+        [data-testid="collapsedControl"] button:hover {
+            background-color: var(--bg-sidebar-active) !important;
+            border-color: var(--brand-espresso) !important;
+        }
+        button[data-testid="stExpandSidebarButton"] > *,
+        [data-testid="collapsedControl"] button > * {
+            display: none !important;
+        }
+        button[data-testid="stExpandSidebarButton"]::before,
+        [data-testid="collapsedControl"] button::before {
+            content: "" !important;
+            display: block !important;
+            width: 18px !important;
+            height: 18px !important;
+            background-repeat: no-repeat !important;
+            background-position: center !important;
+            background-size: 18px 18px !important;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23FAF6F0' stroke-width='2.2' stroke-linecap='round'%3E%3Cline x1='4' y1='6' x2='20' y2='6'/%3E%3Cline x1='4' y1='12' x2='20' y2='12'/%3E%3Cline x1='4' y1='18' x2='20' y2='18'/%3E%3C/svg%3E") !important;
         }
 
         [data-testid="stMainBlockContainer"],
@@ -204,10 +281,11 @@ def inject_brewcast_ops_styles() -> None:
             padding-left: 2.2rem !important;
             padding-right: 2.2rem !important;
             max-width: 1380px !important;
+            transition: padding-left 0.24s cubic-bezier(0.16, 1, 0.3, 1) !important;
         }
 
         /* =================================================================
-           SIDEBAR ESPRESSO GELAP (#211712) STICKY PENUH + SCROLL AMAN
+           SIDEBAR ESPRESSO GELAP (#211712) STICKY PENUH + TOMBOL GARIS 3 TUTUP
            ================================================================= */
         [data-testid="stSidebar"] {
             background-color: var(--bg-sidebar) !important;
@@ -224,6 +302,65 @@ def inject_brewcast_ops_styles() -> None:
             overflow-y: auto !important;
             overflow-x: hidden !important;
             z-index: 100 !important;
+            transform: translateX(0) !important;
+            transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1) !important;
+        }
+
+        [data-testid="stSidebar"][aria-expanded="false"] {
+            transform: translateX(-256px) !important;
+            min-width: 0 !important;
+            pointer-events: none !important;
+        }
+
+        /* Tombol garis 3 (hamburger) selalu tampil di kanan atas sidebar untuk TUTUP sidebar */
+        [data-testid="stSidebarHeader"] {
+            position: absolute !important;
+            top: 16px !important;
+            right: 14px !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            height: auto !important;
+            min-height: 0 !important;
+            z-index: 15 !important;
+            background: transparent !important;
+        }
+        [data-testid="stSidebar"] [data-testid="stSidebarHeader"] [data-testid="stSidebarCollapseButton"] {
+            opacity: 1 !important;
+            visibility: visible !important;
+            display: flex !important;
+        }
+        [data-testid="stSidebar"] [data-testid="stSidebarHeader"] [data-testid="stSidebarCollapseButton"] button {
+            width: 34px !important;
+            height: 34px !important;
+            min-width: 34px !important;
+            min-height: 34px !important;
+            padding: 0 !important;
+            border-radius: 9px !important;
+            background-color: var(--bg-sidebar-active) !important;
+            border: 1px solid var(--brand-espresso) !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            cursor: pointer !important;
+            box-shadow: none !important;
+            transition: background-color 0.16s ease-out, border-color 0.16s ease-out !important;
+        }
+        [data-testid="stSidebar"] [data-testid="stSidebarHeader"] [data-testid="stSidebarCollapseButton"] button:hover {
+            background-color: var(--brand-espresso) !important;
+            border-color: var(--bar-tan) !important;
+        }
+        [data-testid="stSidebar"] [data-testid="stSidebarHeader"] [data-testid="stSidebarCollapseButton"] button > * {
+            display: none !important;
+        }
+        [data-testid="stSidebar"] [data-testid="stSidebarHeader"] [data-testid="stSidebarCollapseButton"] button::before {
+            content: "" !important;
+            display: block !important;
+            width: 17px !important;
+            height: 17px !important;
+            background-repeat: no-repeat !important;
+            background-position: center !important;
+            background-size: 17px 17px !important;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23FAF6F0' stroke-width='2.2' stroke-linecap='round'%3E%3Cline x1='4' y1='6' x2='20' y2='6'/%3E%3Cline x1='4' y1='12' x2='20' y2='12'/%3E%3Cline x1='4' y1='18' x2='20' y2='18'/%3E%3C/svg%3E") !important;
         }
 
         [data-testid="stSidebar"] > div:first-child {
@@ -259,12 +396,12 @@ def inject_brewcast_ops_styles() -> None:
         }
 
         /* Reset jarak antar tombol menu di sidebar & paksa teks rata kiri */
-        [data-testid="stSidebar"] .stButton {
+        [data-testid="stSidebarUserContent"] .stButton {
             margin-bottom: -6px !important;
         }
 
-        [data-testid="stSidebar"] .stButton > button,
-        [data-testid="stSidebar"] button[data-testid^="stBaseButton"] {
+        [data-testid="stSidebarUserContent"] .stButton > button,
+        [data-testid="stSidebarUserContent"] button[data-testid^="stBaseButton"] {
             width: 100% !important;
             display: flex !important;
             justify-content: flex-start !important;
@@ -278,9 +415,9 @@ def inject_brewcast_ops_styles() -> None:
             transition: background-color 0.16s ease-out, color 0.16s ease-out !important;
         }
 
-        [data-testid="stSidebar"] button[data-testid^="stBaseButton"] > div,
-        [data-testid="stSidebar"] .stButton > button div[data-testid="stMarkdownContainer"],
-        [data-testid="stSidebar"] .stButton > button p {
+        [data-testid="stSidebarUserContent"] button[data-testid^="stBaseButton"] > div,
+        [data-testid="stSidebarUserContent"] .stButton > button div[data-testid="stMarkdownContainer"],
+        [data-testid="stSidebarUserContent"] .stButton > button p {
             width: 100% !important;
             display: block !important;
             text-align: left !important;
@@ -797,12 +934,12 @@ def inject_brewcast_ops_styles() -> None:
            SENTUHAN DESAIN TAMBAHAN (VISUAL SAJA — TIDAK MENGUBAH LOGIKA)
            ================================================================= */
 
-        /* Logo biji kopi di samping nama aplikasi */
+        /* Logo biji kopi di samping nama aplikasi (beri ruang kanan untuk tombol garis 3) */
         .ops-brand-wrap {
             display: flex;
             align-items: center;
             gap: 10px;
-            padding: 0 0.55rem 1.05rem 0.55rem;
+            padding: 0 2.6rem 1.05rem 0.55rem;
         }
         .ops-brand-wrap .ops-brand-title {
             padding: 0 !important;
@@ -826,20 +963,20 @@ def inject_brewcast_ops_styles() -> None:
         }
 
         /* Ikon menu sidebar sejajar dengan teks */
-        [data-testid="stSidebar"] button[data-testid^="stBaseButton"] > div {
+        [data-testid="stSidebarUserContent"] button[data-testid^="stBaseButton"] > div {
             display: flex !important;
             align-items: center !important;
             justify-content: flex-start !important;
             gap: 10px !important;
         }
-        [data-testid="stSidebar"] button[data-testid^="stBaseButton"] > div div[data-testid="stMarkdownContainer"] {
+        [data-testid="stSidebarUserContent"] button[data-testid^="stBaseButton"] > div div[data-testid="stMarkdownContainer"] {
             width: auto !important;
         }
-        [data-testid="stSidebar"] button[data-testid^="stBaseButton"] span[data-testid="stIconMaterial"] {
+        [data-testid="stSidebarUserContent"] button[data-testid^="stBaseButton"] span[data-testid="stIconMaterial"] {
             font-size: 1.12rem !important;
             opacity: 0.78;
         }
-        [data-testid="stSidebar"] .stButton > button[kind="primary"] span[data-testid="stIconMaterial"] {
+        [data-testid="stSidebarUserContent"] .stButton > button[kind="primary"] span[data-testid="stIconMaterial"] {
             opacity: 1;
             color: #E9C9A6 !important;
         }
